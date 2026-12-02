@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial News - Wednesday, November 25, 2026</title>
+  <title>Financial News - Wednesday, December 2, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -14,6 +14,8 @@
       --accent: #1d4ed8;
       --down: #b91c1c;
       --up: #15803d;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
       --base-size: 16px;
     }
     @media (prefers-color-scheme: dark) {
@@ -26,6 +28,8 @@
         --accent: #60a5fa;
         --down: #f87171;
         --up: #4ade80;
+        --badge-bg: #1e3a8a;
+        --badge-text: #dbeafe;
       }
     }
     * {
@@ -59,8 +63,18 @@
     .byline {
       font-size: clamp(1.05rem, 3.8vw, 1.35rem);
       font-weight: 700;
-      margin: 0 0 0.75rem 0;
+      margin: 0 0 0.5rem 0;
       overflow-wrap: break-word;
+    }
+    .status-badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
     }
     .controls {
       display: flex;
@@ -184,7 +198,8 @@
 <body>
   <div class="container">
     <header>
-      <h1 class="byline">Wednesday November 25, 2026 by Gemini A.I.</h1>
+      <h1 class="byline">Wednesday December 2, 2026 by Gemini A.I.</h1>
+      <div class="status-badge">Market Close &mdash; Dow Surges on Defensive Rotation While Nasdaq Slips</div>
       <div class="controls" aria-label="Text size controls">
         <span>Text size:</span>
         <button type="button" onclick="adjustFont(-2)" aria-label="Decrease font size">A-</button>
@@ -196,47 +211,48 @@
     <section class="cards" aria-label="Major U.S. Market Benchmarks">
       <div class="card">
         <div class="card-title">Dow Jones (DJIA)</div>
-        <div class="card-value">50,182.95</div>
-        <div class="card-change up">+164.25 (+0.33%)</div>
-        <div class="card-meta">30d: ~-5.1% | 6m: ~+8.6% | ATH: -7.67%</div>
+        <div class="card-value">51,257.32</div>
+        <div class="card-change up">+321.99 (+0.63%)</div>
+        <div class="card-meta">30d: -1.40% | 6m: -0.10% | ATH: -5.69%</div>
       </div>
       <div class="card">
         <div class="card-title">S&amp;P 500</div>
-        <div class="card-value">7,182.78</div>
-        <div class="card-change down">-18.31 (-0.25%)</div>
-        <div class="card-meta">30d: ~-7.4% | 6m: ~+7.7% | ATH: -8.14%</div>
+        <div class="card-value">7,401.26</div>
+        <div class="card-change down">-2.94 (-0.04%)</div>
+        <div class="card-meta">30d: -1.86% | 6m: -2.74% | ATH: -5.34%</div>
       </div>
       <div class="card">
         <div class="card-title">Nasdaq Composite</div>
-        <div class="card-value">23,585.80</div>
-        <div class="card-change down">-147.73 (-0.62%)</div>
-        <div class="card-meta">30d: ~-11.7% | 6m: ~+6.3% | ATH: -14.54%</div>
+        <div class="card-value">24,689.01</div>
+        <div class="card-change down">-111.04 (-0.45%)</div>
+        <div class="card-meta">30d: -1.89% | 6m: -8.88% | ATH: -10.55%</div>
       </div>
     </section>
 
     <article>
       <h2>Market Closing Summary</h2>
-      <p>United States stocks staged a dramatic intraday comeback before finishing mixed on Wednesday, November 25, 2026, as buyers stepped back in ahead of the Thanksgiving holiday to erase steep morning losses triggered by stubborn inflation data, fresh tariff threats, and early semiconductor weakness.</p>
-      <p>The Dow Jones Industrial Average erased an early drop of more than 1,100 points to finish up 164.25 points, or 0.33 percent, at 50,182.95, building on Tuesday's close of 50,018.70. After opening down at 49,469.86 and hitting an intraday low of 48,913.74, the blue-chip index rallied as high as 50,395.24 on volume of 754.71 million shares.</p>
-      <p>The S&amp;P 500 recovered most of a 3 percent morning slide to close down just 18.31 points, or 0.25 percent, at 7,182.78 compared with Tuesday's finish of 7,201.09. Opening at 7,060.33, the broad market benchmark touched a low of 6,970.11 before climbing to 7,199.31 on volume of 3.47 billion shares.</p>
-      <p>The Nasdaq Composite pared a sharp early 4 percent plunge to finish down 147.73 points, or 0.62 percent, at 23,585.80 from Tuesday's close of 23,733.54. The tech-heavy index opened at 22,948.48, dropped to a low of 22,632.40, and rebounded to 23,627.45 on heavy volume of 9.76 billion shares.</p>
+      <p>United States stocks finished sharply divided on Wednesday, December 2, 2026, as investors rotated out of technology and semiconductor shares into blue-chip, utility, and healthcare stocks, extending the Dow's winning streak while pulling the Nasdaq lower.</p>
+      <p>At Wednesday's closing bell, the Dow Jones Industrial Average jumped 321.99 points, or 0.63 percent, to finish at 51,257.32, building on Tuesday's close of 50,935.33. Opening at 50,952.09, the blue-chip index held in positive territory all session and climbed as high as 51,429.33 on volume of 538.00 million shares.</p>
+      <p>The S&amp;P 500 finished nearly flat, dipping 2.94 points, or 0.04 percent, to settle at 7,401.26 compared with Tuesday's finish of 7,404.20. After opening at 7,390.68, the broad market benchmark moved between a low of 7,381.75 and a high of 7,427.36 on volume of 2.95 billion shares.</p>
+      <p>The Nasdaq Composite lagged behind, falling 111.04 points, or 0.45 percent, to close at 24,689.01 from Tuesday's close of 24,800.05. The tech-heavy index opened at 24,681.48, touched a low of 24,551.68, and reached a high of 24,782.67 on volume of 7.44 billion shares.</p>
 
       <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <p>From a broader historical perspective, all three benchmarks remain below their October 6, 2026 all-time record closes. Over the trailing 30 days, the Dow Jones Industrial Average is down roughly 5.1 percent and sits 7.67 percent below its record close of 54,349.12. The S&amp;P 500 has fallen approximately 7.4 percent over the past month, standing 8.14 percent below its 7,818.93 peak. The Nasdaq Composite remains in technical correction territory, down about 11.7 percent over 30 days and 14.54 percent beneath its 27,599.79 record high. Over the trailing six-month window from mid-May levels, all three benchmarks preserve solid gains, with the Dow up roughly 8.6 percent, the S&amp;P 500 up 7.7 percent, and the Nasdaq up 6.3 percent.</p>
+      <p>From a broader historical perspective, all three benchmarks remain below their all-time record closes. Over the trailing 30 days since November 2, the Dow Jones Industrial Average is down 1.40 percent and sits 5.69 percent below its August 5 record close of 54,349.12. The S&amp;P 500 has declined 1.86 percent over the past 30 days, standing 5.34 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains in technical correction territory, down 1.89 percent over 30 days and 10.55 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 2, the Dow is down 0.10 percent, the S&amp;P 500 is down 2.74 percent, and the Nasdaq is down 8.88 percent.</p>
 
       <h2>Key Drivers, Yields &amp; Commodities</h2>
-      <p>Early selling on Wednesday followed news that the White House is preparing Section 301 tariffs on more than a dozen major trading partners, alongside the October Personal Consumption Expenditures report showing headline inflation accelerating to 3.8 percent year over year. That reading reinforced expectations for a December Federal Reserve interest rate hike. However, semiconductor shares pared steep morning losses and Anthropic reversed higher by roughly 1 percent, lifting the broader market into the close.</p>
-      <p>In bond and commodity markets, the benchmark 10-year United States Treasury yield eased to around 4.81 to 4.87 percent, touching its lowest level in roughly ten weeks. Meanwhile, Brent crude oil rose back above $91 per barrel on renewed Strait of Hormuz vessel attack reports. United States stock markets will be closed on Thursday for Thanksgiving and will reopen for a shortened session closing at 1:00 PM Eastern on Friday.</p>
+      <p>Technology headlines, retail results, and labor data drove Wednesday's rotation. Semiconductor shares came under pressure as investors digested Nvidia chief executive Jensen Huang's closed-door Congressional testimony on chip smuggling alongside cautious guidance from Marvell Technology. In retail, Macy's posted its sixth straight quarter of comparable-sales growth, while traders awaited after-hours earnings from Salesforce, Snowflake, and Five Below. Meanwhile, ADP reported that private-sector payrolls increased by 76,000 in November, led by education and health services, setting the stage for Friday's official November jobs report. Wall Street also paused to honor legendary Berkshire Hathaway founder Warren Buffett following his passing Tuesday at age 96.</p>
+      <p>In bond and commodity markets, the benchmark 10-year United States Treasury yield held firm near 5.06 percent ahead of next week's Federal Reserve policy meeting. Meanwhile, gold prices climbed to around $3,673.30 per ounce, and West Texas Intermediate crude oil traded higher near $87.19 per barrel.</p>
     </article>
 
     <section class="sources" aria-label="Sources">
       <h3>Sources</h3>
       <ul>
-        <li><a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262322728-us-stock-dow-erases-1100-point-loss-to-close-higher-tradingkey">Chip Stocks Pare Early Losses, Dow Erases 1,100-Point Loss (TradingKey)</a></li>
-        <li><a href="https://www.kiplinger.com/investing/stocks/stocks-rally-off-lows-despite-inflation-and-ai-gloom-stock-market-today">Stocks Rally Off Lows Despite Inflation and AI Gloom (Kiplinger)</a></li>
-        <li><a href="https://www.morningstar.com/economy/october-pce-report-pce-inflation-index-up-38-line-with-expectations">October PCE Report: PCE Inflation Index Up 3.8% (Morningstar)</a></li>
-        <li><a href="https://tradingeconomics.com/united-states/government-bond-yield">US 10 Year Treasury Note Yield (Trading Economics)</a></li>
-        <li><a href="https://fortune.com/article/price-of-oil-11-25-2026/">Current price of oil as of November 25, 2026 (Fortune)</a></li>
+        <li><a href="https://247wallst.com/cards/money-rotated-inside-the-market-the-dow-added-364-points-wh-gspc-market-bell-01m8w95bej9pdr49dcrybjgv7q">S&amp;P 500 Closes Nearly Flat as the Dow and Nasdaq Split Sharply (24/7 Wall St.)</a></li>
+        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/">Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides (Motley Fool)</a></li>
+        <li><a href="https://www.stl.news/stock-market-update-december-2-2026-230-pm-et/">Stock Market Update &ndash; December 2, 2026 (STL.News)</a></li>
+        <li><a href="https://www.briefs.co/news/adp-private-sector-payrolls-rose-76-000-in-november-led-by-e/">ADP: Private-sector Payrolls Rose 76,000 in November (Briefs Finance)</a></li>
+        <li><a href="https://www.schwab.com/learn/story/stock-market-update-open">Tech Falls on Huang Testimony, Marvell Outlook (Charles Schwab)</a></li>
+        <li><a href="https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-2-2026">Treasury Yield &amp; Oil Market Update (The Mortgage Reports)</a></li>
       </ul>
     </section>
   </div>

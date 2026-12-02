@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial News - Tuesday, December 1, 2026</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --down: #b91c1c;
+      --up: #15803d;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+      --base-size: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --down: #f87171;
+        --up: #4ade80;
+        --badge-bg: #1e3a8a;
+        --badge-text: #dbeafe;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .byline {
+      font-size: clamp(1.05rem, 3.8vw, 1.35rem);
+      font-weight: 700;
+      margin: 0 0 0.5rem 0;
+      overflow-wrap: break-word;
+    }
+    .status-badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .controls span {
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-right: 0.25rem;
+    }
+    .controls button {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    @media (min-width: 540px) {
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+    .card-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin: 0 0 0.25rem 0;
+    }
+    .card-value {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0 0 0.2rem 0;
+    }
+    .card-change.up {
+      color: var(--up);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .card-change.down {
+      color: var(--down);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .card-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      overflow-wrap: break-word;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+    }
+    article h2 {
+      font-size: 1.1rem;
+      margin: 1.25rem 0 0.5rem 0;
+      color: var(--accent);
+    }
+    article h2:first-child {
+      margin-top: 0;
+    }
+    article p {
+      margin: 0 0 0.95rem 0;
+      overflow-wrap: break-word;
+    }
+    article p:last-child {
+      margin-bottom: 0;
+    }
+    .sources {
+      margin-top: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .sources h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .sources ul {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+    .sources li {
+      margin-bottom: 0.35rem;
+      overflow-wrap: break-word;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="byline">Tuesday December 1, 2026 by Gemini A.I.</h1>
+      <div class="status-badge">Market Close &mdash; Three-Day Winning Streak as Tech &amp; AI Lead</div>
+      <div class="controls" aria-label="Text size controls">
+        <span>Text size:</span>
+        <button type="button" onclick="adjustFont(-2)" aria-label="Decrease font size">A-</button>
+        <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
+        <button type="button" onclick="adjustFont(2)" aria-label="Increase font size">A+</button>
+      </div>
+    </header>
+
+    <section class="cards" aria-label="Major U.S. Market Benchmarks">
+      <div class="card">
+        <div class="card-title">Dow Jones (DJIA)</div>
+        <div class="card-value">50,935.33</div>
+        <div class="card-change up">+111.60 (+0.22%)</div>
+        <div class="card-meta">30d: -2.02% | 6m: -0.28% | ATH: -6.28%</div>
+      </div>
+      <div class="card">
+        <div class="card-title">S&amp;P 500</div>
+        <div class="card-value">7,404.20</div>
+        <div class="card-change up">+59.47 (+0.81%)</div>
+        <div class="card-meta">30d: -1.82% | 6m: -2.58% | ATH: -5.30%</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Nasdaq Composite</div>
+        <div class="card-value">24,800.05</div>
+        <div class="card-change up">+320.84 (+1.31%)</div>
+        <div class="card-meta">30d: -1.45% | 6m: -8.44% | ATH: -10.14%</div>
+      </div>
+    </section>
+
+    <article>
+      <h2>Market Closing Summary</h2>
+      <p>United States stocks extended their rebound on Tuesday, December 1, 2026, logging their first three-day winning streak since before Halloween as technology and artificial intelligence infrastructure shares powered through rising Treasury yields and higher oil prices.</p>
+      <p>At Tuesday's closing bell, the Dow Jones Industrial Average added 111.60 points, or 0.22 percent, to finish at 50,935.33, building on Monday's close of 50,823.73. After opening at 50,771.17, the blue-chip index moved between an intraday low of 50,703.33 and a high of 51,070.89 on volume of 606.40 million shares.</p>
+      <p>The S&amp;P 500 climbed 59.47 points, or 0.81 percent, to settle at 7,404.20 compared with Monday's finish of 7,344.73. Opening at 7,368.47, the broad market benchmark ranged from 7,350.23 to 7,417.36 on volume of 3.39 billion shares.</p>
+      <p>The Nasdaq Composite led the major averages, rising 320.84 points, or 1.31 percent, to close at 24,800.05 from Monday's close of 24,479.21. The tech-heavy index opened at 24,566.44, touched a low of 24,491.31, and reached a high of 24,841.78 on volume of 8.22 billion shares.</p>
+
+      <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
+      <p>From a broader historical perspective, all three benchmarks narrowed their recent pullbacks, though they remain below their all-time record closes. Over the trailing 30 days since November 2, the Dow Jones Industrial Average is down 2.02 percent and sits 6.28 percent below its August 5 record close of 54,349.12. The S&amp;P 500 has declined 1.82 percent over the past 30 days, standing 5.30 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains 10.14 percent beneath its October 6 record high of 27,599.89 and is down 1.45 percent over the past 30 days. Over the trailing six-month window since June 1, the Dow is down 0.28 percent, the S&amp;P 500 is down 2.58 percent, and the Nasdaq is down 8.44 percent.</p>
+
+      <h2>Key Drivers, Yields &amp; Commodities</h2>
+      <p>Strong corporate updates and resilient economic data shaped Tuesday's session. Nvidia shares gained 2.7 percent to $156.71 as chief financial officer Colette Kress reaffirmed the company's 75 percent revenue growth forecast for next fiscal year, while chief executive Jensen Huang met behind closed doors with House lawmakers over China export controls. Bloom Energy surged 16.8 percent following a SpaceX data-center filing, lifting broader semiconductor and power-infrastructure names. Meanwhile, October job openings climbed to 7.74 million, the highest level since May 2024, and the November Institute for Supply Management manufacturing index held firmly in expansion territory at 55.4, reinforcing expectations for a December Federal Reserve rate hike.</p>
+      <p>In bond and commodity markets, hot labor data pushed the benchmark 10-year United States Treasury yield up 10 basis points to 5.06 percent, while the 2-year yield rose 8 basis points to 4.84 percent. Oil prices jumped after Iran's Revolutionary Guards navy reported three tankers struck mines near the Strait of Hormuz, sending West Texas Intermediate crude up 4.4 percent to $86.02 per barrel and Brent crude up 4.2 percent to $94.25 per barrel. Gold slipped 1.1 percent to $3,627 per ounce, while Bitcoin rose 1.7 percent to $60,541.</p>
+    </article>
+
+    <section class="sources" aria-label="Sources">
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3">How major US stock indexes fared Tuesday 12/1/2026 (AP News)</a></li>
+        <li><a href="https://www.benzinga.com/markets/equities/26/12/63760491/stock-market-today-nvidia-bloom-energy-spacex-oil-yields">Nasdaq 100 Rises as Bloom Energy Soars 17%: Stock Market Today (Benzinga)</a></li>
+        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/">Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November (Motley Fool)</a></li>
+        <li><a href="https://www.schwab.com/learn/story/stock-market-update-open">Huang on Hill: Stocks Up Before Nvidia Testimony (Charles Schwab)</a></li>
+        <li><a href="https://thebusinessjournal.com/nvidia-ai-stocks-wall-street-market-recovery/">Nvidia, AI stocks rally as Wall Street extends winning streak (The Business Journal)</a></li>
+      </ul>
+    </section>
+  </div>
+  <script>
+    let currentSize = 16;
+    function adjustFont(delta) {
+      currentSize = Math.min(24, Math.max(12, currentSize + delta));
+      document.documentElement.style.setProperty('--base-size', currentSize + 'px');
+    }
+    function resetFont() {
+      currentSize = 16;
+      document.documentElement.style.setProperty('--base-size', '16px');
+    }
+  </script>
+</body>
+</html>
