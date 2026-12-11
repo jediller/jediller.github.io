@@ -1,38 +1,9 @@
-﻿Wednesday December 9, 2026 by Gemini A.I.
-Market Close — Stocks Swing Before Finishing Nearly Flat After Fed Rate Hike
-Text size: A- Reset A+
-
-
-Dow Jones (DJIA)
-50,735.17
--3.63 (-0.01%)
-30d: -3.16% | 6m: -0.27% | ATH: -6.65%
-
-
-S&P 500
-7,258.07
-+0.99 (+0.01%)
-30d: -3.87% | 6m: -1.74% | ATH: -7.17%
-
-
-Nasdaq Composite
-24,063.38
-+37.28 (+0.16%)
-30d: -4.71% | 6m: -6.29% | ATH: -12.81%
-Market Summary
-United States stocks swung sharply on Wednesday, December 9, 2026, before finishing nearly flat as investors digested a unanimous quarter-point interest rate hike from the Federal Reserve and a hawkish policy outlook for 2027.
-At Wednesday's closing bell, the Dow Jones Industrial Average slipped 3.63 points, or 0.01%, to finish at 50,735.17, down slightly from Tuesday's close of 50,738.80. Opening at 50,634.43, the blue-chip index moved between an intraday low of 50,151.32 and a high of 50,979.72 on volume of 542.73 million shares.
-The S&P 500 clawed back an afternoon drop of as much as 1.4% to edge up 0.99 points, or 0.01%, settling at 7,258.07 compared with Tuesday's finish of 7,257.08. After opening at 7,239.39, the broad market benchmark ranged from 7,157.31 to 7,287.51 on volume of 3.06 billion shares.
-The Nasdaq Composite led the major averages, rising 37.28 points, or 0.16%, to close at 24,063.38 from Tuesday's close of 24,026.10. The tech-heavy index opened at 23,920.44, touched a low of 23,674.98, and reached a high of 24,159.43 on volume of 7.69 billion shares.
-30-Day, 6-Month & All-Time High Context
-From a broader historical perspective, all three benchmarks remain below their all-time record closes. Over the trailing 30 days since November 9, the Dow Jones Industrial Average is down 3.16% and sits 6.65% below its August 5 record close of 54,349.12. The S&P 500 has fallen 3.87% over the past 30 days, standing 7.17% below its October 6 peak of 7,818.93. The Nasdaq Composite remains in technical correction territory, down 4.71% over 30 days and 12.81% beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 9, the Dow is down 0.27%, the S&P 500 is down 1.74%, and the Nasdaq is down 6.29%.
-Fed Decision & Key Market Drivers
-The Federal Open Market Committee voted 12 to 0 to raise the federal funds target range by 25 basis points to 4.00%–4.25%, its second hike of 2026. Policymakers' updated dot plot lifted the median 2027 rate projection to 4.6% from 4.1% in September, signaling two more hikes next year as Federal Reserve Chair Kevin Warsh warned that inflation remains too high. In corporate news, Chewy soared roughly 30% after raising its full-year sales outlook, while Petco tumbled more than 20% on weak guidance. Micron Technology jumped over 10% after a CHIPS Act buyback restriction expired, and Modexus rallied 22.7% on a $14.5 billion buyout by Samsung Electronics. Microsoft fell nearly 4% amid European Azure scrutiny ahead of Broadcom earnings after the bell.
-Bonds, Commodities & Crypto
-In bond, commodity, and digital asset markets, the 10-year United States Treasury yield briefly touched 4.99% before easing to 4.96%. Brent crude oil fell 1.2% to $89.70 per barrel, gold rose roughly 1.5% toward $3,811.50 per ounce, and Bitcoin held near $50,000.
-Sources
-* AP News — How major US stock indexes fared Wednesday 12/9/2026
-* Federal Reserve — Implementation Note issued December 9, 2026
-* CBS News — Federal Reserve raises interest rates by a quarter point
-* Los Angeles Times / AP — Wall Street swings sharply on rate worries
-* Nasdaq — Dec. 9 Market Movers (Chewy, Micron, Microsoft)
+﻿Thursday December 10, 2026 by Gemini A.I.
+United States stocks suffered a steep sell-off on Thursday, December 10, 2026, as renewed artificial intelligence infrastructure jitters collided with lingering Federal Reserve rate-hike concerns and November inflation data, handing the Dow its worst day in five weeks.
+At Thursday's closing bell, the Dow Jones Industrial Average tumbled 1,586.58 points, or 3.13 percent, to finish at 49,148.59, dropping well below Wednesday's close of 50,735.17. Opening lower at 50,310.74 and touching an early high of 50,480.35, the blue-chip index slid as low as 49,106.27 on volume of 607.51 million shares.
+The S and P 500 sank 211.50 points, or 2.91 percent, to settle at 7,046.57 compared with Wednesday's finish of 7,258.07, posting its sharpest decline in nearly three weeks. After opening at 7,206.08 and briefly reaching 7,266.13, the broad market benchmark fell as low as 7,038.67 on volume of 3.28 billion shares.
+The Nasdaq Composite plunged 729.04 points, or 3.03 percent, to close at 23,334.34 from Wednesday's close of 24,063.38. The tech-heavy index opened at 23,872.02, hit an intraday peak of 24,194.92, and slid to a low of 23,303.29 on volume of 7.06 billion shares.
+From a broader historical perspective, Thursday's rout pushed all three benchmarks deeper below their all-time record closes. Over the trailing 30 days since November 10, the Dow Jones Industrial Average is down 5.90 percent and sits 9.57 percent below its August 5 record close of 54,349.12. The S and P 500 has fallen 6.31 percent over the past 30 days, standing 9.88 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains entrenched in technical correction territory, down 6.91 percent over 30 days and 15.45 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 10, the Dow is down 1.54 percent, the S and P 500 is down 3.03 percent, and the Nasdaq is down 7.29 percent.
+Artificial intelligence buildout worries and inflation figures drove Thursday's downturn. Sentiment soured after Nvidia-backed AI infrastructure firm Nscale paused construction on a West Virginia data center project, dragging down data-center suppliers including Caterpillar, which fell 7.3 percent, and GE Vernova, which dropped 6.2 percent, while Nvidia slid following risk disclosures in its delayed quarterly filing. In earnings, Broadcom rallied on surging AI chip sales and strong revenue guidance, whereas Adobe fell after projecting flat creativity subscription growth for fiscal 2027. Meanwhile, the Bureau of Labor Statistics reported that November consumer prices dipped zero point one percent month over month on an 8.6 percent drop in gasoline prices, though annual headline inflation held at 3.7 percent and core inflation stayed at 2.9 percent, keeping expectations alive for further Federal Reserve tightening in 2027.
+In bond, commodity, and digital asset markets, safe-haven Treasury buying pulled the 10-year United States Treasury yield down to 4.92 percent from an intraday high of 4.99 percent. Brent crude oil edged up zero point two percent to 89 dollars and 91 cents per barrel, gold slipped toward 3,736 dollars per ounce as the dollar strengthened, and Bitcoin fell below 48,000 dollars.
+This concludes your financial market summary for Thursday, December 10, 2026.
