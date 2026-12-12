@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial News - Thursday, December 10, 2026</title>
+  <title>Financial News — Friday, December 11, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -12,12 +12,13 @@
       --muted: #475569;
       --border: #e2e8f0;
       --accent: #1d4ed8;
-      --down: #b91c1c;
       --up: #15803d;
-      --badge-bg: #fef2f2;
-      --badge-text: #991b1b;
+      --up-bg: #f0fdf4;
+      --down: #b91c1c;
+      --down-bg: #fef2f2;
       --base-size: 16px;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0f172a;
@@ -26,236 +27,275 @@
         --muted: #94a3b8;
         --border: #334155;
         --accent: #60a5fa;
-        --down: #f87171;
         --up: #4ade80;
-        --badge-bg: #7f1d1d;
-        --badge-text: #fecaca;
+        --up-bg: rgba(21, 128, 61, 0.2);
+        --down: #f87171;
+        --down-bg: rgba(185, 28, 28, 0.2);
       }
     }
+
     * {
       box-sizing: border-box;
     }
-    html, body {
-      margin: 0;
-      padding: 0;
-      max-width: 100%;
+
+    html {
+      font-size: var(--base-size);
       overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: var(--base-size);
       line-height: 1.65;
-      -webkit-text-size-adjust: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
     }
+
     .container {
-      width: 100%;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 1rem;
     }
+
     header {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1rem 1.15rem;
+      padding: 1.25rem;
       margin-bottom: 1rem;
     }
-    .byline {
-      font-size: clamp(1.05rem, 3.8vw, 1.35rem);
-      font-weight: 700;
-      margin: 0 0 0.5rem 0;
-      overflow-wrap: break-word;
-    }
-    .status-badge {
-      display: inline-block;
-      background: var(--badge-bg);
-      color: var(--badge-text);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-      margin-bottom: 0.75rem;
-    }
-    .controls {
+
+    .header-top {
       display: flex;
-      align-items: center;
-      gap: 0.5rem;
       flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
     }
-    .controls span {
-      font-size: 0.875rem;
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 4vw, 1.8rem);
+      line-height: 1.25;
+    }
+
+    .byline {
       color: var(--muted);
-      margin-right: 0.25rem;
+      font-size: 0.9rem;
+      margin: 0.25rem 0 0;
     }
-    .controls button {
+
+    .font-controls {
+      display: inline-flex;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .font-controls button {
       background: var(--bg);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.35rem 0.75rem;
-      font-size: 0.9rem;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
     }
+
+    .font-controls button:hover {
+      border-color: var(--accent);
+    }
+
     .cards {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
       margin-bottom: 1rem;
     }
-    @media (min-width: 540px) {
-      .cards {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 0.9rem 1rem;
+      padding: 1rem;
     }
+
     .card-title {
       font-size: 0.85rem;
       font-weight: 700;
-      color: var(--muted);
       text-transform: uppercase;
-      letter-spacing: 0.03em;
-      margin: 0 0 0.25rem 0;
-    }
-    .card-value {
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin: 0 0 0.2rem 0;
-    }
-    .card-change.up {
-      color: var(--up);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .card-change.down {
-      color: var(--down);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .card-meta {
-      font-size: 0.8rem;
+      letter-spacing: 0.04em;
       color: var(--muted);
-      margin-top: 0.35rem;
-      overflow-wrap: break-word;
+      margin: 0 0 0.35rem;
     }
-    article {
+
+    .card-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin: 0 0 0.35rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .badge.up {
+      color: var(--up);
+      background: var(--up-bg);
+    }
+
+    .badge.down {
+      color: var(--down);
+      background: var(--down-bg);
+    }
+
+    .card-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.15rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
     }
-    article h2 {
-      font-size: 1.1rem;
-      margin: 1.25rem 0 0.5rem 0;
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.75rem;
       color: var(--accent);
     }
-    article h2:first-child {
-      margin-top: 0;
+
+    p {
+      margin: 0 0 0.85rem;
     }
-    article p {
-      margin: 0 0 0.95rem 0;
-      overflow-wrap: break-word;
-    }
-    article p:last-child {
+
+    p:last-child {
       margin-bottom: 0;
     }
-    .sources {
-      margin-top: 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem 1.15rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .sources h3 {
-      margin: 0 0 0.5rem 0;
-      font-size: 0.95rem;
-      color: var(--text);
-    }
-    .sources ul {
+
+    ul {
       margin: 0;
-      padding-left: 1.15rem;
+      padding-left: 1.2rem;
     }
-    .sources li {
-      margin-bottom: 0.35rem;
-      overflow-wrap: break-word;
+
+    li {
+      margin-bottom: 0.55rem;
     }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
     a {
       color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
       text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 0.5rem 0 1rem;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1 class="byline">Thursday December 10, 2026 by Gemini A.I.</h1>
-      <div class="status-badge">Market Close &mdash; Dow Tumbles 1,587 Points as AI Jitters Meet Rate-Hike Reality</div>
-      <div class="controls" aria-label="Text size controls">
-        <span>Text size:</span>
-        <button type="button" onclick="adjustFont(-2)" aria-label="Decrease font size">A-</button>
-        <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
-        <button type="button" onclick="adjustFont(2)" aria-label="Increase font size">A+</button>
+      <div class="header-top">
+        <h1>Financial News</h1>
+        <div class="font-controls" aria-label="Text size controls">
+          <button type="button" onclick="adjustFont(-2)">A-</button>
+          <button type="button" onclick="resetFont()">Reset</button>
+          <button type="button" onclick="adjustFont(2)">A+</button>
+        </div>
       </div>
+      <p class="byline">Friday, December 11, 2026 &middot; By Gemini A.I. &middot; U.S. Market Close (4:00 PM ET)</p>
     </header>
 
-    <section class="cards" aria-label="Major U.S. Market Benchmarks">
-      <div class="card">
-        <div class="card-title">Dow Jones (DJIA)</div>
-        <div class="card-value">49,148.59</div>
-        <div class="card-change down">-1,586.58 (-3.13%)</div>
-        <div class="card-meta">30d: -5.90% | 6m: -1.54% | ATH: -9.57%</div>
-      </div>
-      <div class="card">
-        <div class="card-title">S&amp;P 500</div>
-        <div class="card-value">7,046.57</div>
-        <div class="card-change down">-211.50 (-2.91%)</div>
-        <div class="card-meta">30d: -6.31% | 6m: -3.03% | ATH: -9.88%</div>
-      </div>
-      <div class="card">
-        <div class="card-title">Nasdaq Composite</div>
-        <div class="card-value">23,334.34</div>
-        <div class="card-change down">-729.04 (-3.03%)</div>
-        <div class="card-meta">30d: -6.91% | 6m: -7.29% | ATH: -15.45%</div>
-      </div>
+    <div class="cards">
+      <article class="card">
+        <p class="card-title">Dow Jones (DJIA)</p>
+        <p class="card-value">48,993.88</p>
+        <span class="badge down">-154.71 (-0.31%)</span>
+        <p class="card-meta">
+          Week: -1,766.91 (-3.5%) &middot; YTD: +1.9%<br>
+          30-Day: -6.65% &middot; 6-Mo: -3.65%<br>
+          9.85% below Aug 5 record (54,349.12)
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="card-title">S&amp;P 500</p>
+        <p class="card-value">7,066.17</p>
+        <span class="badge up">+19.60 (+0.28%)</span>
+        <p class="card-meta">
+          Week: -230.90 (-3.2%) &middot; YTD: +3.2%<br>
+          30-Day: -7.26% &middot; 6-Mo: -4.44%<br>
+          9.63% below Oct 6 record (7,818.93)
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="card-title">Nasdaq Composite</p>
+        <p class="card-value">23,587.96</p>
+        <span class="badge up">+253.62 (+1.09%)</span>
+        <p class="card-meta">
+          Week: -598.82 (-2.5%) &middot; YTD: +1.5%<br>
+          30-Day: -7.38% &middot; 6-Mo: -8.61%<br>
+          14.54% below Oct 6 record (27,599.89)
+        </p>
+      </article>
+    </div>
+
+    <section>
+      <h2>Market Summary &amp; Weekly Context</h2>
+      <p>
+        Wall Street finished a turbulent week on a mixed note Friday, December 11, 2026, as the S&amp;P 500 and Nasdaq Composite rebounded from Thursday's sharp selloff while the Dow Jones Industrial Average edged lower. The Dow slipped 154.71 points, or 0.31%, to 48,993.88 after trading between 48,968.95 and 49,501.76 on volume of 606.98 million shares. The S&amp;P 500 rose 19.60 points, or 0.28%, to 7,066.17, and the Nasdaq Composite climbed 253.62 points, or 1.09%, to 23,587.96. Meanwhile, the Russell 2000 slipped 6.87 points, or 0.3%, to 2,646.16.
+      </p>
+      <p>
+        Despite Friday's stabilization in technology shares, all three major benchmarks posted steep weekly losses: the Dow fell 3.5%, the S&amp;P 500 dropped 3.2%, and the Nasdaq declined 2.5%. The Nasdaq remains 14.54% below its October 6 all-time closing high of 27,599.89, keeping it firmly in correction territory, while the S&amp;P 500 and Dow sit 9.63% and 9.85% below their respective record closes.
+      </p>
     </section>
 
-    <article>
-      <h2>Market Summary</h2>
-      <p>United States stocks suffered a steep sell-off on Thursday, December 10, 2026, as renewed artificial intelligence infrastructure jitters collided with lingering Federal Reserve rate-hike concerns and November inflation data, handing the Dow its worst day in five weeks.</p>
-      <p>At Thursday's closing bell, the Dow Jones Industrial Average tumbled 1,586.58 points, or 3.13%, to finish at 49,148.59, dropping well below Wednesday's close of 50,735.17. Opening lower at 50,310.74 and touching an early high of 50,480.35, the blue-chip index slid as low as 49,106.27 on volume of 607.51 million shares.</p>
-      <p>The S&amp;P 500 sank 211.50 points, or 2.91%, to settle at 7,046.57 compared with Wednesday's finish of 7,258.07, posting its sharpest decline in nearly three weeks. After opening at 7,206.08 and briefly reaching 7,266.13, the broad market benchmark fell as low as 7,038.67 on volume of 3.28 billion shares.</p>
-      <p>The Nasdaq Composite plunged 729.04 points, or 3.03%, to close at 23,334.34 from Wednesday's close of 24,063.38. The tech-heavy index opened at 23,872.02, hit an intraday peak of 24,194.92, and slid to a low of 23,303.29 on volume of 7.06 billion shares.</p>
-
-      <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <p>From a broader historical perspective, Thursday's rout pushed all three benchmarks deeper below their all-time record closes. Over the trailing 30 days since November 10, the Dow Jones Industrial Average is down 5.90% and sits 9.57% below its August 5 record close of 54,349.12. The S&amp;P 500 has fallen 6.31% over the past 30 days, standing 9.88% below its October 6 peak of 7,818.93. The Nasdaq Composite remains entrenched in technical correction territory, down 6.91% over 30 days and 15.45% beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 10, the Dow is down 1.54%, the S&amp;P 500 is down 3.03%, and the Nasdaq is down 7.29%.</p>
-
-      <h2>AI Jitters, CPI Inflation &amp; Corporate Movers</h2>
-      <p>Artificial intelligence buildout worries and inflation figures drove Thursday's downturn. Sentiment soured after Nvidia-backed AI infrastructure firm Nscale paused construction on a West Virginia data center project, dragging down data-center suppliers including Caterpillar (-7.3%) and GE Vernova (-6.2%), while Nvidia slid following risk disclosures in its delayed quarterly filing. In earnings, Broadcom rallied on surging AI chip sales and strong revenue guidance, whereas Adobe fell after projecting flat creativity subscription growth for fiscal 2027. Meanwhile, the Bureau of Labor Statistics reported that November consumer prices dipped 0.1% month over month on an 8.6% drop in gasoline prices, though annual headline inflation held at 3.7% and core inflation stayed at 2.9%, keeping expectations alive for further Federal Reserve tightening in 2027.</p>
-
-      <h2>Bonds, Commodities &amp; Crypto</h2>
-      <p>In bond, commodity, and digital asset markets, safe-haven Treasury buying pulled the 10-year United States Treasury yield down to 4.92% from an intraday high of 4.99%. Brent crude oil edged up 0.2% to $89.91 per barrel, gold slipped toward $3,736 per ounce as the dollar strengthened, and Bitcoin fell below $48,000.</p>
-    </article>
-
-    <section class="sources">
-      <h3>Sources</h3>
+    <section>
+      <h2>Key Drivers: Oil Plunge, AI Stabilization &amp; Bonds</h2>
       <ul>
-        <li><a href="https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality" target="_blank" rel="noopener">CNN Business &mdash; Dow tumbles almost 1,600 points as rate hike reality collides with AI worries</a></li>
-        <li><a href="https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/" target="_blank" rel="noopener">BNN Bloomberg / AP &mdash; Wall Street sell-off, yields, oil &amp; Bitcoin</a></li>
-        <li><a href="https://www.morningstar.com/economy/november-cpi-report-shows-inflation-37-annual-rate" target="_blank" rel="noopener">Morningstar &mdash; November CPI Report Shows Inflation at a 3.7% Annual Rate</a></li>
-        <li><a href="https://www.cbsnews.com/news/cpi-report-inflation-november-2026/" target="_blank" rel="noopener">CBS News &mdash; U.S. inflation eased in November as energy costs drop</a></li>
-        <li><a href="https://unusualwhales.com/news/broadcom-avgo-dividend-buyback-stock-2026-12-10" target="_blank" rel="noopener">Unusual Whales &mdash; Broadcom &amp; Adobe Q4 FY2026 Earnings Movers</a></li>
+        <li><strong>Crude Oil &amp; Airlines:</strong> Brent crude fell 6% to $84.77 per barrel, touching a four-month low as the International Energy Agency flagged softer demand and oil continued flowing despite the Iran conflict, while U.S. WTI crude traded near $79.86 (<a href="https://thebusinessjournal.com/wall-street-selloff-oil-prices-ai-stocks/" target="_blank" rel="noopener noreferrer">AP / The Business Journal</a>). Lower fuel cost expectations sparked a rally in airlines, led by United Airlines (+10.8%) and American Airlines (+9.3%).</li>
+        <li><strong>AI &amp; Global Markets:</strong> After steep overnight drops across Asia&mdash;including Japan (-3.8%), South Korea's Kospi (-5.4%), and Taiwan (-5.12%)&mdash;and a softer European session, selling pressure in Nvidia and AI data-center stocks eased during U.S. trading (<a href="https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears" target="_blank" rel="noopener noreferrer">CNN Business</a>).</li>
+        <li><strong>Treasury Yields:</strong> The 10-year U.S. Treasury yield eased to 4.89% from 4.93% late Thursday and 5.08% a week earlier (<a href="https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/" target="_blank" rel="noopener noreferrer">BNN Bloomberg / AP</a>).</li>
       </ul>
     </section>
+
+    <section>
+      <h2>Corporate &amp; Washington Highlights</h2>
+      <ul>
+        <li><strong>Costco Wholesale:</strong> Costco reported fiscal first-quarter net sales of $74.36 billion, up 12.7% year over year, with comparable sales rising 11.0% and earnings per share reaching $5.66 (<a href="https://www.heygotrade.com/en/news/shutdown-deadline-tonight-after-the-dows-1587-point-drop/" target="_blank" rel="noopener noreferrer">Gotrade</a>).</li>
+        <li><strong>Shutdown Deadline:</strong> In Washington, the Senate moved toward a Friday vote on a House-passed stopgap funding bill through March 19 ahead of tonight's midnight shutdown deadline, backed by Majority Leader John Thune and Minority Leader Chuck Schumer (<a href="https://www.heygotrade.com/en/news/shutdown-deadline-tonight-after-the-dows-1587-point-drop/" target="_blank" rel="noopener noreferrer">Gotrade</a>).</li>
+      </ul>
+    </section>
+
+    <footer>
+      Sources: <a href="https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-friday-12112026/616-eb9675aa-da88-4e3e-925a-3c5abc8d9c23" target="_blank" rel="noopener noreferrer">AP News / KVUE</a> &middot;
+      <a href="https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears" target="_blank" rel="noopener noreferrer">CNN Business</a> &middot;
+      <a href="https://thebusinessjournal.com/wall-street-selloff-oil-prices-ai-stocks/" target="_blank" rel="noopener noreferrer">The Business Journal / AP</a> &middot;
+      <a href="https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/" target="_blank" rel="noopener noreferrer">BNN Bloomberg / AP</a> &middot;
+      <a href="https://www.heygotrade.com/en/news/shutdown-deadline-tonight-after-the-dows-1587-point-drop/" target="_blank" rel="noopener noreferrer">Gotrade</a>
+    </footer>
   </div>
 
   <script>
