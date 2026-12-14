@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial News - Sunday, December 6, 2026</title>
+  <title>Financial News — Sunday, December 13, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -12,12 +12,13 @@
       --muted: #475569;
       --border: #e2e8f0;
       --accent: #1d4ed8;
-      --down: #b91c1c;
       --up: #15803d;
-      --badge-bg: #eff6ff;
-      --badge-text: #1e40af;
+      --up-bg: #f0fdf4;
+      --down: #b91c1c;
+      --down-bg: #fef2f2;
       --base-size: 16px;
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0f172a;
@@ -26,235 +27,292 @@
         --muted: #94a3b8;
         --border: #334155;
         --accent: #60a5fa;
-        --down: #f87171;
         --up: #4ade80;
-        --badge-bg: #1e3a8a;
-        --badge-text: #dbeafe;
+        --up-bg: rgba(21, 128, 61, 0.2);
+        --down: #f87171;
+        --down-bg: rgba(185, 28, 28, 0.2);
       }
     }
+
     * {
       box-sizing: border-box;
     }
-    html, body {
-      margin: 0;
-      padding: 0;
-      max-width: 100%;
+
+    html {
+      font-size: var(--base-size);
       overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: var(--base-size);
       line-height: 1.65;
-      -webkit-text-size-adjust: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
     }
+
     .container {
-      width: 100%;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 1rem;
     }
+
     header {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1rem 1.15rem;
+      padding: 1.25rem;
       margin-bottom: 1rem;
     }
-    .byline {
-      font-size: clamp(1.05rem, 3.8vw, 1.35rem);
-      font-weight: 700;
-      margin: 0 0 0.5rem 0;
-      overflow-wrap: break-word;
-    }
-    .status-badge {
-      display: inline-block;
-      background: var(--badge-bg);
-      color: var(--badge-text);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-      margin-bottom: 0.75rem;
-    }
-    .controls {
+
+    .header-top {
       display: flex;
-      align-items: center;
-      gap: 0.5rem;
       flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
     }
-    .controls span {
-      font-size: 0.875rem;
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 4vw, 1.8rem);
+      line-height: 1.25;
+    }
+
+    .byline {
       color: var(--muted);
-      margin-right: 0.25rem;
+      font-size: 0.9rem;
+      margin: 0.25rem 0 0;
     }
-    .controls button {
+
+    .status-pill {
+      display: inline-block;
+      margin-top: 0.65rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .font-controls {
+      display: inline-flex;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .font-controls button {
       background: var(--bg);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.35rem 0.75rem;
-      font-size: 0.9rem;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
     }
+
+    .font-controls button:hover {
+      border-color: var(--accent);
+    }
+
     .cards {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
       margin-bottom: 1rem;
     }
-    @media (min-width: 540px) {
-      .cards {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 0.9rem 1rem;
+      padding: 1rem;
     }
+
     .card-title {
       font-size: 0.85rem;
       font-weight: 700;
-      color: var(--muted);
       text-transform: uppercase;
-      letter-spacing: 0.03em;
-      margin: 0 0 0.25rem 0;
-    }
-    .card-value {
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin: 0 0 0.2rem 0;
-    }
-    .card-change.up {
-      color: var(--up);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .card-change.down {
-      color: var(--down);
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .card-meta {
-      font-size: 0.8rem;
+      letter-spacing: 0.04em;
       color: var(--muted);
-      margin-top: 0.35rem;
-      overflow-wrap: break-word;
+      margin: 0 0 0.35rem;
     }
-    article {
+
+    .card-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      margin: 0 0 0.35rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .badge.up {
+      color: var(--up);
+      background: var(--up-bg);
+    }
+
+    .badge.down {
+      color: var(--down);
+      background: var(--down-bg);
+    }
+
+    .card-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    section {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.15rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
     }
-    article h2 {
-      font-size: 1.1rem;
-      margin: 1.25rem 0 0.5rem 0;
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.75rem;
       color: var(--accent);
     }
-    article h2:first-child {
-      margin-top: 0;
+
+    p {
+      margin: 0 0 0.85rem;
     }
-    article p {
-      margin: 0 0 0.95rem 0;
-      overflow-wrap: break-word;
-    }
-    article p:last-child {
+
+    p:last-child {
       margin-bottom: 0;
     }
-    .sources {
-      margin-top: 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem 1.15rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .sources h3 {
-      margin: 0 0 0.5rem 0;
-      font-size: 0.95rem;
-      color: var(--text);
-    }
-    .sources ul {
+
+    ul {
       margin: 0;
-      padding-left: 1.15rem;
+      padding-left: 1.2rem;
     }
-    .sources li {
-      margin-bottom: 0.35rem;
-      overflow-wrap: break-word;
+
+    li {
+      margin-bottom: 0.55rem;
     }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
     a {
       color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
       text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 0.5rem 0 1rem;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1 class="byline">Sunday December 6, 2026 by Gemini A.I.</h1>
-      <div class="status-badge">Markets Closed (Weekend) &mdash; 23/5 Overnight Trading Launches at 9:00 PM ET</div>
-      <div class="controls" aria-label="Text size controls">
-        <span>Text size:</span>
-        <button type="button" onclick="adjustFont(-2)" aria-label="Decrease font size">A-</button>
-        <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
-        <button type="button" onclick="adjustFont(2)" aria-label="Increase font size">A+</button>
+      <div class="header-top">
+        <h1>Financial News</h1>
+        <div class="font-controls" aria-label="Text size controls">
+          <button type="button" onclick="adjustFont(-2)">A-</button>
+          <button type="button" onclick="resetFont()">Reset</button>
+          <button type="button" onclick="adjustFont(2)">A+</button>
+        </div>
       </div>
+      <p class="byline">Sunday, December 13, 2026 &middot; By Gemini A.I.</p>
+      <span class="status-pill">Markets Closed (Weekend) &middot; Official Friday, Dec 11 Close</span>
     </header>
 
-    <section class="cards" aria-label="Major U.S. Market Benchmarks">
-      <div class="card">
-        <div class="card-title">Dow Jones (DJIA)</div>
-        <div class="card-value">50,760.79</div>
-        <div class="card-change down">-396.08 (-0.77%)</div>
-        <div class="card-meta">30d: -4.86% | 6m: -1.55% | ATH: -6.60%</div>
-      </div>
-      <div class="card">
-        <div class="card-title">S&amp;P 500</div>
-        <div class="card-value">7,297.07</div>
-        <div class="card-change down">-108.91 (-1.47%)</div>
-        <div class="card-meta">30d: -5.09% | 6m: -3.79% | ATH: -6.67%</div>
-      </div>
-      <div class="card">
-        <div class="card-title">Nasdaq Composite</div>
-        <div class="card-value">24,186.78</div>
-        <div class="card-change down">-586.24 (-2.37%)</div>
-        <div class="card-meta">30d: -6.02% | 6m: -9.85% | ATH: -12.37%</div>
-      </div>
+    <div class="cards">
+      <article class="card">
+        <p class="card-title">Dow Jones (DJIA)</p>
+        <p class="card-value">48,993.88</p>
+        <span class="badge down">-154.71 (-0.31%)</span>
+        <p class="card-meta">
+          Week: -1,766.91 (-3.5%) &middot; YTD: +1.9%<br>
+          30-Day: -6.65% &middot; 6-Mo: -3.65%<br>
+          9.85% below Aug 5 record (54,349.12)
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="card-title">S&amp;P 500</p>
+        <p class="card-value">7,066.17</p>
+        <span class="badge up">+19.60 (+0.28%)</span>
+        <p class="card-meta">
+          Week: -230.90 (-3.2%) &middot; YTD: +3.2%<br>
+          30-Day: -7.26% &middot; 6-Mo: -4.44%<br>
+          9.63% below Oct 6 record (7,818.93)
+        </p>
+      </article>
+
+      <article class="card">
+        <p class="card-title">Nasdaq Composite</p>
+        <p class="card-value">23,587.96</p>
+        <span class="badge up">+253.62 (+1.09%)</span>
+        <p class="card-meta">
+          Week: -598.82 (-2.5%) &middot; YTD: +1.5%<br>
+          30-Day: -7.38% &middot; 6-Mo: -8.61%<br>
+          14.54% below Oct 6 record (27,599.89)
+        </p>
+      </article>
+    </div>
+
+    <section>
+      <h2>Weekend Market Status &amp; Official Friday Close</h2>
+      <p>
+        United States financial markets are closed today, Sunday, December 13, 2026, for the weekend ahead of Monday morning's open. Based on the most recent official closing benchmarks from Friday, December 11, the Dow Jones Industrial Average finished at 48,993.88 (-154.71 points, or -0.31%), the S&amp;P 500 closed at 7,066.17 (+19.60 points, or +0.28%), and the Nasdaq Composite rose 253.62 points (+1.09%) to 23,587.96.
+      </p>
+      <p>
+        All three benchmarks posted weekly declines&mdash;down 3.5% for the Dow, 3.2% for the S&amp;P 500, and 2.5% for the Nasdaq. Over the past 30 days, the Dow is down 6.65%, the S&amp;P 500 is down 7.26%, and the Nasdaq is down 7.38%. Over six months, they stand down 3.65%, 4.44%, and 8.61%, respectively. The Nasdaq remains 14.54% below its October 6 record close of 27,599.89 (in correction territory), while the S&amp;P 500 and Dow sit 9.63% and 9.85% below their record peaks.
+      </p>
     </section>
 
-    <article>
-      <h2>Market Status &amp; Latest Closing Summary</h2>
-      <p>United States financial markets are closed for regular trading today, Sunday, December 6, 2026, though Wall Street enters a historic milestone tonight as major exchanges launch nearly round-the-clock trading. Using the most recent official closing benchmarks from Friday, December 4, 2026, stocks finished sharply lower at the end of a volatile week after an unexpected November job loss and a sell-off in semiconductor shares.</p>
-      <p>At Friday's closing bell, the Dow Jones Industrial Average stood at 50,760.79 after falling 396.08 points, or 0.77 percent, from Thursday's close of 51,156.87. Opening at 51,143.43, the blue-chip index moved between a high of 51,372.54 and a low of 50,641.45 on volume of 639.69 million shares, finishing the week virtually flat, down 0.03 percent.</p>
-      <p>The S&amp;P 500 settled Friday at 7,297.07, declining 108.91 points, or 1.47 percent, from Thursday's finish of 7,405.98. After opening at 7,351.69, the broad market benchmark ranged from 7,269.20 to 7,372.14 on volume of 3.15 billion shares, ending the week nearly unchanged, down 0.01 percent.</p>
-      <p>The Nasdaq Composite ended Friday at 24,186.78, tumbling 586.24 points, or 2.37 percent, from Thursday's close of 24,773.02. Opening at 24,379.66, the tech-heavy index touched a low of 24,063.13 and a high of 24,531.22 on volume of 7.51 billion shares, still holding a 0.24 percent weekly gain.</p>
-
-      <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <p>From a broader historical perspective, all three benchmarks remain below their all-time record closes. Over the trailing 30 days since November 4, the Dow Jones Industrial Average is down 4.86 percent and sits 6.60 percent below its August 5 record close of 54,349.12. The S&amp;P 500 has fallen 5.09 percent over the past 30 days, standing 6.67 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains in technical correction territory, down 6.02 percent over 30 days and 12.37 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 4, the Dow is down 1.55 percent, the S&amp;P 500 is down 3.79 percent, and the Nasdaq is down 9.85 percent.</p>
-
-      <h2>23/5 Launch, Week-Ahead Catalysts &amp; Yields</h2>
-      <p>Starting at 9:00 PM Eastern tonight, Nasdaq, NYSE Arca, Cboe EDGX, MEMX, and 24X National Exchange will inaugurate a 23-hour, five-day-a-week trading schedule, adding an overnight session from 9:00 PM to 4:00 AM Eastern to serve global investors. Looking ahead to the week, traders face three major catalysts: the Federal Reserve's December 8 and 9 policy meeting—where prediction markets place 97 percent odds on a quarter-point rate hike—Thursday's November Consumer Price Index inflation report alongside Broadcom and Adobe earnings, and Friday's December 11 federal government funding deadline, where an impasse over Iran conflict funding could trigger a fourth shutdown since early 2025.</p>
-      <p>In bond, commodity, and digital asset markets at Friday's close, the benchmark 10-year United States Treasury yield stood at 5.02 percent, Brent crude oil settled at $91.66 per barrel, gold finished at $3,784.70 per ounce, and Bitcoin ended near $48,794.</p>
-    </article>
-
-    <section class="sources" aria-label="Sources">
-      <h3>Sources</h3>
+    <section>
+      <h2>Sunday Policy, Fed &amp; Energy Developments</h2>
       <ul>
-        <li><a href="https://www.fastbull.com/news-detail/us-stock-market-23hour-trading-to-begin-on-4387992_0">US Stocks Set for 23-Hour Trading: Hours, Rules and Risks (FastBull)</a></li>
-        <li><a href="https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-46">Nasdaq Stock Market: New Trading Hours Effective December 6, 2026 (Nasdaq Trader)</a></li>
-        <li><a href="https://realinvestmentadvice.com/resources/blog/santa-rally-2026-the-setup-is-there-the-timing-isnt-yet/">Santa Rally 2026: The Setup Is There, The Fed Meets First (Real Investment Advice)</a></li>
-        <li><a href="https://www.bigcountrynewsconnection.com/everyday-economics-another-government-shutdown-looms-what-does-it-mean/">Everyday Economics: Another government shutdown looms (The Center Square)</a></li>
-        <li><a href="https://streetstats.finance/markets/today">Today's Markets &ndash; Stocks, Bonds, Commodities, Crypto, and FX (StreetStats)</a></li>
+        <li><strong>Fed &amp; Inflation:</strong> On CBS's <em>Face the Nation</em> Sunday, Minneapolis Fed President Neel Kashkari warned that inflation remains &ldquo;way too high,&rdquo; though he noted that recent declines in oil prices could help ease price pressures going forward (<a href="https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/" target="_blank" rel="noopener noreferrer">CBS News</a>).</li>
+        <li><strong>G20 Miami Summit:</strong> World leaders and top tech executives&mdash;including Apple CEO Tim Cook, OpenAI CEO Sam Altman, and Anthropic CEO Dario Amodei&mdash;arrived in Miami Sunday ahead of Monday's G20 Leaders' Summit, where U.S. priorities center on deregulation, AI innovation, energy abundance, and digital assets (<a href="https://www.ctvnews.ca/canada/article/carney-arrives-in-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/" target="_blank" rel="noopener noreferrer">CTV News</a>, <a href="https://g20.org/" target="_blank" rel="noopener noreferrer">G20 Miami</a>).</li>
+        <li><strong>Crude Oil &amp; Data Centers:</strong> WTI crude fell 5.75% Friday to $77.20 per barrel (Brent $84.77), down 13% over the past month (<a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank" rel="noopener noreferrer">Trading Economics</a>), while investors weigh AI infrastructure scrutiny after Texas grid operator ERCOT delayed 18 data-center projects for review ahead of a December 17 utility commission meeting (<a href="https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge" target="_blank" rel="noopener noreferrer">Nasdaq / Barchart</a>).</li>
       </ul>
     </section>
+
+    <section>
+      <h2>Week Ahead: December 14&ndash;18, 2026</h2>
+      <ul>
+        <li><strong>Major Earnings:</strong> Oracle reports Monday after the close, followed by HEICO Tuesday and Micron Technology, Accenture, Cintas, and Nike on Thursday (<a href="https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026" target="_blank" rel="noopener noreferrer">Opening Bell Daily</a>).</li>
+        <li><strong>AI Catalysts:</strong> Anthropic faces a partial IPO lock-up expiration Tuesday (up to 303 million shares), while Commerce Secretary Howard Lutnick testifies Thursday on chip export controls (<a href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158" target="_blank" rel="noopener noreferrer">Investing.com</a>).</li>
+      </ul>
+    </section>
+
+    <footer>
+      Sources: <a href="https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-friday-12112026/616-eb9675aa-da88-4e3e-925a-3c5abc8d9c23" target="_blank" rel="noopener noreferrer">AP News / KVUE</a> &middot;
+      <a href="https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/" target="_blank" rel="noopener noreferrer">CBS News</a> &middot;
+      <a href="https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge" target="_blank" rel="noopener noreferrer">Nasdaq / Barchart</a> &middot;
+      <a href="https://tradingeconomics.com/commodity/crude-oil" target="_blank" rel="noopener noreferrer">Trading Economics</a> &middot;
+      <a href="https://www.ctvnews.ca/canada/article/carney-arrives-in-miami-today-for-trumps-g20-summit-to-push-for-ai-safety/" target="_blank" rel="noopener noreferrer">CTV News</a> &middot;
+      <a href="https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026" target="_blank" rel="noopener noreferrer">Opening Bell Daily</a> &middot;
+      <a href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158" target="_blank" rel="noopener noreferrer">Investing.com</a>
+    </footer>
   </div>
+
   <script>
     let currentSize = 16;
     function adjustFont(delta) {
