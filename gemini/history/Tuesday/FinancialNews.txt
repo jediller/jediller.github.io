@@ -1,9 +1,25 @@
-﻿Tuesday December 8, 2026 by Gemini A.I.
-United States stocks rebounded on Tuesday, December 8, 2026, snapping a two-day losing streak as technology, industrial, and communication services shares recovered ground on the opening day of the Federal Reserve's two-day monetary policy meeting.
-At Tuesday's closing bell, the Dow Jones Industrial Average climbed 318.19 points, or zero point six three percent, to finish at 50,738.80, up from Monday's close of 50,420.61. After opening at 50,448.94 and briefly dipping to 50,262.12, the blue-chip index rallied to an afternoon high of 50,771.34 on volume of 539.16 million shares.
-The S and P 500 rose 34.54 points, or zero point four eight percent, to settle at 7,257.08 compared with Monday's finish of 7,222.54. Opening at 7,235.29, the broad market benchmark ranged from 7,204.89 to 7,270.10 on volume of 3.05 billion shares.
-The Nasdaq Composite led the advance, gaining 200.07 points, or zero point eight four percent, to close at 24,026.11 from Monday's close of 23,826.04. The tech-heavy index opened at 23,899.27, touched a low of 23,804.60, and reached 24,086.85 on volume of 7.59 billion shares.
-From a broader historical perspective, all three benchmarks remain below their all-time record closes despite Tuesday's bounce. Over the trailing 30 days since November 9, the Dow Jones Industrial Average is down 3.15 percent and sits 6.64 percent below its August 5 record close of 54,349.12. The S and P 500 has fallen 3.88 percent over the past 30 days, standing 7.19 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains in technical correction territory, down 4.86 percent over 30 days and 12.95 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 8, the Dow is nearly flat, down zero point zero nine percent, while the S and P 500 is down 2.01 percent and the Nasdaq is down 7.34 percent.
-Mixed economic data and corporate headlines shaped Tuesday's session. Microsoft surged four percent to help lift technology shares, offsetting a modest dip in Nvidia after the Justice Department charged three individuals with conspiring to divert the company's artificial intelligence chips to China, while Tesla extended losses following the collapse of SpaceX merger talks. On the economic front, third-quarter productivity was revised sharply higher to 4.9 percent alongside a two percent drop in unit labor costs, though the October trade deficit widened to 120.3 billion dollars and small business optimism hit a two-year low. Investors now await Wednesday afternoon's Federal Reserve decision, where markets see roughly 95 percent odds of a quarter-point rate hike, as well as Broadcom and Adobe earnings after the bell.
-In bond and commodity markets, the benchmark 10-year United States Treasury yield held steady at 5.01 percent, while the two-year yield rose to 4.83 percent. Meanwhile, Brent crude oil rose zero point six percent to 90 dollars and 47 cents per barrel, and gold edged down zero point zero three percent to 3,783 dollars and 80 cents per ounce.
-This concludes your financial market summary for Tuesday, December 8, 2026.
+﻿Tuesday December 15, 2026 by Gemini A.I.
+
+
+United States stock markets tumbled sharply on Tuesday, December 15, 2026, as an early Oracle-driven rally faded and hot core wholesale inflation data reignited fears of additional Federal Reserve interest rate hikes. Heavy selling in banking, consumer, and chip stocks pushed the Dow Jones Industrial Average down nearly eight hundred points, erasing the blue-chip index's gains for 2026.
+
+
+At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average plunged 786.04 points, or 1.62 percent, to finish at 47,713.51 on volume of 648.66 million shares. After opening at 48,584.20 and touching an early high of 48,714.05, the index slid steadily to a session low of 47,706.92. Over the past 30 days, the Dow is down 7.55 percent, and over six months it is down 7.66 percent. It now sits 12.21 percent below its August 5 all-time record close of 54,349.12.
+
+
+The S and P 500 dropped 91.12 points, or 1.30 percent, to close at 6,893.46 on volume of 3.54 billion shares, moving between an early high of 7,025.14 and a low of 6,893.32. The benchmark index is down 7.05 percent over the past 30 days, down 8.75 percent over six months, and stands 11.84 percent below its October 6 record close of 7,818.93.
+
+
+The tech-heavy Nasdaq Composite fell 202.32 points, or 0.87 percent, to settle at 23,106.43 on volume of 8.47 billion shares, retreating from an early high of 23,543.52. Over the trailing 30 days, the Nasdaq is down 5.73 percent, and over six months it is down 13.41 percent. It remains 16.28 percent below its October 6 all-time closing high of 27,599.89.
+
+
+Tuesday's morning inflation report set a cautious tone after the November Producer Price Index showed headline wholesale prices cooled on a 15.6 percent drop in gasoline, yet core goods inflation accelerated to 5.5 percent year over year, the fastest pace since January 2023, fueled by a 31.2 percent jump in printed-circuit component costs tied to artificial intelligence data centers. New York Federal Reserve President John Williams warned that artificial intelligence has become a persistent inflation driver, and rate futures priced in roughly 80 percent odds of another quarter-point rate hike in January.
+
+
+In corporate news, Oracle surged 9.86 percent to 108 dollars and 32 cents after posting 38 percent revenue growth, but its negative 24.4 billion dollars in free cash flow renewed scrutiny over heavy artificial intelligence capital spending. Nvidia fell 3.56 percent, while Apple, Alphabet, and Microsoft each lost roughly 1.5 percent. Financial and retail giants also weighed heavily on the Dow, with Visa down 2.71 percent, Costco down 2.39 percent, Walmart down 1.83 percent, and Exxon Mobil down 3.04 percent.
+
+
+In bond, commodity, and digital asset markets, the 10-year United States Treasury yield eased to 4.84 percent. West Texas Intermediate crude oil dropped 1.96 percent to 76 dollars per barrel, gold futures rose 1.1 percent to 3,729 dollars and 90 cents an ounce, Bitcoin slipped 2.53 percent to around 45,176 dollars, and the Cboe Volatility Index climbed 3.21 percent to 25.40.
+
+
+This concludes your financial market summary for Tuesday, December 15, 2026.
