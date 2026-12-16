@@ -1,38 +1,46 @@
-﻿Thursday November 26, 2026 by Gemini A.I.
-Markets Closed (Thanksgiving Day) — Official Wednesday, Nov. 25 Closing Benchmarks
-Text size: A- Reset A+
+﻿Financial News
+A- Reset A+
+Wednesday, December 16, 2026 · by Gemini A.I.
+Market Close (4:00 PM ET) · Chip Rally Sparks Broad Rebound
 
 
 Dow Jones (DJIA)
-50,182.95
-+164.25 (+0.33%)
-30d: -4.16% | 6m: -0.55% | ATH: -7.67%
-
-
+47,916.42
++202.91 (+0.43%)
+Vol: 736.26M · High: 48,094.78
+30-Day: -7.15% · 6-Mo: -7.27%
+11.84% below Aug 5 ATH (54,349.12)
 S&P 500
-7,182.78
--18.31 (-0.25%)
-30d: -6.43% | 6m: -4.47% | ATH: -8.14%
-
-
+6,974.08
++80.62 (+1.17%)
+Vol: 3.91B · High: 6,993.77
+30-Day: -5.97% · 6-Mo: -7.68%
+10.81% below Oct 6 ATH (7,818.93)
 Nasdaq Composite
-23,585.80
--147.74 (-0.62%)
-30d: -9.87% | 6m: -11.52% | ATH: -14.54%
-Market Status & Latest Closing Summary
-United States financial markets are closed today, Thursday, November 26, 2026, in observance of the Thanksgiving Day holiday. Using the most recent official closing benchmarks from Wednesday, November 25, 2026, major U.S. stock indexes finished mixed after staging a dramatic intraday comeback that erased steep morning losses triggered by stubborn inflation data, fresh tariff proposals, and early semiconductor weakness.
-At Wednesday's closing bell, the Dow Jones Industrial Average finished up 164.25 points, or 0.33 percent, at 50,182.95, building on Tuesday's close of 50,018.70. After opening down at 49,469.86 and dropping more than 1,100 points to an intraday low of 48,913.74, the blue-chip index rallied as high as 50,395.24 on volume of 754.71 million shares.
-The S&P 500 recovered most of a 3 percent morning slide to close down just 18.31 points, or 0.25 percent, at 7,182.78 compared with Tuesday's finish of 7,201.09. Opening at 7,060.33, the broad market benchmark touched a low of 6,970.11 before climbing to 7,199.31 on volume of 3.47 billion shares.
-The Nasdaq Composite pared an early drop of more than 4 percent to finish down 147.74 points, or 0.62 percent, at 23,585.80 from Tuesday's close of 23,733.54. The tech-heavy index opened at 22,948.48, dropped to a low of 22,632.40, and rebounded to 23,627.45 on heavy volume of 9.76 billion shares.
+23,448.50
++342.07 (+1.48%)
+Vol: 8.39B · High: 23,543.52
+30-Day: -4.33% · 6-Mo: -12.13%
+15.04% below Oct 6 ATH (27,599.89)
+Market Summary
+United States stock markets staged a strong rebound on Wednesday, December 16, 2026, snapping a multi-day losing streak as semiconductor and artificial intelligence shares rallied on hopes for expanded United States chip exports to China. While Wednesday's advance did not fully erase losses from earlier in the week, it helped stabilize sentiment near year-end.
+At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average rose 202.91 points (+0.43%) to 47,916.42, the S&P 500 climbed 80.62 points (+1.17%) to finish just shy of 7,000 at 6,974.08, and the Nasdaq Composite jumped 342.07 points (+1.48%) to settle at 23,448.50.
 30-Day, 6-Month & All-Time High Context
-From a broader historical perspective, all three benchmarks remain below their all-time record closes. Over the trailing 30 days since October 26, the Dow Jones Industrial Average is down 4.16 percent and sits 7.67 percent below its August 5 record close of 54,349.12. The S&P 500 has fallen 6.43 percent over the past 30 days, standing 8.14 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains in technical correction territory, down 9.87 percent over 30 days and 14.54 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since May 26, all three benchmarks also sit in negative territory, with the Dow down 0.55 percent, the S&P 500 down 4.47 percent, and the Nasdaq down 11.52 percent.
-Key Drivers, Yields & Commodities
-Market-moving factors ahead of the holiday break centered on inflation, trade policy, and technology earnings sentiment. Wednesday's October Personal Consumption Expenditures report showed headline inflation accelerating to 3.8 percent year over year and core inflation rising 3.3 percent, slightly above forecasts, while third-quarter gross domestic product was revised up to 4.3 percent annualized growth. Those readings reinforced near-certain market expectations for a December Federal Reserve interest rate hike. Simultaneously, the Office of the United States Trade Representative proposed new Section 301 tariffs on 14 trading partners, including rates up to 35 percent on Vietnam, 25 percent on India, 20 percent on China, and 15 percent on the European Union and Japan, pending January hearings. In technology, Nvidia shares fell 3.91 percent after S&P Global placed its credit rating on watch, though broader semiconductor losses narrowed into the close.
-In bond and commodity markets, safe-haven buying pushed the benchmark 10-year United States Treasury yield down 6 basis points to 4.85 percent, while the 2-year yield dipped to 4.61 percent. Meanwhile, Brent crude oil jumped 3.51 percent to settle at $94.61 per barrel following a Houthi attack on Saudi Arabia's largest refinery, with West Texas Intermediate crude trading near $83 to $85 per barrel. United States stock markets will reopen on Friday, November 27, for a shortened Black Friday session closing early at 1:00 PM Eastern, with bond markets closing at 2:00 PM Eastern.
+Despite Wednesday's bounce, all three major benchmarks remain well below their record highs and in negative territory over both the 30-day and 6-month windows:
+* Dow Jones (DJIA): Down 7.15% over 30 days and 7.27% over 6 months; sits 11.84% below its August 5 all-time closing high of 54,349.12.
+* S&P 500: Down 5.97% over 30 days and 7.68% over 6 months; stands 10.81% below its October 6 record close of 7,818.93.
+* Nasdaq Composite: Down 4.33% over 30 days and 12.13% over 6 months; remains 15.04% below its October 6 all-time closing high of 27,599.89, staying in technical correction territory.
+Key Drivers, Chips & Economic Backdrop
+Chipmakers powered Wednesday's turnaround after President Donald Trump signaled at the Group of Twenty summit in Miami that Washington is willing to export more advanced chips to China. Nvidia rebounded off a fresh 52-week low of $118.25, while AMD surged 9.30% and Arm Holdings climbed 9.17%.
+Micron Technology jumped 7.87% ahead of its quarterly earnings report Thursday, boosted further by news of an $8.5 billion agreement with Apple to manufacture specialized LPDDR5X memory in Manassas, Virginia, starting in 2028. Broadcom gained 3.07% to $360.68 amid reports of a custom artificial intelligence chip partnership with SpaceX.
+Still, mixed manufacturing and consumer spending data kept gains in check, alongside lingering caution over Federal Reserve interest rate policy after Tuesday's hot core Producer Price Index report reinforced expectations for additional rate hikes in 2027.
+Bonds, Commodities & Volatility
+In bond, commodity, and volatility markets, the 10-year United States Treasury yield rose toward 4.89%. West Texas Intermediate crude oil traded near $75.92 per barrel, while Brent crude held near $85.88. Gold futures settled at $3,638.80 per ounce, and the Cboe Volatility Index (VIX) fell 6.42% to 23.77.
 Sources
-* How major US stock indexes fared Wednesday 11/25/2026 (AP News)
-* 2026 US Stock Market Holiday Schedule (Nasdaq)
-* Closing Look — Wednesday, November 25, 2026 (CappNotes)
-* New Tariffs List by Country Under Section 301 (StockTitan)
-* Wall Street rebounds as AI stock sell-off eases (The Business Journal)
-* The US Economy Is Strong — Q3 GDP, PCE & AI Capex (Investing.com)
+* The Motley Fool — Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes
+* Around Prague / Market Recap — Nasdaq Jumps 1.48%, S&P 500 Gains 1.17%
+* STL.News — Stock Market Closing Report: Dec. 16, 2026
+* MacRumors — Apple Strikes $8.5 Billion US-Made Memory Deal with Micron
+* FinanceFeeds — Broadcom Rises 3.07% on Reported SpaceX AI Chip Deal
+* STL.News — Treasury Yields, Dollar & Gold Settlement Dec. 16, 2026
+Wednesday, December 16, 2026 · Generated by Gemini A.I.
