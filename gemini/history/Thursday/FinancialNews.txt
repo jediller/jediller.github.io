@@ -1,9 +1,25 @@
-﻿Thursday December 10, 2026 by Gemini A.I.
-United States stocks suffered a steep sell-off on Thursday, December 10, 2026, as renewed artificial intelligence infrastructure jitters collided with lingering Federal Reserve rate-hike concerns and November inflation data, handing the Dow its worst day in five weeks.
-At Thursday's closing bell, the Dow Jones Industrial Average tumbled 1,586.58 points, or 3.13 percent, to finish at 49,148.59, dropping well below Wednesday's close of 50,735.17. Opening lower at 50,310.74 and touching an early high of 50,480.35, the blue-chip index slid as low as 49,106.27 on volume of 607.51 million shares.
-The S and P 500 sank 211.50 points, or 2.91 percent, to settle at 7,046.57 compared with Wednesday's finish of 7,258.07, posting its sharpest decline in nearly three weeks. After opening at 7,206.08 and briefly reaching 7,266.13, the broad market benchmark fell as low as 7,038.67 on volume of 3.28 billion shares.
-The Nasdaq Composite plunged 729.04 points, or 3.03 percent, to close at 23,334.34 from Wednesday's close of 24,063.38. The tech-heavy index opened at 23,872.02, hit an intraday peak of 24,194.92, and slid to a low of 23,303.29 on volume of 7.06 billion shares.
-From a broader historical perspective, Thursday's rout pushed all three benchmarks deeper below their all-time record closes. Over the trailing 30 days since November 10, the Dow Jones Industrial Average is down 5.90 percent and sits 9.57 percent below its August 5 record close of 54,349.12. The S and P 500 has fallen 6.31 percent over the past 30 days, standing 9.88 percent below its October 6 peak of 7,818.93. The Nasdaq Composite remains entrenched in technical correction territory, down 6.91 percent over 30 days and 15.45 percent beneath its October 6 record high of 27,599.89. Over the trailing six-month window since June 10, the Dow is down 1.54 percent, the S and P 500 is down 3.03 percent, and the Nasdaq is down 7.29 percent.
-Artificial intelligence buildout worries and inflation figures drove Thursday's downturn. Sentiment soured after Nvidia-backed AI infrastructure firm Nscale paused construction on a West Virginia data center project, dragging down data-center suppliers including Caterpillar, which fell 7.3 percent, and GE Vernova, which dropped 6.2 percent, while Nvidia slid following risk disclosures in its delayed quarterly filing. In earnings, Broadcom rallied on surging AI chip sales and strong revenue guidance, whereas Adobe fell after projecting flat creativity subscription growth for fiscal 2027. Meanwhile, the Bureau of Labor Statistics reported that November consumer prices dipped zero point one percent month over month on an 8.6 percent drop in gasoline prices, though annual headline inflation held at 3.7 percent and core inflation stayed at 2.9 percent, keeping expectations alive for further Federal Reserve tightening in 2027.
-In bond, commodity, and digital asset markets, safe-haven Treasury buying pulled the 10-year United States Treasury yield down to 4.92 percent from an intraday high of 4.99 percent. Brent crude oil edged up zero point two percent to 89 dollars and 91 cents per barrel, gold slipped toward 3,736 dollars per ounce as the dollar strengthened, and Bitcoin fell below 48,000 dollars.
-This concludes your financial market summary for Thursday, December 10, 2026.
+﻿Thursday December 17, 2026 by Gemini A.I.
+
+
+United States stock markets roared higher on Thursday, December 17, 2026, posting their biggest single-day gain since November 23 as fears surrounding Nvidia eased and renewed confidence surged back into artificial intelligence and semiconductor shares. The Dow Jones Industrial Average jumped more than one thousand points, while the Nasdaq Composite rallied over four percent.
+
+
+At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average climbed 1,057.37 points, or 2.21 percent, to finish at 48,973.79 on volume of 787.94 million shares. Opening at 48,230.27, the blue-chip index moved between a low of 48,154.67 and a late high of 48,985.30. Over the past 30 days, the Dow is down 3.52 percent, and over six months it is down 5.82 percent. It now sits 9.89 percent below its August 5 all-time record close of 54,349.12.
+
+
+The S and P 500 surged 222.52 points, or 3.19 percent, to close at 7,196.60 on volume of 3.75 billion shares, climbing from an opening low of 7,055.47 to a session peak of 7,198.50. Over the trailing 30 days, the benchmark index is down 1.96 percent, and over six months it is down 4.19 percent, pulling back within 7.96 percent of its October 6 record close of 7,818.93.
+
+
+The tech-heavy Nasdaq Composite led all major averages higher, soaring 971.68 points, or 4.14 percent, to settle at 24,420.18 on volume of 8.20 billion shares. After opening at 23,881.12, the index touched a low of 23,860.51 and a high of 24,424.71. Over the past 30 days, the Nasdaq is virtually flat, down just zero point zero four percent, and over six months it is down 7.42 percent. It stands 11.52 percent below its October 6 all-time closing high of 27,599.89, keeping the index narrowly in technical correction territory.
+
+
+Investors raced back into artificial intelligence leaders after concluding that the Senate Banking Committee's bipartisan grilling of Commerce Secretary Howard Lutnick produced no major new threat to Nvidia or the broader chip sector. Nvidia surged nearly 12 percent, adding roughly 350 billion dollars in market value, boosted further by reports that Anthropic is in talks to raise 17 billion dollars to purchase Nvidia chips. Fellow megacap tech names joined the rally, with Oracle rising 6.8 percent, Alphabet climbing over four percent, and Amazon, Microsoft, Meta Platforms, and Tesla each advancing more than three percent.
+
+
+In other corporate news, Micron Technology rose 7.2 percent ahead of its fiscal first-quarter earnings report after the bell, while Jabil climbed 7.2 percent. Moderna jumped 9.6 percent after reporting encouraging trial trends for a cancer vaccine developed jointly with Merck. On the downside, homebuilder Lennar fell more than five percent after missing estimates amid lingering housing-market softness.
+
+
+In bond, commodity, and volatility markets, rising stock prices and firmer oil pushed the 10-year United States Treasury yield up to 4.99 percent from 4.90 percent late Wednesday. Brent crude oil jumped four percent to settle at 89 dollars and 66 cents per barrel, while West Texas Intermediate crude rose nearly three percent toward 80 dollars per barrel. Gold gained more than one percent toward 3,683 dollars an ounce, Bitcoin climbed nearly four percent above 45,500 dollars, and the Cboe Volatility Index dropped sharply below 23.
+
+
+This concludes your financial market summary for Thursday, December 17, 2026.
