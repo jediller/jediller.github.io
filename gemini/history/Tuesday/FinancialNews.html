@@ -1,328 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial News — Tuesday, December 15, 2026</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial News — Tuesday, December 22, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
-      --surface: #ffffff;
+      --card: #ffffff;
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
       --accent: #1d4ed8;
-      --up: #15803d;
-      --up-bg: #f0fdf4;
-      --down: #b91c1c;
-      --down-bg: #fef2f2;
-      --base-size: 16px;
+      --pos: #15803d;
+      --neg: #b91c1c;
+      --pos-bg: #dcfce7;
+      --neg-bg: #fee2e2;
+      --font-scale: 1;
     }
 
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --surface: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --border: #334155;
-        --accent: #60a5fa;
-        --up: #4ade80;
-        --up-bg: rgba(21, 128, 61, 0.2);
-        --down: #f87171;
-        --down-bg: rgba(185, 28, 28, 0.2);
-      }
-    }
-
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
     }
 
     html {
-      font-size: var(--base-size);
-      overflow-x: hidden;
+      font-size: calc(16px * var(--font-scale));
+      -webkit-text-size-adjust: 100%;
     }
 
     body {
       margin: 0;
-      padding: 1rem;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      padding: 0;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      max-width: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
       overflow-x: hidden;
       overflow-wrap: break-word;
+      word-wrap: break-word;
     }
 
     .container {
-      max-width: 760px;
+      width: 100%;
+      max-width: 720px;
       margin: 0 auto;
+      padding: 1rem;
     }
 
     header {
-      background: var(--surface);
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem;
+      padding: 1.1rem 1.2rem;
       margin-bottom: 1rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    .header-top {
+    .top-bar {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 0.75rem;
+      justify-content: space-between;
+      gap: 0.5rem;
       margin-bottom: 0.5rem;
     }
 
-    h1 {
-      margin: 0;
-      font-size: clamp(1.35rem, 4vw, 1.8rem);
-      line-height: 1.25;
-    }
-
-    .byline {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin: 0.25rem 0 0;
-    }
-
-    .status-pill {
-      display: inline-block;
-      margin-top: 0.65rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
+    .brand {
+      font-size: clamp(0.85rem, 2.5vw, 0.95rem);
       font-weight: 700;
-      background: var(--down-bg);
-      border: 1px solid var(--border);
-      color: var(--down);
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
     }
 
     .font-controls {
       display: inline-flex;
-      gap: 0.4rem;
-      align-items: center;
+      gap: 0.35rem;
     }
 
     .font-controls button {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.35rem 0.65rem;
       font-size: 0.85rem;
       font-weight: 600;
+      padding: 0.3rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: var(--text);
       cursor: pointer;
     }
 
-    .font-controls button:hover {
-      border-color: var(--accent);
+    .font-controls button:hover,
+    .font-controls button:focus-visible {
+      background: #e2e8f0;
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    h1 {
+      margin: 0.15rem 0 0.3rem 0;
+      font-size: clamp(1.25rem, 4.5vw, 1.65rem);
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .status-banner {
+      display: inline-block;
+      margin-top: 0.65rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--neg-bg);
+      color: var(--neg);
     }
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: 1fr;
       gap: 0.85rem;
       margin-bottom: 1rem;
     }
 
-    .card {
-      background: var(--surface);
+    @media (min-width: 600px) {
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .index-card {
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 1rem;
+      max-width: 100%;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    .card-title {
-      font-size: 0.85rem;
+    .index-name {
+      font-size: 0.9rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: var(--muted);
-      margin: 0 0 0.35rem;
+      margin-bottom: 0.25rem;
     }
 
-    .card-value {
-      font-size: 1.45rem;
+    .index-price {
+      font-size: clamp(1.35rem, 4vw, 1.5rem);
       font-weight: 800;
-      margin: 0 0 0.35rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
     }
 
     .badge {
       display: inline-block;
-      padding: 0.2rem 0.55rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
       font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    .badge.up {
-      color: var(--up);
-      background: var(--up-bg);
-    }
-
-    .badge.down {
-      color: var(--down);
-      background: var(--down-bg);
-    }
-
-    .card-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.45;
-    }
-
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
-      margin-bottom: 1rem;
-    }
-
-    h2 {
-      font-size: 1.15rem;
-      margin: 0 0 0.75rem;
-      color: var(--accent);
-    }
-
-    p {
-      margin: 0 0 0.85rem;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      margin: 0;
-      padding-left: 1.2rem;
-    }
-
-    li {
       margin-bottom: 0.55rem;
     }
 
-    li:last-child {
+    .badge.pos {
+      background: var(--pos-bg);
+      color: var(--pos);
+    }
+
+    .badge.neg {
+      background: var(--neg-bg);
+      color: var(--neg);
+    }
+
+    .meta-list {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .meta-list div {
+      margin-bottom: 0.15rem;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1rem;
+      max-width: 100%;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .section h2 {
+      margin: 0 0 0.6rem 0;
+      font-size: clamp(1.05rem, 3.5vw, 1.2rem);
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+
+    .section p {
+      margin: 0 0 0.8rem 0;
+      font-size: 0.98rem;
+    }
+
+    .section p:last-child {
       margin-bottom: 0;
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 0.45rem;
     }
 
     a {
       color: var(--accent);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
       text-decoration: underline;
     }
 
     footer {
       text-align: center;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
-      padding: 0.5rem 0 1rem;
+      padding: 0.5rem 0 1.25rem 0;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="header-top">
-        <h1>Financial News</h1>
-        <div class="font-controls" aria-label="Text size controls">
-          <button type="button" onclick="adjustFont(-2)">A-</button>
-          <button type="button" onclick="resetFont()">Reset</button>
-          <button type="button" onclick="adjustFont(2)">A+</button>
+      <div class="top-bar">
+        <span class="brand">Financial News</span>
+        <div class="font-controls" aria-label="Font size controls">
+          <button type="button" onclick="adjustFont(-0.1)" aria-label="Decrease font size">A-</button>
+          <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
+          <button type="button" onclick="adjustFont(0.1)" aria-label="Increase font size">A+</button>
         </div>
       </div>
-      <p class="byline">Tuesday, December 15, 2026 &middot; by Gemini A.I.</p>
-      <span class="status-pill">Market Close (4:00 PM ET) &middot; Dow Erases 2026 Gains on Hot Core PPI</span>
+      <h1>Tuesday, December 22, 2026 by Gemini A.I.</h1>
+      <p class="subtitle">Official Market Close: 4:00 PM ET · Chip Restrictions Snap Winning Streak</p>
+      <span class="status-banner">Market Close · Chipmaker Pullback Breaks 4-Day Streak</span>
     </header>
 
-    <div class="cards">
-      <article class="card">
-        <p class="card-title">Dow Jones (DJIA)</p>
-        <p class="card-value">47,713.51</p>
-        <span class="badge down">-786.04 (-1.62%)</span>
-        <p class="card-meta">
-          Vol: 648.66M &middot; Low: 47,706.92<br>
-          30-Day: -7.55% &middot; 6-Mo: -7.66%<br>
-          12.21% below Aug 5 record (54,349.12)
-        </p>
+    <section class="cards" aria-label="Major US Stock Benchmarks">
+      <article class="index-card">
+        <div class="index-name">Dow Jones (DJIA)</div>
+        <div class="index-price">49,781.23</div>
+        <div class="badge neg">-18.60 (-0.04%)</div>
+        <div class="meta-list">
+          <div><strong>Vol:</strong> 493.50M · <strong>Range:</strong> 49,585.40–49,907.04</div>
+          <div><strong>30-Day:</strong> +0.37% · <strong>6-Mo:</strong> -3.74%</div>
+          <div><strong>ATH (Aug 5):</strong> -8.40% (54,349.12)</div>
+        </div>
       </article>
 
-      <article class="card">
-        <p class="card-title">S&amp;P 500</p>
-        <p class="card-value">6,893.46</p>
-        <span class="badge down">-91.12 (-1.30%)</span>
-        <p class="card-meta">
-          Vol: 3.54B &middot; Low: 6,893.32<br>
-          30-Day: -7.05% &middot; 6-Mo: -8.75%<br>
-          11.84% below Oct 6 record (7,818.93)
-        </p>
+      <article class="index-card">
+        <div class="index-name">S&amp;P 500 (.INX)</div>
+        <div class="index-price">7,318.07</div>
+        <div class="badge neg">-31.09 (-0.42%)</div>
+        <div class="meta-list">
+          <div><strong>Vol:</strong> 2.68B · <strong>Range:</strong> 7,277.36–7,322.54</div>
+          <div><strong>30-Day:</strong> +1.12% · <strong>6-Mo:</strong> -2.07%</div>
+          <div><strong>ATH (Oct 6):</strong> -6.41% (7,818.93)</div>
+        </div>
       </article>
 
-      <article class="card">
-        <p class="card-title">Nasdaq Composite</p>
-        <p class="card-value">23,106.43</p>
-        <span class="badge down">-202.32 (-0.87%)</span>
-        <p class="card-meta">
-          Vol: 8.47B &middot; Low: 23,104.20<br>
-          30-Day: -5.73% &middot; 6-Mo: -13.41%<br>
-          16.28% below Oct 6 record (27,599.89)
-        </p>
+      <article class="index-card">
+        <div class="index-name">Nasdaq Composite (.IXIC)</div>
+        <div class="index-price">24,745.98</div>
+        <div class="badge neg">-271.30 (-1.08%)</div>
+        <div class="meta-list">
+          <div><strong>Vol:</strong> 6.78B · <strong>Range:</strong> 24,559.45–24,793.60</div>
+          <div><strong>30-Day:</strong> +2.72% · <strong>6-Mo:</strong> -5.43%</div>
+          <div><strong>ATH (Oct 6):</strong> -10.34% (27,599.89)</div>
+        </div>
       </article>
-    </div>
-
-    <section>
-      <h2>Market Closing Summary</h2>
-      <p>United States stock markets tumbled sharply on Tuesday, December 15, 2026, as an early Oracle-driven rally faded and hot core wholesale inflation data reignited fears of additional Federal Reserve interest rate hikes. Heavy selling in banking, consumer, and chip stocks pushed the Dow Jones Industrial Average down nearly 786 points, erasing the blue-chip index's gains for 2026.</p>
-      <p>At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average plunged 786.04 points, or 1.62%, to finish at 47,713.51 after touching an early high of 48,714.05. The S&amp;P 500 dropped 91.12 points, or 1.30%, to close at 6,893.46, while the tech-heavy Nasdaq Composite fell 202.32 points, or 0.87%, to settle at 23,106.43.</p>
     </section>
 
-    <section>
+    <section class="section">
+      <h2>Market Summary</h2>
+      <p>United States stock markets pulled back on Tuesday, December 22, 2026, snapping Wall Street's four-session winning streak—its longest since October—as renewed concerns over United States restrictions on semiconductor exports to China dragged down Nvidia and other major chipmakers.</p>
+      <p>At Tuesday's 4:00 PM Eastern closing bell, the Dow Jones Industrial Average dipped 18.60 points (-0.04%) to finish nearly flat at 49,781.23 on volume of 493.50 million shares. The S&amp;P 500 declined 31.09 points (-0.42%) to close at 7,318.07 on volume of 2.68 billion shares. The Nasdaq Composite fell 271.30 points (-1.08%) to settle at 24,745.98 on volume of 6.78 billion shares.</p>
+    </section>
+
+    <section class="section">
       <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <ul>
-        <li><strong>Dow Jones Industrial Average:</strong> Down 7.55% over 30 days, down 7.66% over six months, and 12.21% below its August 5 record close of 54,349.12.</li>
-        <li><strong>S&amp;P 500:</strong> Down 7.05% over 30 days, down 8.75% over six months, and 11.84% below its October 6 record close of 7,818.93.</li>
-        <li><strong>Nasdaq Composite:</strong> Down 5.73% over 30 days, down 13.41% over six months, and 16.28% below its October 6 all-time high of 27,599.89.</li>
+      <ul class="clean-list">
+        <li><strong>Dow Jones Industrial Average:</strong> Up 0.37% over the past 30 days (since Nov. 23) and down 3.74% over 6 months (since June 22). Stands 8.40% below its August 5 all-time closing high of 54,349.12.</li>
+        <li><strong>S&amp;P 500:</strong> Up 1.12% over the trailing 30 days and down 2.07% over 6 months. Rests 6.41% below its October 6 record close of 7,818.93.</li>
+        <li><strong>Nasdaq Composite:</strong> Up 2.72% over the past 30 days since Nov. 23 and down 5.43% over 6 months. Now sits 10.34% below its October 6 all-time closing high of 27,599.89, slipping back into technical correction territory.</li>
       </ul>
     </section>
 
-    <section>
+    <section class="section">
       <h2>Key Drivers, Bonds &amp; Commodities</h2>
-      <p>Tuesday's morning inflation report set a cautious tone after the November Producer Price Index showed headline wholesale prices cooled on a 15.6% drop in gasoline, yet core goods inflation accelerated to 5.5% year-over-year—the fastest pace since January 2023—fueled by a 31.2% jump in printed-circuit component costs tied to AI data centers. New York Fed President John Williams warned that artificial intelligence has become a persistent inflation driver, and rate futures priced in roughly 80% odds of another quarter-point rate hike in January.</p>
-      <p>In corporate news, Oracle surged 9.86% to $108.32 after posting 38% revenue growth, but its negative $24.4 billion in free cash flow renewed scrutiny over heavy AI capital spending. Nvidia fell 3.56% to $119.22, while Apple, Alphabet, and Microsoft each lost roughly 1.5%. Financial and retail giants also weighed heavily on the Dow, with Visa down 2.71%, Costco down 2.39%, Walmart down 1.83%, and Exxon Mobil down 3.04%.</p>
-      <p>In bond, commodity, and digital asset markets, the 10-year U.S. Treasury yield eased to 4.84%. West Texas Intermediate crude oil dropped 1.96% to $76.00 per barrel, gold futures rose 1.1% to $3,729.90 an ounce, Bitcoin slipped 2.53% to around $45,176, and the Cboe Volatility Index (VIX) climbed 3.21% to 25.40.</p>
+      <p>Semiconductor stocks came under heavy pressure after Monday's House passage of sweeping legislation restricting advanced chip exports to China. Nvidia dropped roughly 4% intraday and Marvell Technology plunged roughly 9%. On the earnings front, Paychex beat fiscal second-quarter expectations with adjusted EPS of $1.30 (vs. $1.28 est.) on revenue of $1.63 billion and raised its full-year adjusted EPS growth outlook to 8%–9%, though shares gave back most early gains. Energy outperformed amid rising oil prices and geopolitical tensions, while industrials and real estate lagged.</p>
+      <p>In bond and commodity markets, the benchmark 10-year U.S. Treasury yield eased back to 4.98%, while gold slipped 0.71% near $3,610 per ounce. Investors now turn their attention to Wednesday's November Personal Consumption Expenditures (PCE) inflation report, the Federal Reserve's preferred inflation gauge.</p>
     </section>
 
-    <section>
+    <section class="section">
       <h2>Sources</h2>
-      <ul>
-        <li><a href="https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-12152026/616-558a4f8e-6ccf-40b6-8cbb-cc9eca4ebaa3" target="_blank" rel="noopener">AP News — How major US stock indexes fared Tuesday 12/15/2026</a></li>
-        <li><a href="https://www.cnn.com/2026/12/15/investing/us-stocks-dow" target="_blank" rel="noopener">CNN — The Dow just wiped out its 2026 gains</a></li>
-        <li><a href="https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as" target="_blank" rel="noopener">Around Prague — Why the Stock Market Fell Today (Dec. 15, 2026)</a></li>
-        <li><a href="https://www.briefs.co/news/wholesale-prices-slip-while-core-producer-prices-rise-in-nov/" target="_blank" rel="noopener">Briefs.co — Wholesale Prices Slip; Core PPI Rises in Nov</a></li>
-        <li><a href="https://wolfstreet.com/2026/12/15/this-red-hot-core-goods-ppi-inflation-powered-by-corporate-ai-mania-is-exactly-what-the-fed-is-fretting-about/" target="_blank" rel="noopener">Wolf Street — Core Goods PPI Inflation Analysis (Dec. 15, 2026)</a></li>
+      <ul class="clean-list">
+        <li><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-81b7338f9b46570a9ce82b7cd2427304">AP News — How major US stock indexes fared Tuesday 12/22/2026</a></li>
+        <li><a href="https://www.nasdaq.com/articles/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-new-china-chip-restrictions">Nasdaq — New China Chip Restrictions Rattle Wall Street (Dec. 22, 2026)</a></li>
+        <li><a href="https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917">Investing.com — Paychex Q2 FY2027 Earnings Analysis</a></li>
+        <li><a href="https://www.gurufocus.com/news/9267944/paychex-payx-q2-2027-earnings-call-eps-up-3?utm_source=yahoo_finance&utm_medium=syndication&utm_campaign=headlines&r=caf6fe0e0db70d936033da5461e60141">GuruFocus — Paychex FY2027 Guidance Raise</a></li>
       </ul>
     </section>
 
     <footer>
-      Generated Tuesday, December 15, 2026 &middot; FinancialNews.html
+      Tuesday, December 22, 2026 · Generated by Gemini A.I.
     </footer>
   </div>
 
   <script>
-    const root = document.documentElement;
-    let currentSize = 16;
+    var currentScale = 1;
+    function applyScale() {
+      document.documentElement.style.setProperty('--font-scale', currentScale.toFixed(2));
+    }
     function adjustFont(delta) {
-      currentSize = Math.min(26, Math.max(12, currentSize + delta));
-      root.style.setProperty('--base-size', currentSize + 'px');
+      currentScale = Math.min(1.6, Math.max(0.8, currentScale + delta));
+      applyScale();
     }
     function resetFont() {
-      currentSize = 16;
-      root.style.setProperty('--base-size', '16px');
+      currentScale = 1;
+      applyScale();
     }
   </script>
 </body>
