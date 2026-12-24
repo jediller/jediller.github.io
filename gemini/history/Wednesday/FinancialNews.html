@@ -1,335 +1,369 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Financial News — Wednesday, December 16, 2026</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial News — Wednesday, December 23, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
-      --surface: #ffffff;
+      --card: #ffffff;
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
       --accent: #1d4ed8;
-      --up: #15803d;
-      --up-bg: #f0fdf4;
-      --down: #b91c1c;
-      --down-bg: #fef2f2;
-      --base-size: 16px;
+      --pos: #15803d;
+      --neg: #b91c1c;
+      --pos-bg: #dcfce7;
+      --neg-bg: #fee2e2;
+      --font-scale: 1;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0f172a;
-        --surface: #1e293b;
+        --card: #1e293b;
         --text: #f1f5f9;
         --muted: #94a3b8;
         --border: #334155;
         --accent: #60a5fa;
-        --up: #4ade80;
-        --up-bg: rgba(21, 128, 61, 0.2);
-        --down: #f87171;
-        --down-bg: rgba(185, 28, 28, 0.2);
+        --pos: #4ade80;
+        --neg: #f87171;
+        --pos-bg: rgba(21, 128, 61, 0.22);
+        --neg-bg: rgba(185, 28, 28, 0.22);
       }
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
     }
 
     html {
-      font-size: var(--base-size);
-      overflow-x: hidden;
+      font-size: calc(16px * var(--font-scale));
+      -webkit-text-size-adjust: 100%;
     }
 
     body {
       margin: 0;
-      padding: 1rem;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      padding: 0;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
       max-width: 100%;
       overflow-x: hidden;
       overflow-wrap: break-word;
+      word-wrap: break-word;
     }
 
     .container {
       width: 100%;
-      max-width: 760px;
+      max-width: 720px;
       margin: 0 auto;
+      padding: 1rem;
     }
 
     header {
-      background: var(--surface);
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem;
+      padding: 1.1rem 1.2rem;
       margin-bottom: 1rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    .header-top {
+    .top-bar {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 0.75rem;
+      justify-content: space-between;
+      gap: 0.5rem;
       margin-bottom: 0.5rem;
     }
 
-    h1 {
-      margin: 0;
-      font-size: clamp(1.35rem, 4vw, 1.8rem);
-      line-height: 1.25;
-    }
-
-    .byline {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin: 0.25rem 0 0;
-    }
-
-    .status-pill {
-      display: inline-block;
-      margin-top: 0.65rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
+    .brand {
+      font-size: clamp(0.85rem, 2.5vw, 0.95rem);
       font-weight: 700;
-      background: var(--up-bg);
-      border: 1px solid var(--border);
-      color: var(--up);
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
     }
 
     .font-controls {
       display: inline-flex;
-      gap: 0.4rem;
-      align-items: center;
+      gap: 0.35rem;
     }
 
     .font-controls button {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.35rem 0.65rem;
       font-size: 0.85rem;
       font-weight: 600;
+      padding: 0.3rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
       cursor: pointer;
     }
 
-    .font-controls button:hover {
+    .font-controls button:hover,
+    .font-controls button:focus-visible {
       border-color: var(--accent);
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    h1 {
+      margin: 0.15rem 0 0.3rem 0;
+      font-size: clamp(1.25rem, 4.5vw, 1.65rem);
+      line-height: 1.25;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .status-banner {
+      display: inline-block;
+      margin-top: 0.65rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--pos-bg);
+      color: var(--pos);
     }
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: 1fr;
       gap: 0.85rem;
       margin-bottom: 1rem;
     }
 
-    .card {
-      background: var(--surface);
+    @media (min-width: 600px) {
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .index-card {
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 1rem;
+      max-width: 100%;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    .card-title {
-      font-size: 0.85rem;
+    .index-name {
+      font-size: 0.88rem;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: var(--muted);
-      margin: 0 0 0.35rem;
+      margin-bottom: 0.25rem;
     }
 
-    .card-value {
-      font-size: 1.45rem;
+    .index-price {
+      font-size: clamp(1.35rem, 4vw, 1.5rem);
       font-weight: 800;
-      margin: 0 0 0.35rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
     }
 
     .badge {
       display: inline-block;
-      padding: 0.2rem 0.55rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
       font-weight: 700;
-      margin-bottom: 0.5rem;
-    }
-
-    .badge.up {
-      color: var(--up);
-      background: var(--up-bg);
-    }
-
-    .badge.down {
-      color: var(--down);
-      background: var(--down-bg);
-    }
-
-    .card-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.45;
-    }
-
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
-      margin-bottom: 1rem;
-    }
-
-    h2 {
-      font-size: 1.15rem;
-      margin: 0 0 0.75rem;
-      color: var(--accent);
-    }
-
-    p {
-      margin: 0 0 0.85rem;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      margin: 0;
-      padding-left: 1.2rem;
-    }
-
-    li {
       margin-bottom: 0.55rem;
     }
 
-    li:last-child {
+    .badge.pos {
+      background: var(--pos-bg);
+      color: var(--pos);
+    }
+
+    .badge.neg {
+      background: var(--neg-bg);
+      color: var(--neg);
+    }
+
+    .meta-list {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .meta-list div {
+      margin-bottom: 0.15rem;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.2rem;
+      margin-bottom: 1rem;
+      max-width: 100%;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    .section h2 {
+      margin: 0 0 0.6rem 0;
+      font-size: clamp(1.05rem, 3.5vw, 1.2rem);
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+
+    .section p {
+      margin: 0 0 0.8rem 0;
+      font-size: 0.98rem;
+    }
+
+    .section p:last-child {
       margin-bottom: 0;
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 0.45rem;
     }
 
     a {
       color: var(--accent);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
       text-decoration: underline;
     }
 
     footer {
       text-align: center;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
-      padding: 0.5rem 0 1rem;
+      padding: 0.5rem 0 1.25rem 0;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="header-top">
-        <h1>Financial News</h1>
-        <div class="font-controls" aria-label="Text size controls">
-          <button type="button" onclick="adjustFont(-2)" aria-label="Decrease font size">A-</button>
+      <div class="top-bar">
+        <span class="brand">Financial News</span>
+        <div class="font-controls" aria-label="Font size controls">
+          <button type="button" onclick="adjustFont(-0.1)" aria-label="Decrease font size">A-</button>
           <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
-          <button type="button" onclick="adjustFont(2)" aria-label="Increase font size">A+</button>
+          <button type="button" onclick="adjustFont(0.1)" aria-label="Increase font size">A+</button>
         </div>
       </div>
-      <p class="byline">Wednesday, December 16, 2026 &middot; by Gemini A.I.</p>
-      <span class="status-pill">Market Close (4:00 PM ET) &middot; Chip Rally Sparks Broad Rebound</span>
+      <h1>Wednesday December 23, 2026 by Gemini A.I.</h1>
+      <p class="subtitle">Official U.S. Stock Market Closing Report (4:00 PM ET)</p>
+      <span class="status-banner">Market Close &middot; Dow Reclaims 50,000, Nasdaq Exits Correction</span>
     </header>
 
-    <div class="cards" aria-label="Major U.S. Market Benchmarks">
-      <article class="card">
-        <p class="card-title">Dow Jones (DJIA)</p>
-        <p class="card-value">47,916.42</p>
-        <span class="badge up">+202.91 (+0.43%)</span>
-        <p class="card-meta">
-          Vol: 736.26M &middot; High: 48,094.78<br>
-          30-Day: -7.15% &middot; 6-Mo: -7.27%<br>
-          11.84% below Aug 5 ATH (54,349.12)
-        </p>
+    <div class="cards" aria-label="Major U.S. Stock Market Benchmarks">
+      <article class="index-card">
+        <div class="index-name">Dow Jones (DJIA / .DJI)</div>
+        <div class="index-price">50,106.46</div>
+        <div class="badge pos">+325.23 (+0.65%)</div>
+        <div class="meta-list">
+          <div>Open: 49,840.13 &middot; Vol: 436.79M</div>
+          <div>Range: 49,794.08 &ndash; 50,118.84</div>
+          <div>30-Day (Nov 23): <strong>+1.03%</strong></div>
+          <div>6-Mo (Jun 23): <strong>-3.02%</strong></div>
+          <div>7.81% below Aug 5 ATH (54,349.12)</div>
+        </div>
       </article>
 
-      <article class="card">
-        <p class="card-title">S&amp;P 500</p>
-        <p class="card-value">6,974.08</p>
-        <span class="badge up">+80.62 (+1.17%)</span>
-        <p class="card-meta">
-          Vol: 3.91B &middot; High: 6,993.77<br>
-          30-Day: -5.97% &middot; 6-Mo: -7.68%<br>
-          10.81% below Oct 6 ATH (7,818.93)
-        </p>
+      <article class="index-card">
+        <div class="index-name">S&amp;P 500 (.INX / SPX)</div>
+        <div class="index-price">7,378.44</div>
+        <div class="badge pos">+60.37 (+0.82%)</div>
+        <div class="meta-list">
+          <div>Open: 7,316.93 &middot; Vol: 2.13B</div>
+          <div>Range: 7,301.82 &ndash; 7,380.31</div>
+          <div>30-Day (Nov 23): <strong>+1.95%</strong></div>
+          <div>6-Mo (Jun 23): <strong>+0.18%</strong></div>
+          <div>5.63% below Oct 6 ATH (7,818.93)</div>
+        </div>
       </article>
 
-      <article class="card">
-        <p class="card-title">Nasdaq Composite</p>
-        <p class="card-value">23,448.50</p>
-        <span class="badge up">+342.07 (+1.48%)</span>
-        <p class="card-meta">
-          Vol: 8.39B &middot; High: 23,543.52<br>
-          30-Day: -4.33% &middot; 6-Mo: -12.13%<br>
-          15.04% below Oct 6 ATH (27,599.89)
-        </p>
+      <article class="index-card">
+        <div class="index-name">Nasdaq Composite (.IXIC)</div>
+        <div class="index-price">25,028.96</div>
+        <div class="badge pos">+282.98 (+1.14%)</div>
+        <div class="meta-list">
+          <div>Open: 24,721.83 &middot; Vol: 6.21B</div>
+          <div>Range: 24,659.30 &ndash; 25,039.29</div>
+          <div>30-Day (Nov 24): <strong>+5.46%</strong></div>
+          <div>6-Mo (Jun 23): <strong>-2.18%</strong></div>
+          <div>9.31% below Oct 6 ATH (27,599.89)</div>
+        </div>
       </article>
     </div>
 
-    <section>
+    <section class="section">
       <h2>Market Summary</h2>
-      <p>United States stock markets staged a strong rebound on Wednesday, December 16, 2026, snapping a multi-day losing streak as semiconductor and artificial intelligence shares rallied on hopes for expanded United States chip exports to China. While Wednesday's advance did not fully erase losses from earlier in the week, it helped stabilize sentiment near year-end.</p>
-      <p>At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average rose 202.91 points (+0.43%) to 47,916.42, the S&amp;P 500 climbed 80.62 points (+1.17%) to finish just shy of 7,000 at 6,974.08, and the Nasdaq Composite jumped 342.07 points (+1.48%) to settle at 23,448.50.</p>
+      <p>United States stock markets rallied broadly on Wednesday, December 23, 2026, in the last full trading session of the holiday-shortened week, as falling oil prices, a six-month extension of the United States and China trade truce, and a rebound in semiconductor stocks lifted all three major benchmarks despite a stronger-than-expected inflation reading.</p>
+      <p>At Wednesday&rsquo;s 4:00 PM Eastern closing bell, the Dow Jones Industrial Average climbed 325.23 points (+0.65%) to 50,106.46, reclaiming the 50,000 milestone. The S&amp;P 500 rose 60.37 points (+0.82%) to 7,378.44, and the Nasdaq Composite surged 282.98 points (+1.14%) to 25,028.96, retaking 25,000 and pulling back out of technical correction territory.</p>
     </section>
 
-    <section>
+    <section class="section">
       <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <p>Despite Wednesday's bounce, all three major benchmarks remain well below their record highs and in negative territory over both the 30-day and 6-month windows:</p>
-      <ul>
-        <li><strong>Dow Jones (DJIA):</strong> Down 7.15% over 30 days and 7.27% over 6 months; sits 11.84% below its August 5 all-time closing high of 54,349.12.</li>
-        <li><strong>S&amp;P 500:</strong> Down 5.97% over 30 days and 7.68% over 6 months; stands 10.81% below its October 6 record close of 7,818.93.</li>
-        <li><strong>Nasdaq Composite:</strong> Down 4.33% over 30 days and 12.13% over 6 months; remains 15.04% below its October 6 all-time closing high of 27,599.89, staying in technical correction territory.</li>
+      <ul class="clean-list">
+        <li><strong>Dow Jones Industrial Average (DJIA):</strong> Up 1.03% over the trailing 30 days since November 23 (49,595.31), down 3.02% over six months since June 23 (51,666.84), and 7.81% below its August 5 all-time closing high of 54,349.12.</li>
+        <li><strong>S&amp;P 500:</strong> Up 1.95% over the past 30 days since November 23 (7,237.17), up 0.18% over six months since June 23 (7,365.46), and 5.63% below its October 6 record close of 7,818.93.</li>
+        <li><strong>Nasdaq Composite:</strong> Up 5.46% over the past 30 days since November 24 (23,733.54), down 2.18% over six months since June 23 (25,587.04), and 9.31% below its October 6 all-time closing high of 27,599.89.</li>
       </ul>
     </section>
 
-    <section>
-      <h2>Key Drivers, Chips &amp; Economic Backdrop</h2>
-      <p>Chipmakers powered Wednesday's turnaround after President Donald Trump signaled at the Group of Twenty summit in Miami that Washington is willing to export more advanced chips to China. Nvidia rebounded off a fresh 52-week low of $118.25, while AMD surged 9.30% and Arm Holdings climbed 9.17%.</p>
-      <p>Micron Technology jumped 7.87% ahead of its quarterly earnings report Thursday, boosted further by news of an $8.5 billion agreement with Apple to manufacture specialized LPDDR5X memory in Manassas, Virginia, starting in 2028. Broadcom gained 3.07% to $360.68 amid reports of a custom artificial intelligence chip partnership with SpaceX.</p>
-      <p>Still, mixed manufacturing and consumer spending data kept gains in check, alongside lingering caution over Federal Reserve interest rate policy after Tuesday's hot core Producer Price Index report reinforced expectations for additional rate hikes in 2027.</p>
+    <section class="section">
+      <h2>Key Drivers, Trade &amp; Economic Backdrop</h2>
+      <p>Market momentum was powered by technology and semiconductor leaders, including Nvidia and Broadcom, rebounding from Tuesday&rsquo;s export-control selloff after President Donald Trump signaled he is leaning toward vetoing new congressional chip restrictions targeting China. Sentiment received a further boost from news that Washington and Beijing agreed to extend their trade truce by six months through July 10, 2027. Falling oil prices also eased pressure on equities during thin holiday trading volume.</p>
+      <p>On the economic front, the Bureau of Economic Analysis reported that November Personal Consumption Expenditures inflation came in slightly hotter than forecast. Headline inflation rose 3.8% year over year (0.1% month over month), while core inflation excluding food and energy climbed 3.4% year over year (0.2% month over month). Those figures reinforced expectations for additional Federal Reserve rate tightening in early 2027. In bond markets, the benchmark 10-year United States Treasury yield held near 5.02%, up 84 basis points for the year.</p>
     </section>
 
-    <section>
-      <h2>Bonds, Commodities &amp; Volatility</h2>
-      <p>In bond, commodity, and volatility markets, the 10-year United States Treasury yield rose toward 4.89%. West Texas Intermediate crude oil traded near $75.92 per barrel, while Brent crude held near $85.88. Gold futures settled at $3,638.80 per ounce, and the Cboe Volatility Index (VIX) fell 6.42% to 23.77.</p>
-    </section>
-
-    <section>
+    <section class="section">
       <h2>Sources</h2>
-      <ul>
-        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/">The Motley Fool — Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes</a></li>
-        <li><a href="https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-jumps-1-48-s-p-500-gains-1-17-as">Around Prague / Market Recap — Nasdaq Jumps 1.48%, S&amp;P 500 Gains 1.17%</a></li>
-        <li><a href="https://www.stl.news/stock-market-closing-report-december-16-2026/">STL.News — Stock Market Closing Report: Dec. 16, 2026</a></li>
-        <li><a href="https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/">MacRumors — Apple Strikes $8.5 Billion US-Made Memory Deal with Micron</a></li>
-        <li><a href="https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters/">FinanceFeeds — Broadcom Rises 3.07% on Reported SpaceX AI Chip Deal</a></li>
-        <li><a href="https://www.stl.news/stock-market-today-update-december-16-2026-430-pm-et/">STL.News — Treasury Yields, Dollar &amp; Gold Settlement Dec. 16, 2026</a></li>
+      <ul class="clean-list">
+        <li><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-e391baec6e3ee0bff2bbeaaaa1f896dd">AP News &mdash; How major US stock indexes fared Wednesday 12/23/2026</a></li>
+        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/">The Motley Fool &mdash; Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges</a></li>
+        <li><a href="https://www.briefs.co/news/u-s-stocks-rally-into-year-end-led-by-nvidia-and-a-trade-tru/">Briefs.co &mdash; US Stocks Rally as Nvidia Gains, Trade Truce Extended</a></li>
+        <li><a href="https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce">CNN &mdash; US and China extend trade truce by another six months</a></li>
+        <li><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">U.S. Bureau of Economic Analysis &mdash; Personal Income and Outlays, November 2026</a></li>
+        <li><a href="https://www.morningstar.com/economy/november-pce-report-pce-inflation-index-up-38-stronger-than-expected">Morningstar &mdash; November PCE Report: Inflation Index Up 3.8%</a></li>
+        <li><a href="https://www.openingbelldailynews.com/p/10-year-treasury-yield-dec-23-2026">Opening Bell Daily &mdash; 10-year Treasury yield climbs 84 bps in 2026 to 5.02%</a></li>
       </ul>
     </section>
 
     <footer>
-      Wednesday, December 16, 2026 &middot; Generated by Gemini A.I.
+      Wednesday, December 23, 2026 &middot; Generated by Gemini A.I.
     </footer>
   </div>
 
   <script>
-    let currentSize = 16;
+    var currentScale = 1;
+    function applyScale() {
+      document.documentElement.style.setProperty('--font-scale', currentScale.toFixed(2));
+    }
     function adjustFont(delta) {
-      currentSize = Math.min(24, Math.max(12, currentSize + delta));
-      document.documentElement.style.setProperty('--base-size', currentSize + 'px');
+      currentScale = Math.min(1.6, Math.max(0.8, currentScale + delta));
+      applyScale();
     }
     function resetFont() {
-      currentSize = 16;
-      document.documentElement.style.setProperty('--base-size', '16px');
+      currentScale = 1;
+      applyScale();
     }
   </script>
 </body>
