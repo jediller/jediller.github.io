@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:">
+<title>CaptionCast • Reading room</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b131b;color:#faf5e9;font:18px/1.5 system-ui}header,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:2vh 5vw}header{border-bottom:1px solid #334451}strong{margin-right:auto;letter-spacing:.07em}button{background:#223443;color:inherit;border:0;border-radius:9px;padding:10px 16px;font:inherit;cursor:pointer}button:hover,button:focus{outline:2px solid #fed18c}#pick{background:#a5ecd5;color:#102422;font-weight:600}main{margin:6vh 6vw}h1{font:normal clamp(34px,5vw,70px) Georgia;margin:0}li{margin:12px 0}small,footer{color:#b1c4d1}#words{height:68vh;overflow:hidden;overflow-wrap:anywhere;font:3.7vw/1.3 system-ui}#draft{color:#a5ecd5}footer{position:fixed;bottom:0;width:100%;background:#0b131b}body.clean header,body.clean footer{display:none}body.clean #words{height:86vh}#message{white-space:pre-wrap}button:disabled{opacity:.6} [hidden]{display:none!important}
+</style>
+<header><strong>CaptionCast</strong><button id="pick">Choose Audible tab</button><button id="stop" hidden>Stop</button><button id="minus">A−</button><button id="plus">A+</button><button id="hide" hidden>Hide controls</button></header>
+<main><section id="intro"><h1>Read along on your TV</h1>
+<ol><li>Open Audible in a regular Chrome tab. Stop any existing cast and turn off Chrome Live Caption to avoid duplicate text.</li>
+<li>Click <b>Choose Audible tab</b>. In Chrome’s sharing dialog, select the player under <b>Chrome Tab</b> and enable <b>Share tab audio</b>.</li>
+<li>Play the book, then return here. Once you see words and hear sound, cast <b>this tab</b> to your TV.</li></ol>
+<small>English (US) • Requires Chrome’s on-device speech recognition. This page uses the selected tab’s audio only, discards video, and saves no transcript. No microphone is needed. If asked for microphone access, decline.</small></section>
+<div id="words" hidden><span id="done"></span><span id="draft"></span></div></main>
+<footer><span id="message" role="status">Ready</span></footer>
+<script>
+const el=id=>document.getElementById(id), pick=el('pick'), words=el('words'), done=el('done'), draft=el('draft');
+const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+let stream,ctx,rec,timer,scale=3.7,historyText='',ready=false;
+function show(t){el('message').textContent=t}
+function fit(){words.scrollTop=words.scrollHeight}
+function toggle(v){document.body.classList.toggle('clean',v);fit()}
+function size(n){scale=Math.max(2,Math.min(8,scale+n));words.style.fontSize=scale+'vw';fit()}
+el('minus').onclick=()=>size(-.4);el('plus').onclick=()=>size(.4);
+el('hide').onclick=()=>toggle(true);words.onclick=()=>toggle(false);
+window.onkeydown=e=>{if(e.key==='Escape')toggle(false)};window.onresize=fit;
+function stop(msg='Stopped.'){clearTimeout(timer);const r=rec;rec=null;if(r)r.abort();stream?.getTracks().forEach(t=>t.stop());stream=null;ctx?.close();ctx=null;
+historyText=done.textContent=draft.textContent='';toggle(false);words.hidden=el('stop').hidden=el('hide').hidden=true;el('intro').hidden=pick.hidden=false;pick.disabled=false;show(msg)}
+el('stop').onclick=()=>stop();window.onpagehide=()=>stop();
+function listen(track){
+ if(!stream||track.readyState!=='live')return;
+ try{
+ const r=rec=new R();r.lang='en-US';r.processLocally=true;r.continuous=true;r.interimResults=true;
+ let finalIndex=0;
+ r.onresult=e=>{if(rec!==r)return;let partial='';
+ for(let i=finalIndex;i<e.results.length;i++){const a=e.results[i],txt=a[0].transcript.trim();
+ if(a.isFinal){historyText=(historyText+txt+' ').slice(-2600);finalIndex=i+1}else partial+=txt+' '}
+ done.textContent=historyText;draft.textContent=partial;fit();show('Cast this tab • Click the text or press Esc to restore hidden controls.')};
+ r.onerror=e=>{if(rec===r&&e.error!=='no-speech')stop('Local speech recognition stopped ('+e.error+'). Check English (US) availability in Chrome.')};
+ r.onend=()=>{if(rec===r){rec=null;timer=setTimeout(()=>listen(track),400)}};
+ r.start(track)
+ }catch(e){stop('Cannot recognize tab audio on this browser. '+e.message)}
+}
+pick.onclick=async()=>{
+ pick.disabled=true;
+ try{
+ if(!navigator.mediaDevices?.getDisplayMedia||!R?.available||!('processLocally' in R.prototype))throw Error('This browser lacks on-device speech recognition. Use current desktop Google Chrome.');
+ const opts={langs:['en-US'],processLocally:true};
+ if(!ready){
+ const state=await R.available(opts);
+ if(state==='unavailable')throw Error('Chrome reports that local English recognition is unavailable on this device.');
+ if(state!=='available'){
+ show('Installing Chrome’s English language pack…');
+ if(!await R.install(opts))throw Error('English language pack was not installed.');
+ ready=true;pick.disabled=false;show('English is ready. Click Choose Audible tab again.');return}
+ ready=true}
+ const ac=ctx=new AudioContext();ac.resume();
+ const capture=await navigator.mediaDevices.getDisplayMedia({video:{displaySurface:'browser'},audio:{suppressLocalAudioPlayback:true},selfBrowserSurface:'exclude',monitorTypeSurfaces:'exclude',surfaceSwitching:'exclude'});
+ stream=capture;const v=capture.getVideoTracks()[0],track=capture.getAudioTracks()[0];
+ if(v?.getSettings().displaySurface!=='browser'||!track)throw Error('Choose a Chrome tab with Share tab audio enabled.');
+ v.stop();track.onended=()=>stop('Sharing stopped.');
+ ac.createMediaStreamSource(new MediaStream([track])).connect(ac.destination);
+ words.hidden=el('stop').hidden=el('hide').hidden=false;el('intro').hidden=pick.hidden=true;
+ show('Waiting for speech… Play Audible in the source tab.');listen(track);
+ }catch(e){stop('Could not start. '+e.message);ready=false}
+}
+</script></html>
