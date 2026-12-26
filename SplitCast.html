@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:">
+<title>SplitCast • Video and live captions</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#95efcf;--ink:#0c141e;--line:#304050;--left:60%;--size:2.45vw}
+body{margin:0;background:var(--ink);color:#f5f7fa;font:16px/1.5 system-ui,sans-serif;height:100vh;height:100dvh;display:flex;flex-direction:column}
+[hidden],.quiet header,.quiet footer{display:none!important}
+header,nav,footer,button,h1{display:flex;align-items:center;gap:10px}
+header,footer{padding:14px 2vw;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}
+h1{font-size:22px;letter-spacing:-.6px;margin:0}
+h1:before{content:"";width:32px;height:23px;border-radius:4px;background:linear-gradient(90deg,var(--mint) 56%,transparent 56% 66%,#89aaff 66%)}
+nav{flex-wrap:wrap;gap:6px}
+button{background:#1b2a3a;border:1px solid #35465a;border-radius:9px;cursor:pointer;font:600 15px system-ui;color:inherit;padding:10px 14px;justify-content:center}
+button:hover{border-color:var(--mint)}:focus-visible{outline:3px solid #ffd48a;outline-offset:-3px}
+button:disabled{opacity:.55;cursor:wait}
+#start{color:#071e1a;background:var(--mint);border:0;font-size:18px;padding:15px 25px;margin:24px auto 0}
+#stop{color:#ffbbac}
+main{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:calc(var(--left) - 8px) 16px 1fr}
+#screen,#panel{min-width:0;min-height:0;position:relative}
+#screen{grid-column:1;grid-row:1;display:grid;place-items:center;overflow:auto;background:radial-gradient(ellipse at 45% 42%,#203d4c,#0b1829 70%)}
+#panel{grid-column:3;grid-row:1;overflow:auto;background:#101c29}
+.reverse #screen{grid-column:3}.reverse #panel{grid-column:1}
+#divider{grid-column:2;grid-row:1;cursor:col-resize;touch-action:none;display:grid;place-items:center;background:#182635}
+#divider:before{content:"";width:4px;height:54px;border-radius:3px;background:#7f99ae}
+#divider:hover:before,#divider:focus:before{background:var(--mint)}
+#intro{text-align:center;padding:5%;max-width:680px}
+h2{font-size:clamp(24px,3.3vw,60px);line-height:1.1;letter-spacing:-.035em;margin:12px 0 18px}
+p{color:#c6d4df;margin:8px 0;font-size:clamp(16px,1.3vw,24px)}
+small{color:var(--mint);font-size:13px;font-weight:700;letter-spacing:.13em}
+#guide{padding:8%;display:flex;flex-direction:column;justify-content:center;min-height:100%}
+ol{list-style:none;counter-reset:steps;padding:0;margin:0}
+li{padding:1em 0;border-bottom:1px solid var(--line);counter-increment:steps;font-size:clamp(16px,1.35vw,23px);color:#c4d1df}
+li:before{content:"0" counter(steps);color:var(--mint);margin-right:.7em;font-size:.8em;font-weight:700}
+b{color:white}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:black}
+#words{position:absolute;inset:4% 6%;overflow:hidden;overflow-wrap:anywhere;font-size:max(18px,var(--size));line-height:1.35}
+#draft{color:var(--mint)}#done{color:#fff9ed}
+footer{border-top:1px solid var(--line);font-size:14px;color:#b5c6d6}
+#message{color:var(--mint);flex:1;min-width:180px}
+#ratio{font-variant-numeric:tabular-nums}
+@media(max-width:850px){header,footer{padding:8px}button{font-size:13px;padding:7px}h1{font-size:17px}#guide{padding:5%}li{padding:.5em 0}footer span:last-child{display:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>SplitCast</h1>
+<nav aria-label="Display controls">
+<button id="less" aria-label="Smaller captions">A−</button>
+<button id="more" aria-label="Larger captions">A+</button>
+<button id="swap">⇄ Swap</button>
+<button id="reset">Reset layout</button>
+<button id="full">Full screen</button>
+<button id="hide" hidden>Hide controls</button>
+<button id="stop" hidden>Stop</button>
+</nav>
+</header>
+<main id="layout">
+<section id="screen" aria-label="Shared video">
+<div id="intro">
+<small>VIDEO &nbsp; / &nbsp; LIVE CAPTIONS</small>
+<h2>Watch and read<br>side by side.</h2>
+<p>English captions generated on your computer.<br>No microphone or saved transcript.</p>
+<button id="start">▶ &nbsp; Choose video tab</button>
+</div>
+<video id="player" playsinline disableremoteplayback autoplay disablepictureinpicture></video>
+</section>
+<div id="divider" role="separator" aria-orientation="vertical" aria-label="Resize left pane" aria-valuemin="20" aria-valuemax="80" tabindex="0"></div>
+<section id="panel" aria-label="Live captions">
+<div id="guide">
+<small>GET STARTED</small>
+<ol>
+<li>Open a video in a separate <b>Chrome tab</b>. On YouTube, use theater mode for a larger picture.</li>
+<li>Choose that tab here and enable <b>Share tab audio</b>. Start playback in the original tab.</li>
+<li>Return here and cast <b>SplitCast</b> to your TV. Drag the divider to resize either side.</li>
+</ol>
+<p id="sample">Preview caption size. <span style="color:var(--mint)">New words appear in mint.</span></p>
+</div>
+<div id="words" hidden><span id="done"></span><span id="draft"></span></div>
+</section>
+</main>
+<footer><span id="message" role="status">Ready • Use desktop Chrome with English (US) speech recognition.</span><span id="ratio"></span><span>Click either pane or press Esc to restore controls.</span></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const root=document.documentElement, body=document.body;
+const divider=$('divider'),player=$('player'),words=$('words'),start=$('start');
+player.hidden=true;
+const defaults={video:60,size:2.45,reverse:false};
+let prefs={...defaults};
+try {
+ const p=JSON.parse(localStorage.getItem('splitcast.layout.v1'));
+ if(p && Number.isFinite(p.video) && Number.isFinite(p.size) && typeof p.reverse==='boolean')
+   prefs={video:p.video,size:p.size,reverse:p.reverse};
+} catch {}
+function fit(){words.scrollTop=words.scrollHeight}
+function layout(save=true){
+ prefs.video=Math.round(Math.max(20,Math.min(80,prefs.video)));
+ prefs.size=Math.max(1.2,Math.min(6,prefs.size));
+ const left=prefs.reverse?100-prefs.video:prefs.video;
+ root.style.setProperty('--left',left+'%');
+ root.style.setProperty('--size',prefs.size+'vw');
+ $('sample').style.fontSize='max(18px,var(--size))';
+ body.classList.toggle('reverse',prefs.reverse);
+ divider.setAttribute('aria-valuenow',left);
+ $('ratio').textContent='Video '+prefs.video+'%  /  Text '+(100-prefs.video)+'%';
+ if(save)try{localStorage.setItem('splitcast.layout.v1',JSON.stringify(prefs))}catch{}
+ fit();
+}
+function show(msg){$('message').textContent=msg}
+function clean(v){body.classList.toggle('quiet',v);fit()}
+divider.onpointerdown=e=>{divider.setPointerCapture(e.pointerId);e.preventDefault()};
+divider.onpointermove=e=>{
+ if(!divider.hasPointerCapture(e.pointerId))return;
+ const box=$('layout').getBoundingClientRect();
+ const x=100*(e.clientX-box.left)/box.width;
+ prefs.video=prefs.reverse?100-x:x;layout(false);
+};
+divider.onlostpointercapture=()=>layout();
+divider.onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();prefs.video+=(e.key==='ArrowRight'?2:-2)*(prefs.reverse?-1:1);layout();
+};
+$('swap').onclick=()=>{prefs.reverse=!prefs.reverse;layout()};
+$('reset').onclick=()=>{prefs={...defaults};layout()};
+$('less').onclick=()=>{prefs.size-=.25;layout()};
+$('more').onclick=()=>{prefs.size+=.25;layout()};
+$('full').onclick=async()=>{
+ try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen()}
+ catch{show('Full screen unavailable. Try F11 in Chrome.')}
+};
+document.onfullscreenchange=()=>{$('full').textContent=document.fullscreenElement?'Exit full screen':'Full screen';fit()};
+$('hide').onclick=()=>clean(true);
+$('screen').onclick=$('panel').onclick=()=>clean(false);
+window.onkeydown=e=>{if(e.key==='Escape')clean(false)};
+window.onresize=fit;
+layout(false);
+
+const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+let stream=null,recognizer=null,timer,historyText='',generation=0;
+function active(on){
+ for(const id of ['intro','guide','start'])$(id).hidden=on;
+ for(const id of ['player','words','stop','hide'])$(id).hidden=!on;
+}
+function stop(message='Sharing stopped.'){
+ generation++;clearTimeout(timer);
+ const old=recognizer;recognizer=null;
+ if(old)old.abort();
+ const previous=stream;stream=null;
+ if(previous)previous.getTracks().forEach(t=>{t.onended=null;t.stop()});
+ player.srcObject=null;
+ historyText=$('done').textContent=$('draft').textContent='';
+ clean(false);active(false);start.disabled=false;show(message);
+}
+$('stop').onclick=()=>stop();
+window.onpagehide=()=>stop();
+function listen(track,session){
+ if(session!==generation||track.readyState!=='live')return;
+ try{
+  const r=recognizer=new Speech();
+  r.lang='en-US';r.processLocally=true;r.interimResults=true;r.continuous=true;
+  let first=0;
+  r.onresult=e=>{
+   if(r!==recognizer)return;
+   let pending='';
+   for(let i=first;i<e.results.length;i++){
+    const result=e.results[i],text=result[0].transcript.trim()+' ';
+    if(result.isFinal){historyText=(historyText+text).slice(-4000);first=i+1}
+    else pending+=text;
+   }
+   $('done').textContent=historyText;$('draft').textContent=pending;fit();
+   show('Live • Cast this SplitCast tab. Control playback in the source tab.');
+  };
+  r.onerror=e=>{
+   if(r===recognizer && e.error!=='no-speech')stop('Local caption error ('+e.error+'). Check Chrome’s English (US) language pack.');
+  };
+  r.onend=()=>{
+   if(r!==recognizer)return;
+   recognizer=null;$('draft').textContent='';
+   timer=setTimeout(()=>listen(track,session),500);
+  };
+  r.start(track);
+ }catch(e){stop('Cannot start local captions. '+e.message)}
+}
+start.onclick=async()=>{
+ const session=++generation;
+ start.disabled=true;
+ try{
+  if(!navigator.mediaDevices?.getDisplayMedia||!Speech?.available||!('processLocally' in Speech.prototype))
+   throw Error('Use a current desktop Chrome with on-device speech recognition.');
+  const opts={langs:['en-US'],processLocally:true};
+  const state=await Speech.available(opts);
+  if(state==='unavailable')throw Error('Local English (US) recognition is unavailable in this browser.');
+  if(state!=='available'){
+   show('Installing Chrome’s English speech pack…');
+   if(!await Speech.install(opts))throw Error('English language pack installation failed.');
+   show('English is ready. Click Choose video tab again.');start.disabled=false;return;
+  }
+  show('Select the source video tab with tab audio enabled.');
+  const capture=await navigator.mediaDevices.getDisplayMedia({
+   video:{displaySurface:'browser'},audio:{suppressLocalAudioPlayback:true},
+   selfBrowserSurface:'exclude',monitorTypeSurfaces:'exclude',surfaceSwitching:'exclude'
+  });
+  if(session!==generation){capture.getTracks().forEach(t=>t.stop());return}
+  stream=capture;
+  const video=stream.getVideoTracks()[0],audio=stream.getAudioTracks()[0];
+  if(video?.getSettings().displaySurface!=='browser'||!audio)
+   throw Error('Choose a Chrome tab and enable Share tab audio.');
+  for(const t of stream.getTracks())t.onended=()=>{if(session===generation)stop()};
+  active(true);$('draft').textContent='Waiting for speech…';
+  show('Play the video in the source tab. Cast this SplitCast tab to your TV.');
+  player.srcObject=stream;
+  await player.play();
+  listen(audio,session);
+ }catch(e){if(session===generation)stop(e.name==='NotAllowedError'?'Sharing cancelled or blocked. Choose a tab to try again.':e.message)}
+};
+</script>
+</body>
+</html>
