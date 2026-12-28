@@ -1,22 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Financial News — Sunday, December 20, 2026</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial News — Sunday, December 27, 2026</title>
   <style>
     :root {
       --bg: #f8fafc;
-      --card: #ffffff;
+      --surface: #ffffff;
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
-      --accent: #1d4ed8;
-      --pos: #15803d;
-      --neg: #b91c1c;
-      --pos-bg: #dcfce7;
-      --neg-bg: #fee2e2;
-      --font-scale: 1;
+      --accent: #0f4c81;
+      --gain: #047857;
+      --gain-bg: #ecfdf5;
+      --loss: #b91c1c;
+      --loss-bg: #fef2f2;
+      --badge-bg: #eff6ff;
+      --font-scale: 1rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --gain: #34d399;
+        --gain-bg: rgba(16, 185, 129, 0.14);
+        --loss: #f87171;
+        --loss-bg: rgba(239, 68, 68, 0.14);
+        --badge-bg: rgba(59, 130, 246, 0.16);
+      }
     }
 
     *, *::before, *::after {
@@ -24,8 +41,8 @@
     }
 
     html {
-      font-size: calc(16px * var(--font-scale));
-      -webkit-text-size-adjust: 100%;
+      font-size: 100%;
+      overflow-x: hidden;
     }
 
     body {
@@ -33,316 +50,326 @@
       padding: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--font-scale);
+      line-height: 1.65;
       overflow-x: hidden;
       overflow-wrap: break-word;
-      word-wrap: break-word;
+      -webkit-text-size-adjust: 100%;
     }
 
     .container {
       width: 100%;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
       padding: 1rem;
     }
 
     header {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.1rem 1.2rem;
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
       margin-bottom: 1rem;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    .top-bar {
+    .header-top {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 0.5rem;
+      align-items: center;
+      gap: 0.75rem;
       margin-bottom: 0.5rem;
     }
 
-    .brand {
-      font-size: clamp(0.85rem, 2.5vw, 0.95rem);
-      font-weight: 700;
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
       color: var(--accent);
-      letter-spacing: 0.02em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
     }
 
     .font-controls {
-      display: inline-flex;
+      display: flex;
+      align-items: center;
       gap: 0.35rem;
     }
 
     .font-controls button {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.28rem 0.62rem;
       font-size: 0.85rem;
       font-weight: 600;
-      padding: 0.3rem 0.6rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: #f1f5f9;
-      color: var(--text);
       cursor: pointer;
     }
 
     .font-controls button:hover,
     .font-controls button:focus-visible {
-      background: #e2e8f0;
-      outline: 2px solid var(--accent);
-      outline-offset: 1px;
+      border-color: var(--accent);
+      color: var(--accent);
+      outline: none;
     }
 
     h1 {
-      margin: 0.15rem 0 0.3rem 0;
-      font-size: clamp(1.25rem, 4.5vw, 1.65rem);
+      margin: 0.25rem 0 0.2rem;
+      font-size: clamp(1.3rem, 4.2vw, 1.75rem);
       line-height: 1.25;
       color: var(--text);
     }
 
     .subtitle {
       margin: 0;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: var(--muted);
     }
 
     .status-banner {
-      display: inline-block;
-      margin-top: 0.65rem;
-      padding: 0.3rem 0.65rem;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      background: #fef3c7;
-      color: #92400e;
+      background: var(--badge-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
     }
 
     .cards {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 0.85rem;
       margin-bottom: 1rem;
     }
 
-    @media (min-width: 600px) {
-      .cards {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    .index-card {
-      background: var(--card);
+    .card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1rem;
-      max-width: 100%;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      border-radius: 14px;
+      padding: 1rem 1.05rem;
+      min-width: 0;
     }
 
-    .index-name {
-      font-size: 0.9rem;
+    .card-title {
+      font-size: 0.88rem;
       font-weight: 700;
       color: var(--muted);
       margin-bottom: 0.25rem;
     }
 
-    .index-price {
-      font-size: clamp(1.35rem, 4vw, 1.5rem);
+    .card-price {
+      font-size: clamp(1.35rem, 4.5vw, 1.6rem);
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.3rem;
     }
 
-    .badge {
+    .pill {
       display: inline-block;
-      padding: 0.2rem 0.5rem;
-      border-radius: 6px;
-      font-size: 0.82rem;
+      font-size: 0.86rem;
       font-weight: 700;
-      margin-bottom: 0.55rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 8px;
+      margin-bottom: 0.6rem;
     }
 
-    .badge.pos {
-      background: var(--pos-bg);
-      color: var(--pos);
+    .pill.gain {
+      color: var(--gain);
+      background: var(--gain-bg);
     }
 
-    .badge.neg {
-      background: var(--neg-bg);
-      color: var(--neg);
-    }
-
-    .meta-list {
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.35rem 0.5rem;
       font-size: 0.82rem;
       color: var(--muted);
-      line-height: 1.5;
+      border-top: 1px solid var(--border);
+      padding-top: 0.55rem;
     }
 
-    .meta-list div {
-      margin-bottom: 0.15rem;
-    }
-
-    .section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.1rem 1.2rem;
-      margin-bottom: 1rem;
-      max-width: 100%;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-
-    .section h2 {
-      margin: 0 0 0.6rem 0;
-      font-size: clamp(1.05rem, 3.5vw, 1.2rem);
+    .meta-grid span strong {
       color: var(--text);
+      font-weight: 600;
+    }
+
+    .meta-grid .gain-text {
+      color: var(--gain);
+      font-weight: 600;
+    }
+
+    .meta-grid .loss-text {
+      color: var(--loss);
+      font-weight: 600;
+    }
+
+    section.panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.08rem, 3.2vw, 1.22rem);
+      color: var(--accent);
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.35rem;
     }
 
-    .section p {
-      margin: 0 0 0.8rem 0;
-      font-size: 0.98rem;
+    p {
+      margin: 0 0 0.85rem;
     }
 
-    .section p:last-child {
+    p:last-child {
       margin-bottom: 0;
-    }
-
-    ul.clean-list {
-      margin: 0;
-      padding-left: 1.2rem;
-      font-size: 0.95rem;
-    }
-
-    ul.clean-list li {
-      margin-bottom: 0.45rem;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      overflow-wrap: anywhere;
-    }
-
-    a:hover {
-      text-decoration: underline;
     }
 
     footer {
       text-align: center;
       font-size: 0.82rem;
       color: var(--muted);
-      padding: 0.5rem 0 1.25rem 0;
+      padding: 0.5rem 0 1.25rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="top-bar">
-        <span class="brand">Financial News</span>
-        <div class="font-controls" aria-label="Font size controls">
-          <button type="button" onclick="adjustFont(-0.1)" aria-label="Decrease font size">A-</button>
-          <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
-          <button type="button" onclick="adjustFont(0.1)" aria-label="Increase font size">A+</button>
+      <div class="header-top">
+        <span class="badge">Markets Closed · Week-Ahead Edition</span>
+        <div class="font-controls" role="group" aria-label="Adjust text size">
+          <button type="button" id="decFont" aria-label="Decrease text size">A-</button>
+          <button type="button" id="resetFont" aria-label="Reset text size">Reset</button>
+          <button type="button" id="incFont" aria-label="Increase text size">A+</button>
         </div>
       </div>
-      <h1>Sunday, December 20, 2026 by Gemini A.I.</h1>
-      <p class="subtitle">Official Closing Benchmarks: Friday, December 18, 2026 (4:00 PM ET)</p>
-      <span class="status-banner">Markets Closed Today (Weekend) — Showing Most Recent Friday Close</span>
+      <h1>Sunday December 27, 2026 by Gemini A.I.</h1>
+      <p class="subtitle">Official Closing Benchmarks from Thursday, December 24, 2026 (1:00 PM ET Early Close)</p>
     </header>
 
-    <section class="cards" aria-label="Major US Stock Benchmarks">
-      <article class="index-card">
-        <div class="index-name">Dow Jones (DJIA)</div>
-        <div class="index-price">49,574.63</div>
-        <div class="badge pos">+600.84 (+1.23%)</div>
-        <div class="meta-list">
-          <div><strong>Vol:</strong> 1.24B · <strong>Range:</strong> 49,019.63–49,850.11</div>
-          <div><strong>Week:</strong> +580.75 (+1.19%)</div>
-          <div><strong>30-Day:</strong> -1.24% · <strong>6-Mo:</strong> -3.86%</div>
-          <div><strong>ATH (Aug 5):</strong> -8.78% (54,349.12)</div>
+    <div class="status-banner">
+      United States stock and bond markets remain closed today, <strong>Sunday, December 27, 2026</strong>, for the weekend. Futures reopen <strong>tonight at 6:00 PM ET</strong>, and regular stock trading resumes <strong>Monday, December 28, 2026</strong> for the final four trading days of the year.
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-title">Dow Jones Industrial Average (.DJI)</div>
+        <div class="card-price">50,539.15</div>
+        <div class="pill gain">+432.69 (+0.86%)</div>
+        <div class="meta-grid">
+          <span>Week: <strong class="gain-text">+1.9%</strong></span>
+          <span>YTD: <strong class="gain-text">+5.2%</strong></span>
+          <span>30-Day: <strong class="gain-text">+0.71%</strong></span>
+          <span>6-Month: <strong class="loss-text">-2.53%</strong></span>
+          <span>Vol: <strong>233.65M</strong></span>
+          <span>vs. ATH: <strong class="loss-text">-7.01%</strong></span>
         </div>
       </article>
 
-      <article class="index-card">
-        <div class="index-name">S&amp;P 500 (.INX)</div>
-        <div class="index-price">7,301.33</div>
-        <div class="badge pos">+104.73 (+1.46%)</div>
-        <div class="meta-list">
-          <div><strong>Vol:</strong> 6.80B · <strong>Range:</strong> 7,181.06–7,317.13</div>
-          <div><strong>Week:</strong> +235.16 (+3.33%)</div>
-          <div><strong>30-Day:</strong> -0.30% · <strong>6-Mo:</strong> -2.66%</div>
-          <div><strong>ATH (Oct 6):</strong> -6.62% (7,818.93)</div>
+      <article class="card">
+        <div class="card-title">S&amp;P 500 (.INX)</div>
+        <div class="card-price">7,430.93</div>
+        <div class="pill gain">+52.49 (+0.71%)</div>
+        <div class="meta-grid">
+          <span>Week: <strong class="gain-text">+1.8%</strong></span>
+          <span>YTD: <strong class="gain-text">+8.6%</strong></span>
+          <span>30-Day: <strong class="gain-text">+3.45%</strong></span>
+          <span>6-Month: <strong class="gain-text">+0.99%</strong></span>
+          <span>Vol: <strong>1.11B</strong></span>
+          <span>vs. ATH: <strong class="loss-text">-4.96%</strong></span>
         </div>
       </article>
 
-      <article class="index-card">
-        <div class="index-name">Nasdaq Composite (.IXIC)</div>
-        <div class="index-price">24,888.18</div>
-        <div class="badge pos">+468.00 (+1.92%)</div>
-        <div class="meta-list">
-          <div><strong>Vol:</strong> 12.20B · <strong>Range:</strong> 24,312.74–24,897.03</div>
-          <div><strong>Week:</strong> +1,300.22 (+5.51%)</div>
-          <div><strong>30-Day:</strong> +1.88% · <strong>6-Mo:</strong> -6.15%</div>
-          <div><strong>ATH (Oct 6):</strong> -9.83% (27,599.89)</div>
+      <article class="card">
+        <div class="card-title">Nasdaq Composite (.IXIC)</div>
+        <div class="card-price">25,187.15</div>
+        <div class="pill gain">+158.19 (+0.63%)</div>
+        <div class="meta-grid">
+          <span>Week: <strong class="gain-text">+1.2%</strong></span>
+          <span>YTD: <strong class="gain-text">+8.4%</strong></span>
+          <span>30-Day: <strong class="gain-text">+6.79%</strong></span>
+          <span>6-Month: <strong class="loss-text">-1.14%</strong></span>
+          <span>Vol: <strong>5.78B</strong></span>
+          <span>vs. ATH: <strong class="loss-text">-8.74%</strong></span>
         </div>
       </article>
+    </div>
+
+    <section class="panel">
+      <h2>Benchmark Breakdown &amp; Historical Context</h2>
+      <p>Wall Street enters the final week of the year on a two-week winning streak after all eleven S&amp;P 500 sectors rose Thursday to open the traditional Santa Claus rally window.</p>
+      <p><strong>Dow Jones Industrial Average:</strong> Gained 432.69 points (+0.86%) to close Thursday at 50,539.15 on light holiday volume of 233.65 million shares. For the week it rose 964.52 points (+1.9%), putting it up 5.2% year to date. Over 30 days since November 25 it is up 356.20 points (+0.71%), and over six months since June 24 it is down 1,309.75 points (-2.53%). It sits 3,809.97 points (-7.01%) below its August 5 all-time closing high of 54,349.12.</p>
+      <p><strong>S&amp;P 500:</strong> Climbed 52.49 points (+0.71%) to finish at 7,430.93 on volume of 1.11 billion shares. It gained 129.60 points (+1.8%) for the week, lifting its year-to-date gain to 8.6%. Over 30 days it is up 248.15 points (+3.45%), and over six months it is up 72.71 points (+0.99%). It stands 388.00 points (-4.96%) below its October 6 record close of 7,818.93.</p>
+      <p><strong>Nasdaq Composite:</strong> Added 158.19 points (+0.63%) to settle at 25,187.15 on volume of 5.78 billion shares. For the week it gained 298.97 points (+1.2%), putting it up 8.4% for the year. Over 30 days it surged 1,601.35 points (+6.79%), while over six months it is down 289.49 points (-1.14%). It sits 2,412.74 points (-8.74%) below its October 6 all-time closing high of 27,599.89.</p>
     </section>
 
-    <section class="section">
-      <h2>Market Summary</h2>
-      <p>United States stock markets are closed today, Sunday, December 20, 2026, for the weekend. All figures reflect the most recent official closing benchmarks from Friday, December 18, 2026, when Wall Street extended its late-week comeback for a third straight session to lock in decisive weekly gains.</p>
-      <p>At Friday's 4:00 PM Eastern closing bell, the Dow Jones Industrial Average climbed 600.84 points (+1.23%) to finish at 49,574.63 on heavy volume of 1.24 billion shares after opening at 49,158.93. The S&amp;P 500 advanced 104.73 points (+1.46%) to close at 7,301.33 on volume of 6.80 billion shares, reclaiming the 7,300 level with all 11 sectors finishing positive. The Nasdaq Composite led all major averages higher, rallying 468.00 points (+1.92%) to settle at 24,888.18 on heavy volume of 12.20 billion shares.</p>
+    <section class="panel">
+      <h2>Commodities &amp; Dollar Settlement</h2>
+      <p>At Thursday’s settlement, front-month West Texas Intermediate (WTI) crude oil finished at <strong>$80.93/bbl</strong>, while Brent crude settled at <strong>$88.22/bbl</strong>. December gold futures rose $28.50 (+0.79%) to <strong>$3,631.10/oz</strong>, and the U.S. Dollar Index (DXY) held near <strong>106.12</strong>.</p>
     </section>
 
-    <section class="section">
-      <h2>30-Day, 6-Month &amp; All-Time High Context</h2>
-      <ul class="clean-list">
-        <li><strong>Dow Jones Industrial Average:</strong> Up 1.19% for the week; down 1.24% over the past 30 days (since Nov. 18) and down 3.86% over 6 months (since June 18). Stands 8.78% below its August 5 all-time closing high of 54,349.12.</li>
-        <li><strong>S&amp;P 500:</strong> Up 3.33% for the week; sits just 0.30% lower over the trailing 30 days and down 2.66% over 6 months. Rests 6.62% below its October 6 record close of 7,818.93.</li>
-        <li><strong>Nasdaq Composite:</strong> Surged 5.51% for the week and returned to positive territory over the past 30 days (+1.88%). Over 6 months it is down 6.15%, and it sits 9.83% below its October 6 all-time closing high of 27,599.89, formally exiting technical correction territory.</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2>Week Ahead &amp; Key Market Drivers</h2>
-      <p>Heading into the holiday-shortened trading week ahead, artificial intelligence and semiconductor names remain in focus after Nvidia rallied 14.6% across Thursday and Friday, while Anthropic jumped 12.8% ahead of its Monday addition to the Nasdaq-100.</p>
-      <p>On Wednesday, Wall Street will scrutinize November's Personal Consumption Expenditures (PCE) price index, the Federal Reserve's preferred inflation gauge, for clues on potential 2027 rate hikes. Investors are also watching earnings from Paychex and KB Home, plus an FDA decision on Gilead Sciences' cell therapy. In bond and commodity markets, the 10-year Treasury yield held steady near 4.98% on Friday while Brent crude ticked higher. U.S. stock markets reopen Monday, December 21, for Christmas week.</p>
-    </section>
-
-    <section class="section">
-      <h2>Sources</h2>
-      <ul class="clean-list">
-        <li><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac">AP News — How major US stock indexes fared Friday 12/18/2026</a></li>
-        <li><a href="https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170">Investing.com — Stocks to watch in the week ahead (Dec. 21–25, 2026)</a></li>
-        <li><a href="https://www.stonex.com/en-gb/news-and-analysis/stock-market-week-ahead-wall-street-s-recovery-gathers-momentum-but-can-the-bulls-keep-control/">StoneX — Wall Street's recovery gathers momentum heading into Christmas</a></li>
-        <li><a href="https://www.nasdaq.com/articles/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14">Nasdaq — Market Wrap &amp; Treasury Yields (Dec. 18, 2026)</a></li>
-      </ul>
+    <section class="panel">
+      <h2>Week Ahead (December 28–31, 2026)</h2>
+      <p>All four trading days from Monday through Thursday are full sessions for U.S. equities before markets close Friday, January 1, 2027 for New Year’s Day. Key events include Monday morning’s advance trade and inventory report alongside 2-year and 5-year Treasury note auctions, Tuesday’s 7-year note auction, and the release of minutes from the Federal Reserve’s December 8–9 meeting on Wednesday at 2:00 PM ET (where policymakers voted 12–0 to lift the target range to 4.00%–4.25%).</p>
+      <p>On Thursday, investors will digest weekly jobless claims and manufacturing PMI data from China. Thin holiday trading volumes could amplify price swings as markets weigh persistent inflation and heightened technology trade tensions heading into 2027.</p>
     </section>
 
     <footer>
-      Sunday, December 20, 2026 · Generated by Gemini A.I.
+      Sources: <a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023">AP News</a> · <a href="https://admiralmarkets.com/analytics/traders-blog/week-ahead-28-december-2026">Admiral Markets</a> · <a href="https://jorgai.com/blog/stock-market-week-december-28-2026">JorgAI</a> · <a href="https://www.barchart.com/futures/quotes/WSZ27">Barchart</a> · <a href="https://www.nacionale.com/en/articles/when-do-stock-futures-open-sunday-december-27-2026-overnight-trading-new-years">Nacionale</a>
     </footer>
   </div>
 
   <script>
-    var currentScale = 1;
-    function applyScale() {
-      document.documentElement.style.setProperty('--font-scale', currentScale.toFixed(2));
-    }
-    function adjustFont(delta) {
-      currentScale = Math.min(1.6, Math.max(0.8, currentScale + delta));
-      applyScale();
-    }
-    function resetFont() {
-      currentScale = 1;
-      applyScale();
-    }
+    (function () {
+      const root = document.documentElement;
+      const STORAGE_KEY = 'financialNewsFontScale';
+      const MIN = 0.85;
+      const MAX = 1.45;
+      const STEP = 0.1;
+
+      function applyScale(val) {
+        const clamped = Math.min(MAX, Math.max(MIN, Math.round(val * 100) / 100));
+        root.style.setProperty('--font-scale', clamped + 'rem');
+        try { localStorage.setItem(STORAGE_KEY, String(clamped)); } catch (e) {}
+      }
+
+      let current = 1;
+      try {
+        const saved = parseFloat(localStorage.getItem(STORAGE_KEY));
+        if (!isNaN(saved)) current = saved;
+      } catch (e) {}
+      applyScale(current);
+
+      document.getElementById('decFont').addEventListener('click', function () {
+        current = Math.max(MIN, current - STEP);
+        applyScale(current);
+      });
+      document.getElementById('incFont').addEventListener('click', function () {
+        current = Math.min(MAX, current + STEP);
+        applyScale(current);
+      });
+      document.getElementById('resetFont').addEventListener('click', function () {
+        current = 1;
+        applyScale(current);
+      });
+    })();
   </script>
 </body>
 </html>
