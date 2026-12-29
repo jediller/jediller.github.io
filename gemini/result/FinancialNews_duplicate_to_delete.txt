@@ -1,46 +1,51 @@
-﻿Financial News
+﻿Market Close · 4:00 PM ET
 A- Reset A+
-Wednesday, December 16, 2026 · by Gemini A.I.
-Market Close (4:00 PM ET) · Chip Rally Sparks Broad Rebound
+Monday December 28, 2026 by Gemini A.I.
+Daily Financial News · U.S. Stock Market Closing Report
+Stocks Slip Slightly: Major U.S. indexes gave back modest Santa Claus rally gains on Monday as investors weighed American military strikes on Cuba and new AI chip export curbs on China.
 
 
-Dow Jones (DJIA)
-47,916.42
-+202.91 (+0.43%)
-Vol: 736.26M · High: 48,094.78
-30-Day: -7.15% · 6-Mo: -7.27%
-11.84% below Aug 5 ATH (54,349.12)
-S&P 500
-6,974.08
-+80.62 (+1.17%)
-Vol: 3.91B · High: 6,993.77
-30-Day: -5.97% · 6-Mo: -7.68%
-10.81% below Oct 6 ATH (7,818.93)
-Nasdaq Composite
-23,448.50
-+342.07 (+1.48%)
-Vol: 8.39B · High: 23,543.52
-30-Day: -4.33% · 6-Mo: -12.13%
-15.04% below Oct 6 ATH (27,599.89)
+
+
+Dow Jones Industrial Average (.DJI)
+50,481.92
+−57.23 (−0.11%)
+________________
+YTD: +5.0% Vol: 345.75M 30-Day: −0.58% 6-Month: −2.69% ATH: −7.12% below 54,349.12 (Aug 5)
+
+
+S&P 500 (.INX)
+7,418.97
+−11.96 (−0.16%)
+________________
+YTD: +8.4% Vol: 1.87B 30-Day: +1.66% 6-Month: +0.88% ATH: −5.12% below 7,818.93 (Oct 6)
+
+
+Nasdaq Composite (.IXIC)
+25,090.63
+−96.52 (−0.38%)
+________________
+YTD: +8.0% Vol: 7.06B 30-Day: +3.98% 6-Month: −0.82% ATH: −9.09% below 27,599.89 (Oct 6)
 Market Summary
-United States stock markets staged a strong rebound on Wednesday, December 16, 2026, snapping a multi-day losing streak as semiconductor and artificial intelligence shares rallied on hopes for expanded United States chip exports to China. While Wednesday's advance did not fully erase losses from earlier in the week, it helped stabilize sentiment near year-end.
-At the 4:00 PM Eastern closing bell, the Dow Jones Industrial Average rose 202.91 points (+0.43%) to 47,916.42, the S&P 500 climbed 80.62 points (+1.17%) to finish just shy of 7,000 at 6,974.08, and the Nasdaq Composite jumped 342.07 points (+1.48%) to settle at 23,448.50.
-30-Day, 6-Month & All-Time High Context
-Despite Wednesday's bounce, all three major benchmarks remain well below their record highs and in negative territory over both the 30-day and 6-month windows:
-* Dow Jones (DJIA): Down 7.15% over 30 days and 7.27% over 6 months; sits 11.84% below its August 5 all-time closing high of 54,349.12.
-* S&P 500: Down 5.97% over 30 days and 7.68% over 6 months; stands 10.81% below its October 6 record close of 7,818.93.
-* Nasdaq Composite: Down 4.33% over 30 days and 12.13% over 6 months; remains 15.04% below its October 6 all-time closing high of 27,599.89, staying in technical correction territory.
-Key Drivers, Chips & Economic Backdrop
-Chipmakers powered Wednesday's turnaround after President Donald Trump signaled at the Group of Twenty summit in Miami that Washington is willing to export more advanced chips to China. Nvidia rebounded off a fresh 52-week low of $118.25, while AMD surged 9.30% and Arm Holdings climbed 9.17%.
-Micron Technology jumped 7.87% ahead of its quarterly earnings report Thursday, boosted further by news of an $8.5 billion agreement with Apple to manufacture specialized LPDDR5X memory in Manassas, Virginia, starting in 2028. Broadcom gained 3.07% to $360.68 amid reports of a custom artificial intelligence chip partnership with SpaceX.
-Still, mixed manufacturing and consumer spending data kept gains in check, alongside lingering caution over Federal Reserve interest rate policy after Tuesday's hot core Producer Price Index report reinforced expectations for additional rate hikes in 2027.
-Bonds, Commodities & Volatility
-In bond, commodity, and volatility markets, the 10-year United States Treasury yield rose toward 4.89%. West Texas Intermediate crude oil traded near $75.92 per barrel, while Brent crude held near $85.88. Gold futures settled at $3,638.80 per ounce, and the Cboe Volatility Index (VIX) fell 6.42% to 23.77.
+________________
+United States stocks slipped slightly on Monday, December 28, 2026, giving back a modest slice of last week's Santa Claus rally gains as investors weighed breaking geopolitical news following American military strikes on Cuba alongside new United States export restrictions on artificial intelligence chips headed to China. All three major benchmarks recovered a portion of their early premarket weakness by the 4:00 PM Eastern closing bell, though declining issues outnumbered advancing stocks on both the New York Stock Exchange and Nasdaq.
+The Dow Jones Industrial Average fell 57.23 points (−0.11%) to close at 50,481.92 on light year-end volume of 345.75 million shares, trading between 50,309.73 and 50,549.64. Year to date, the Dow is up 2,418.63 points (+5.0%). Over 30 days since November 27, it is down 293.02 points (−0.58%), and over six months since June 26 it is down 1,394.19 points (−2.69%). It sits 3,867.20 points (−7.12%) below its August 5 all-time closing high of 54,349.12.
+The S&P 500 dipped 11.96 points (−0.16%) to settle at 7,418.97 on volume of 1.87 billion shares, ranging between 7,379.10 and 7,422.55. It stands up 573.47 points (+8.4%) for the year. Over 30 days it is up 121.48 points (+1.66%), and over six months it is up 64.95 points (+0.88%). It remains 399.96 points (−5.12%) below its October 6 record close of 7,818.93.
+The Nasdaq Composite led the day's mild pullback, losing 96.52 points (−0.38%) to finish at 25,090.63 on volume of 7.06 billion shares, moving between 24,879.40 and 25,107.08. For the year, the Nasdaq is up 1,848.64 points (+8.0%). Over 30 days it has rallied 961.13 points (+3.98%), while over six months it is down 206.99 points (−0.82%). It sits 2,509.26 points (−9.09%) below its October 6 all-time closing high of 27,599.89. Elsewhere, the small-cap Russell 2000 slipped 9.20 points (−0.3%) to 2,692.19 (+8.5% YTD).
+Key Drivers & Economic Backdrop
+________________
+Geopolitical and trade headlines dominated trading sentiment. Travel-related shares and large-cap technology stocks weighed on indexes after President Donald Trump announced early Monday that American F-35 fighter jets launched precision strikes against military drone and missile facilities in Havana, Cuba.
+Technology investors also digested Sunday's news that Congress's unanimous bill restricting advanced artificial intelligence chip exports to China will become law without the president's signature, raising concerns over potential Chinese retaliation and lifting shares of rare earth producers. Meanwhile, a Federal Reserve Bank of Dallas survey showed Texas factory production improving to 20.2 in December from 4.4 in November, even as the broader business activity index slipped to −1.9 and elevated raw-material price pressures persisted.
+Bonds, Commodities & Week Ahead
+________________
+In fixed-income and commodity markets, the benchmark 10-year United States Treasury yield hovered near 5.04%. Front-month West Texas Intermediate crude oil eased to around 80.25 per barrel, while Brent crude traded near $90.45 per barrel amid ongoing Middle East shipping risks and forecasts of a global supply surplus in 2027. Gold slipped below $3,600 per ounce, and the U.S. dollar index traded near 106.37.
+Investors now look ahead to Wednesday afternoon's release of minutes from the Federal Reserve's December policy meeting for further insight into the interest rate outlook heading into 2027.
 Sources
-* The Motley Fool — Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes
-* Around Prague / Market Recap — Nasdaq Jumps 1.48%, S&P 500 Gains 1.17%
-* STL.News — Stock Market Closing Report: Dec. 16, 2026
-* MacRumors — Apple Strikes $8.5 Billion US-Made Memory Deal with Micron
-* FinanceFeeds — Broadcom Rises 3.07% on Reported SpaceX AI Chip Deal
-* STL.News — Treasury Yields, Dollar & Gold Settlement Dec. 16, 2026
-Wednesday, December 16, 2026 · Generated by Gemini A.I.
+________________
+* Associated Press — How major US stock indexes fared Monday 12/28/2026
+* The Motley Fool — Stock Market Today, Dec. 28: Tensions with Cuba and AI Chip Curbs
+* STL.News — Stock Market Today Update | Dec. 28, 2026, 5 PM ET
+* Trading Economics — Brent & WTI Crude Oil Prices
+* Investing.com — U.S. 10-Year Treasury Yield
+* Mitrade — Gold Price Outlook Dec. 28, 2026
+Monday, December 28, 2026 · Generated by Gemini A.I.
