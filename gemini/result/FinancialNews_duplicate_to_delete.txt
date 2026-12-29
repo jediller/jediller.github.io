@@ -1,51 +1,54 @@
 ﻿Market Close · 4:00 PM ET
 A- Reset A+
-Monday December 28, 2026 by Gemini A.I.
+Tuesday December 29, 2026 by Gemini A.I.
 Daily Financial News · U.S. Stock Market Closing Report
-Stocks Slip Slightly: Major U.S. indexes gave back modest Santa Claus rally gains on Monday as investors weighed American military strikes on Cuba and new AI chip export curbs on China.
-
-
 
 
 Dow Jones Industrial Average (.DJI)
-50,481.92
-−57.23 (−0.11%)
+50,455.94
+−25.98 (−0.05%)
 ________________
-YTD: +5.0% Vol: 345.75M 30-Day: −0.58% 6-Month: −2.69% ATH: −7.12% below 54,349.12 (Aug 5)
 
 
+YTD: +4.98% · Vol: 328.95M
+30-Day: −0.72% · 6-Mo: −3.31%
+ATH: −7.16% below 54,349.12 (Aug 5)
 S&P 500 (.INX)
-7,418.97
-−11.96 (−0.16%)
+7,393.40
+−25.57 (−0.34%)
 ________________
-YTD: +8.4% Vol: 1.87B 30-Day: +1.66% 6-Month: +0.88% ATH: −5.12% below 7,818.93 (Oct 6)
 
 
+YTD: +8.00% · Vol: 1.85B
+30-Day: +0.66% · 6-Mo: −0.63%
+ATH: −5.44% below 7,818.93 (Oct 6)
 Nasdaq Composite (.IXIC)
-25,090.63
-−96.52 (−0.38%)
+24,936.33
+−154.30 (−0.61%)
 ________________
-YTD: +8.0% Vol: 7.06B 30-Day: +3.98% 6-Month: −0.82% ATH: −9.09% below 27,599.89 (Oct 6)
+
+
+YTD: +7.29% · Vol: 6.44B
+30-Day: +1.87% · 6-Mo: −3.42%
+ATH: −9.65% below 27,599.89 (Oct 6)
 Market Summary
 ________________
-United States stocks slipped slightly on Monday, December 28, 2026, giving back a modest slice of last week's Santa Claus rally gains as investors weighed breaking geopolitical news following American military strikes on Cuba alongside new United States export restrictions on artificial intelligence chips headed to China. All three major benchmarks recovered a portion of their early premarket weakness by the 4:00 PM Eastern closing bell, though declining issues outnumbered advancing stocks on both the New York Stock Exchange and Nasdaq.
-The Dow Jones Industrial Average fell 57.23 points (−0.11%) to close at 50,481.92 on light year-end volume of 345.75 million shares, trading between 50,309.73 and 50,549.64. Year to date, the Dow is up 2,418.63 points (+5.0%). Over 30 days since November 27, it is down 293.02 points (−0.58%), and over six months since June 26 it is down 1,394.19 points (−2.69%). It sits 3,867.20 points (−7.12%) below its August 5 all-time closing high of 54,349.12.
-The S&P 500 dipped 11.96 points (−0.16%) to settle at 7,418.97 on volume of 1.87 billion shares, ranging between 7,379.10 and 7,422.55. It stands up 573.47 points (+8.4%) for the year. Over 30 days it is up 121.48 points (+1.66%), and over six months it is up 64.95 points (+0.88%). It remains 399.96 points (−5.12%) below its October 6 record close of 7,818.93.
-The Nasdaq Composite led the day's mild pullback, losing 96.52 points (−0.38%) to finish at 25,090.63 on volume of 7.06 billion shares, moving between 24,879.40 and 25,107.08. For the year, the Nasdaq is up 1,848.64 points (+8.0%). Over 30 days it has rallied 961.13 points (+3.98%), while over six months it is down 206.99 points (−0.82%). It sits 2,509.26 points (−9.09%) below its October 6 all-time closing high of 27,599.89. Elsewhere, the small-cap Russell 2000 slipped 9.20 points (−0.3%) to 2,692.19 (+8.5% YTD).
-Key Drivers & Economic Backdrop
+United States stocks closed lower for a second consecutive session on Tuesday, December 29, 2026, as another pullback in big technology and semiconductor shares offset pockets of strength elsewhere in the market. Investors remained cautious amid rising Treasury yields, ongoing geopolitical tensions following American air strikes on Cuba, and concern over tightening United States restrictions on artificial intelligence chip exports to China.
+The Dow Jones Industrial Average edged down 25.98 points (−0.05%) to close at 50,455.94 on light year-end volume of 328.95 million shares, trading between 50,344.04 and 50,584.99. Year to date, the Dow is up 2,392.65 points (+4.98%). Over the past 30 days since November 30, it is down 367.79 points (−0.72%), and over six months since June 29, it is down 1,726.80 points (−3.31%). It stands 3,893.18 points (−7.16%) below its August 5 all-time closing high of 54,349.12.
+The S&P 500 fell 25.57 points (−0.34%) to settle at 7,393.40 on volume of 1.85 billion shares, ranging between 7,376.74 and 7,418.03. Notably, its 50-day moving average crossed below its 200-day average for the first time since April 2025, a bearish chart pattern known as a death cross. Year to date, the index is up 547.90 points (+8.00%). Over 30 days, it is up 48.67 points (+0.66%), while over six months it is down 47.03 points (−0.63%). It sits 425.53 points (−5.44%) below its October 6 record close of 7,818.93.
+The Nasdaq Composite led Tuesday's decline, sliding 154.30 points (−0.61%) to finish at 24,936.33 on volume of 6.44 billion shares, moving between 24,882.17 and 25,114.65. For the year, the Nasdaq is up 1,694.34 points (+7.29%). Over 30 days, it has gained 457.12 points (+1.87%), while over six months it is down 883.81 points (−3.42%). It remains 2,663.56 points (−9.65%) below its October 6 all-time closing high of 27,599.89.
+Key Drivers & Notable Movers
 ________________
-Geopolitical and trade headlines dominated trading sentiment. Travel-related shares and large-cap technology stocks weighed on indexes after President Donald Trump announced early Monday that American F-35 fighter jets launched precision strikes against military drone and missile facilities in Havana, Cuba.
-Technology investors also digested Sunday's news that Congress's unanimous bill restricting advanced artificial intelligence chip exports to China will become law without the president's signature, raising concerns over potential Chinese retaliation and lifting shares of rare earth producers. Meanwhile, a Federal Reserve Bank of Dallas survey showed Texas factory production improving to 20.2 in December from 4.4 in November, even as the broader business activity index slipped to −1.9 and elevated raw-material price pressures persisted.
+Semiconductor stocks led the drag, with Micron Technology (MU) falling 4.54% and Nvidia (NVDA) losing 1.23% amid concerns about growing competition from Chinese memory rival CXMT and a United States bill limiting artificial intelligence chip sales to China that is due to become law on Friday. Alphabet (GOOGL) declined 1.59%. Travel stocks also dipped following the Cuba strikes, though they pared afternoon losses.
+On the upside, cybersecurity stocks rallied, with Okta (OKTA) jumping 4.99%, while Moderna (MRNA) surged 6.89% after winning a federal appeals court patent ruling over its coronavirus vaccine against Arbutus Biopharma (ABUS, −18.21%).
 Bonds, Commodities & Week Ahead
 ________________
-In fixed-income and commodity markets, the benchmark 10-year United States Treasury yield hovered near 5.04%. Front-month West Texas Intermediate crude oil eased to around 80.25 per barrel, while Brent crude traded near $90.45 per barrel amid ongoing Middle East shipping risks and forecasts of a global supply surplus in 2027. Gold slipped below $3,600 per ounce, and the U.S. dollar index traded near 106.37.
-Investors now look ahead to Wednesday afternoon's release of minutes from the Federal Reserve's December policy meeting for further insight into the interest rate outlook heading into 2027.
+In bond and commodity markets, the benchmark 10-year United States Treasury yield rose to roughly 5.07%. Brent crude oil fell 0.9% to settle at $89.37 per barrel, while West Texas Intermediate crude traded near $79.67 per barrel. Looking ahead, investors are watching Wednesday's release of the Federal Reserve's December meeting minutes for clues on the pace of interest rate hikes heading into 2027, followed by weekly unemployment claims on Thursday.
 Sources
 ________________
-* Associated Press — How major US stock indexes fared Monday 12/28/2026
-* The Motley Fool — Stock Market Today, Dec. 28: Tensions with Cuba and AI Chip Curbs
-* STL.News — Stock Market Today Update | Dec. 28, 2026, 5 PM ET
-* Trading Economics — Brent & WTI Crude Oil Prices
-* Investing.com — U.S. 10-Year Treasury Yield
-* Mitrade — Gold Price Outlook Dec. 28, 2026
-Monday, December 28, 2026 · Generated by Gemini A.I.
+* Associated Press — How major US stock indexes fared Tuesday 12/29/2026
+* StockTitan — Stock Market Today Live, December 29, 2026
+* AP Wire — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market
+* Trading Economics — US 10 Year Treasury Note Yield
+* OilPriceAPI — Brent Crude Oil Price Today (Dec 29, 2026)
+* J.P. Morgan Wealth Management — 2026 Market Returns & Record Milestones
