@@ -3,34 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FinancialNews — Wednesday, December 30, 2026</title>
+  <title>FinancialNews — Thursday, December 31, 2026</title>
   <style>
     :root {
+      --font-scale: 1;
       --bg: #f6f8fb;
       --card: #ffffff;
-      --text: #1a202c;
-      --muted: #5a6577;
-      --border: #e2e8f0;
+      --text: #1a2230;
+      --muted: #5a6578;
       --accent: #1d4ed8;
-      --neg: #b91c1c;
-      --neg-bg: #fef2f2;
-      --pos: #15803d;
-      --pos-bg: #f0fdf4;
-      --base-size: 1rem;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --card: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --border: #334155;
-        --accent: #60a5fa;
-        --neg: #fca5a5;
-        --neg-bg: #450a0a;
-        --pos: #86efac;
-        --pos-bg: #052e16;
-      }
+      --border: #dde3ec;
+      --down: #b91c1c;
+      --down-bg: #fef2f2;
+      --up: #15803d;
+      --up-bg: #f0fdf4;
     }
     *, *::before, *::after {
       box-sizing: border-box;
@@ -38,132 +24,74 @@
     html, body {
       margin: 0;
       padding: 0;
-      max-width: 100%;
-      overflow-x: hidden;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: var(--base-size);
-      line-height: 1.6;
-      -webkit-text-size-adjust: 100%;
+      font-size: calc(16px * var(--font-scale));
+      line-height: 1.55;
+      max-width: 100%;
+      overflow-x: hidden;
       overflow-wrap: break-word;
-      word-wrap: break-word;
     }
     .container {
-      max-width: 48rem;
+      width: 100%;
+      max-width: 720px;
       margin: 0 auto;
       padding: 1rem;
     }
-    .topbar {
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.25rem, 4.5vw, 1.65rem);
+      line-height: 1.25;
+      margin: 0 0 0.35rem 0;
+    }
+    .subtitle {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0 0 0.85rem 0;
+    }
+    .controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
       gap: 0.5rem;
-      margin-bottom: 1rem;
     }
-    .badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.25rem 0.75rem;
-    }
-    .font-controls {
-      display: inline-flex;
-      gap: 0.35rem;
-    }
-    .font-controls button {
+    .controls span {
       font-size: 0.85rem;
+      color: var(--muted);
+      margin-right: 0.2rem;
+    }
+    .controls button {
+      appearance: none;
+      background: #eef2ff;
+      color: var(--accent);
+      border: 1px solid #c7d2fe;
+      border-radius: 8px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.9rem;
       font-weight: 600;
-      padding: 0.25rem 0.6rem;
-      border-radius: 0.4rem;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
       cursor: pointer;
     }
-    header {
-      margin-bottom: 1.15rem;
-    }
-    h1 {
-      font-size: clamp(1.35rem, 5vw, 1.85rem);
-      line-height: 1.25;
-      margin: 0 0 0.25rem 0;
-    }
-    .subtitle {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin: 0;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.85rem;
-      margin-bottom: 1.25rem;
-    }
-    @media (min-width: 600px) {
-      .cards {
-        grid-template-columns: repeat(3, 1fr);
-      }
+    .controls button:active {
+      background: #dbeafe;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 0.95rem 1rem;
-      max-width: 100%;
-    }
-    .index-name {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--muted);
-      margin: 0 0 0.25rem 0;
-    }
-    .index-price {
-      font-size: 1.4rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin: 0 0 0.3rem 0;
-    }
-    .pill {
-      display: inline-block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.15rem 0.5rem;
-      border-radius: 0.35rem;
-      margin-bottom: 0.55rem;
-    }
-    .pill.neg {
-      color: var(--neg);
-      background: var(--neg-bg);
-    }
-    .meta-grid {
-      font-size: 0.8rem;
-      color: var(--muted);
-      line-height: 1.45;
-      border-top: 1px solid var(--border);
-      padding-top: 0.5rem;
-    }
-    .meta-grid div {
-      margin-bottom: 0.15rem;
-    }
-    section.panel {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
+      border-radius: 12px;
       padding: 1rem 1.1rem;
       margin-bottom: 1rem;
-      max-width: 100%;
     }
     h2 {
-      font-size: clamp(1.08rem, 3.8vw, 1.25rem);
+      font-size: clamp(1.05rem, 3.8vw, 1.25rem);
       margin: 0 0 0.6rem 0;
-      padding-bottom: 0.35rem;
-      border-bottom: 1px solid var(--border);
+      color: var(--text);
     }
     p {
       margin: 0 0 0.8rem 0;
@@ -171,119 +99,186 @@
     p:last-child {
       margin-bottom: 0;
     }
-    ul.sources {
-      margin: 0;
-      padding-left: 1.15rem;
+    .index-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+    .index-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.95rem 1.05rem;
+    }
+    .index-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.5rem;
+    }
+    .index-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .index-close {
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .badge.down {
+      color: var(--down);
+      background: var(--down-bg);
+    }
+    .badge.up {
+      color: var(--up);
+      background: var(--up-bg);
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem 0.75rem;
+      margin-top: 0.7rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--border);
       font-size: 0.88rem;
     }
-    ul.sources li {
-      margin-bottom: 0.4rem;
+    .metric-label {
+      color: var(--muted);
+      display: block;
+      font-size: 0.78rem;
     }
-    ul.sources a {
+    .metric-val {
+      font-weight: 600;
+    }
+    .neg {
+      color: var(--down);
+    }
+    .pos {
+      color: var(--up);
+    }
+    ul {
+      margin: 0.3rem 0 0 0;
+      padding-left: 1.15rem;
+    }
+    li {
+      margin-bottom: 0.55rem;
+    }
+    li:last-child {
+      margin-bottom: 0;
+    }
+    a {
       color: var(--accent);
       text-decoration: none;
-      overflow-wrap: anywhere;
     }
-    ul.sources a:hover {
+    a:hover, a:focus {
       text-decoration: underline;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding: 0.5rem 0 1.2rem 0;
+    }
+    @media (min-width: 600px) {
+      .metrics {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <div class="topbar">
-      <span class="badge">Market Close · 4:00 PM ET</span>
-      <div class="font-controls" aria-label="Font size controls">
-        <button type="button" onclick="adjustFont(-0.1)" aria-label="Decrease font size">A-</button>
-        <button type="button" onclick="resetFont()" aria-label="Reset font size">Reset</button>
-        <button type="button" onclick="adjustFont(0.1)" aria-label="Increase font size">A+</button>
-      </div>
-    </div>
-
+  <div class="container">
     <header>
-      <h1>Wednesday December 30, 2026 by Gemini A.I.</h1>
-      <p class="subtitle">Daily Financial News · U.S. Stock Market Closing Report</p>
+      <h1>Thursday December 31, 2026 by Gemini A.I.</h1>
+      <p class="subtitle">Official U.S. Market Close &amp; 2026 Year-End Summary &middot; 4:00 PM ET</p>
+      <div class="controls" aria-label="Text size controls">
+        <span>Text size:</span>
+        <button type="button" onclick="adjustFont(-0.1)">A&minus;</button>
+        <button type="button" onclick="resetFont()">Reset</button>
+        <button type="button" onclick="adjustFont(0.1)">A+</button>
+      </div>
     </header>
 
-    <div class="cards">
-      <article class="card">
-        <p class="index-name">Dow Jones Industrial Average (.DJI)</p>
-        <p class="index-price">49,962.51</p>
-        <span class="pill neg">−493.43 (−0.98%)</span>
-        <div class="meta-grid">
-          <div>YTD: +3.95% · Vol: 366.93M</div>
-          <div>30-Day: −1.69% · 6-Mo: −4.50%</div>
-          <div>ATH: −8.07% below 54,349.12 (Aug 5)</div>
+    <section class="card">
+      <p>U.S. stocks closed sharply lower on New Year's Eve, extending losses into a fourth straight session as surging oil prices, renewed geopolitical tensions involving Cuba and Iran, elevated Treasury yields, and new copper tariff announcements weighed on Wall Street. Roughly 95% of S&amp;P 500 stocks ended Thursday in the red, capping the major indexes' weakest annual performance since 2022.</p>
+    </section>
+
+    <section class="index-grid" aria-label="Major U.S. stock benchmarks">
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">Dow Jones Industrial Average (.DJI)</span>
+          <span class="index-close">49,520.78</span>
+        </div>
+        <span class="badge down">Day: &minus;441.73 (&minus;0.88%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;2.56% (&minus;1,302.95)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;5.35% (&minus;2,798.42)</span></div>
+          <div><span class="metric-label">From ATH (Aug 5)</span><span class="metric-val neg">&minus;8.88% (54,349.12)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+3.03% (+1,457.49)</span></div>
         </div>
       </article>
 
-      <article class="card">
-        <p class="index-name">S&amp;P 500 (.INX)</p>
-        <p class="index-price">7,331.44</p>
-        <span class="pill neg">−61.96 (−0.84%)</span>
-        <div class="meta-grid">
-          <div>YTD: +7.10% · Vol: 1.97B</div>
-          <div>30-Day: −0.18% · 6-Mo: −2.24%</div>
-          <div>ATH: −6.23% below 7,818.93 (Oct 6)</div>
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">S&amp;P 500 (.INX)</span>
+          <span class="index-close">7,265.61</span>
+        </div>
+        <span class="badge down">Day: &minus;65.83 (&minus;0.90%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;1.08% (&minus;79.12)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;3.12% (&minus;233.75)</span></div>
+          <div><span class="metric-label">From ATH (Oct 6)</span><span class="metric-val neg">&minus;7.08% (7,818.93)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+6.14% (+420.11)</span></div>
         </div>
       </article>
 
-      <article class="card">
-        <p class="index-name">Nasdaq Composite (.IXIC)</p>
-        <p class="index-price">24,729.82</p>
-        <span class="pill neg">−206.51 (−0.83%)</span>
-        <div class="meta-grid">
-          <div>YTD: +6.40% · Vol: 6.83B</div>
-          <div>30-Day: +1.02% · 6-Mo: −5.66%</div>
-          <div>ATH: −10.40% below 27,599.89 (Oct 6)</div>
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">Nasdaq Composite (.IXIC)</span>
+          <span class="index-close">24,493.17</span>
+        </div>
+        <span class="badge down">Day: &minus;236.65 (&minus;0.96%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val pos">+0.06% (+13.96)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;6.56% (&minus;1,720.55)</span></div>
+          <div><span class="metric-label">From ATH (Oct 6)</span><span class="metric-val neg">&minus;11.26% (27,599.89)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+5.38% (+1,251.18)</span></div>
         </div>
       </article>
-    </div>
-
-    <section class="panel">
-      <h2>Market Summary</h2>
-      <p>United States stocks fell sharply for a third straight session on Wednesday, December 30, 2026, pulling the Dow Jones Industrial Average back below 50,000 as hawkish minutes from the Federal Reserve dampened year-end rally hopes in thin holiday trading.</p>
-      <p>The Dow Jones Industrial Average dropped 493.43 points (−0.98%) to close at 49,962.51 on volume of 366.93 million shares, moving between 49,858.83 and 50,495.69. Year to date, the Dow is up 1,899.22 points (+3.95%). Over the past 30 days since November 30, it is down 861.22 points (−1.69%), and over six months since June 30, it is down 2,356.69 points (−4.50%). It stands 4,386.61 points (−8.07%) below its August 5 all-time closing high of 54,349.12.</p>
-      <p>The S&amp;P 500 fell 61.96 points (−0.84%) to settle at 7,331.44 on volume of 1.97 billion shares, ranging between 7,300.64 and 7,401.70. Year to date, it is up 485.94 points (+7.10%). Over 30 days, it is down 13.29 points (−0.18%), while over six months it is down 167.92 points (−2.24%). It sits 487.49 points (−6.23%) below its October 6 record close of 7,818.93.</p>
-      <p>The Nasdaq Composite declined 206.51 points (−0.83%) to finish at 24,729.82 on volume of 6.83 billion shares, trading between 24,565.92 and 24,999.65. For the year, the Nasdaq is up 1,487.83 points (+6.40%). Over 30 days, it remains up 250.61 points (+1.02%), while over six months it is down 1,483.90 points (−5.66%). Wednesday's slide returned the index to technical correction territory, sitting 2,870.07 points (−10.40%) below its October 6 all-time closing high of 27,599.89.</p>
     </section>
 
-    <section class="panel">
-      <h2>Fed Minutes &amp; Technical Backdrop</h2>
-      <p>The afternoon selloff followed the release of minutes from the Federal Reserve's December 8–9 policy meeting, where officials raised the federal funds rate by 25 basis points to 4.00%–4.25%. The minutes revealed that nearly all participants anticipated further rate hikes would likely be appropriate in 2027, and a couple of officials saw merit in a 50-basis-point increase at the December meeting.</p>
-      <p>Separately, technical analysts noted that the Dow and S&amp;P 500 logged death crosses on the same day for the first time since 1993. In cybersecurity, select software shares bucked the broader decline.</p>
-    </section>
-
-    <section class="panel">
-      <h2>Bonds, Oil &amp; Year-End Ahead</h2>
-      <p>In bond, currency, and commodity markets, the benchmark 10-year United States Treasury yield held near 5.07%–5.08% (up roughly 93 basis points this year), while the U.S. dollar hovered near a 22-month high. Crude oil extended its decline for a fifth straight session after an industry report estimated an 8.5 million barrel jump in U.S. crude stockpiles, outweighing Middle East tanker attacks. Brent crude fell 2.13% to $85.37 per barrel, and West Texas Intermediate dropped 1.99% to $77.39 per barrel. Traders now look ahead to weekly jobless claims and the final trading session of 2026 on Thursday.</p>
-    </section>
-
-    <section class="panel">
-      <h2>Sources</h2>
-      <ul class="sources">
-        <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/">The Motley Fool — Stock Market Today, Dec. 30: Markets Slide</a></li>
-        <li><a href="https://stockanalysis.com/news/fed-minutes-december-2026/">StockAnalysis — Fed minutes show almost all officials saw more rate hikes ahead</a></li>
-        <li><a href="https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/">24/7 Wall St. — S&amp;P 500 and Dow Flashed Death Crosses on the Same Day</a></li>
-        <li><a href="https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230">IG — US 10-Year Treasury Yield Above 5% Ahead of Fed Minutes</a></li>
-        <li><a href="https://tradingeconomics.com/commodity/crude-oil">Trading Economics — Crude Oil &amp; Brent Prices (Dec. 30, 2026)</a></li>
-        <li><a href="https://www.canadianminingreport.com/blog/oil-prices-today-brent-falls-below-89-as-us-crude-inventories-jump-despite-new-hormuz-and-saudi-attacks">Canadian Mining Report — Oil Falls as US Crude Inventories Jump</a></li>
+    <section class="card">
+      <h2>Key Market Drivers</h2>
+      <ul>
+        <li><strong>Oil Surge &amp; Geopolitics:</strong> Brent crude jumped 7.1% to settle at $90.33/bbl (up roughly 48% in 2026) amid concerns over possible renewed U.S. strikes on Iran and drifting mines reported in the Red Sea (<a href="https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/" target="_blank" rel="noopener">Global Oil Shock</a>, <a href="https://www.wptf.com/2026/12/31/20344/" target="_blank" rel="noopener">AP / WPTF</a>).</li>
+        <li><strong>Treasury Yields:</strong> Yields finished 2026 near their highest year-end level since 1999, with the 10-year note closing at 5.21% and the 2-year note at 4.98%, keeping 30-year mortgage rates above 7% (<a href="https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026?topic=energy" target="_blank" rel="noopener">Advisor Perspectives</a>, <a href="https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest/" target="_blank" rel="noopener">Fortune</a>).</li>
+        <li><strong>Sector &amp; Safe-Haven Moves:</strong> Technology led Thursday's decline (Apple &minus;1.0%, Meta &minus;1.2%, Microsoft &minus;1.5%), while gold climbed 1.49% to $3,586.20/oz and new copper tariffs shook industrial shares (<a href="https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake" target="_blank" rel="noopener">Nasdaq</a>, <a href="https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12" target="_blank" rel="noopener">Business Insider</a>).</li>
       </ul>
     </section>
-  </main>
+
+    <div class="footer">
+      Generated for mobile reading on Thursday, December 31, 2026 &middot; Pinch-to-zoom enabled
+    </div>
+  </div>
 
   <script>
-    let currentSize = 1.0;
-    function applySize() {
-      document.documentElement.style.setProperty('--base-size', currentSize.toFixed(2) + 'rem');
-    }
+    let currentScale = 1;
     function adjustFont(delta) {
-      currentSize = Math.min(1.6, Math.max(0.8, currentSize + delta));
-      applySize();
+      currentScale = Math.min(1.6, Math.max(0.8, Math.round((currentScale + delta) * 10) / 10));
+      document.documentElement.style.setProperty('--font-scale', currentScale);
     }
     function resetFont() {
-      currentSize = 1.0;
-      applySize();
+      currentScale = 1;
+      document.documentElement.style.setProperty('--font-scale', currentScale);
     }
   </script>
 </body>
