@@ -3,374 +3,285 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FinancialNews — Friday, December 25, 2026</title>
+  <title>FinancialNews — Friday, January 1, 2027</title>
   <style>
     :root {
-      --bg: #f6f8fa;
+      --font-scale: 1;
+      --bg: #f6f8fb;
       --card: #ffffff;
-      --text: #1b1f24;
-      --muted: #57606a;
-      --accent: #0b57d0;
-      --border: #d8dee4;
-      --up: #137333;
-      --up-bg: #e6f4ea;
-      --down: #b3261e;
-      --down-bg: #fce8e6;
-      --holiday-bg: #e8f0fe;
-      --holiday-border: #8ab4f8;
-      --base-size: 1rem;
+      --text: #1a2230;
+      --muted: #5a6578;
+      --accent: #1d4ed8;
+      --border: #dde3ec;
+      --down: #b91c1c;
+      --down-bg: #fef2f2;
+      --up: #15803d;
+      --up-bg: #f0fdf4;
+      --holiday-bg: #eff6ff;
+      --holiday-border: #bfdbfe;
     }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d1117;
-        --card: #161b22;
-        --text: #e6edf3;
-        --muted: #8b949e;
-        --accent: #7cacf8;
-        --border: #30363d;
-        --up: #81c995;
-        --up-bg: rgba(129, 201, 149, 0.14);
-        --down: #f28b82;
-        --down-bg: rgba(242, 139, 130, 0.14);
-        --holiday-bg: rgba(124, 172, 248, 0.12);
-        --holiday-border: #3b6ea5;
-      }
-    }
-
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
     }
-
     html, body {
       margin: 0;
       padding: 0;
-      width: 100%;
-      max-width: 100%;
-      overflow-x: hidden;
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: clamp(15px, 2.8vw, 18px);
-      line-height: 1.6;
-      -webkit-text-size-adjust: 100%;
+      font-size: calc(16px * var(--font-scale));
+      line-height: 1.55;
+      max-width: 100%;
+      overflow-x: hidden;
+      overflow-wrap: break-word;
     }
-
     .container {
       width: 100%;
-      max-width: 46rem;
+      max-width: 720px;
       margin: 0 auto;
       padding: 1rem;
-      overflow-wrap: break-word;
-      word-wrap: break-word;
     }
-
     header {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1.15rem 1.25rem;
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
       margin-bottom: 1rem;
     }
-
-    .eyebrow {
-      font-size: 0.8em;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.25rem 0;
-    }
-
     h1 {
-      margin: 0 0 0.35rem 0;
-      font-size: clamp(1.3rem, 4.8vw, 1.8rem);
+      font-size: clamp(1.25rem, 4.5vw, 1.65rem);
       line-height: 1.25;
+      margin: 0 0 0.35rem 0;
     }
-
     .subtitle {
-      margin: 0;
+      font-size: 0.9rem;
       color: var(--muted);
-      font-size: 0.9em;
+      margin: 0 0 0.85rem 0;
     }
-
     .controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 0.5rem;
-      margin-top: 0.9rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
     }
-
-    .controls-label {
-      font-size: 0.82em;
+    .controls span {
+      font-size: 0.85rem;
       color: var(--muted);
-      margin-right: 0.25rem;
+      margin-right: 0.2rem;
     }
-
     .controls button {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 0.45rem;
-      padding: 0.35rem 0.75rem;
-      font-size: 0.85em;
+      appearance: none;
+      background: #eef2ff;
+      color: var(--accent);
+      border: 1px solid #c7d2fe;
+      border-radius: 8px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
     }
-
-    .controls button:hover,
-    .controls button:focus-visible {
-      border-color: var(--accent);
-      color: var(--accent);
-      outline: none;
+    .controls button:active {
+      background: #dbeafe;
     }
-
     .banner {
       background: var(--holiday-bg);
       border: 1px solid var(--holiday-border);
-      border-radius: 0.75rem;
-      padding: 0.9rem 1.1rem;
+      border-radius: 12px;
+      padding: 0.9rem 1.05rem;
       margin-bottom: 1rem;
-      font-size: 0.95em;
+      font-size: 0.95rem;
     }
-
     .banner strong {
-      display: block;
-      margin-bottom: 0.2rem;
+      color: #1e3a8a;
     }
-
-    .content {
-      font-size: var(--base-size);
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 1rem;
     }
-
-    .card-grid {
+    h2 {
+      font-size: clamp(1.05rem, 3.8vw, 1.25rem);
+      margin: 0 0 0.6rem 0;
+    }
+    .index-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 0.85rem;
       margin-bottom: 1rem;
     }
-
-    @media (min-width: 600px) {
-      .card-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
     .index-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1rem;
-      max-width: 100%;
+      border-radius: 12px;
+      padding: 0.95rem 1.05rem;
     }
-
+    .index-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.5rem;
+    }
     .index-name {
-      font-size: 0.82em;
       font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      margin: 0 0 0.25rem 0;
+      font-size: 1.05rem;
     }
-
     .index-close {
-      font-size: 1.45em;
       font-weight: 700;
-      margin: 0 0 0.25rem 0;
+      font-size: 1.2rem;
     }
-
     .badge {
       display: inline-block;
-      font-size: 0.82em;
-      font-weight: 600;
       padding: 0.15rem 0.5rem;
       border-radius: 999px;
-      margin-bottom: 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 600;
     }
-
-    .badge.up {
-      color: var(--up);
-      background: var(--up-bg);
-    }
-
     .badge.down {
       color: var(--down);
       background: var(--down-bg);
     }
-
-    .stat-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.84em;
-      padding: 0.22rem 0;
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem 0.75rem;
+      margin-top: 0.7rem;
+      padding-top: 0.7rem;
       border-top: 1px solid var(--border);
-      gap: 0.5rem;
+      font-size: 0.88rem;
     }
-
-    .stat-row span:first-child {
+    .metric-label {
       color: var(--muted);
+      display: block;
+      font-size: 0.78rem;
     }
-
-    .stat-row span:last-child {
+    .metric-val {
       font-weight: 600;
-      text-align: right;
     }
-
-    .pos { color: var(--up); }
-    .neg { color: var(--down); }
-
-    section.card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1.1rem 1.25rem;
-      margin-bottom: 1rem;
-      max-width: 100%;
+    .neg {
+      color: var(--down);
     }
-
-    section.card h2 {
-      font-size: 1.12em;
-      margin: 0 0 0.55rem 0;
-      color: var(--accent);
+    .pos {
+      color: var(--up);
     }
-
-    section.card p {
-      margin: 0 0 0.75rem 0;
+    ul {
+      margin: 0.3rem 0 0 0;
+      padding-left: 1.15rem;
     }
-
-    section.card p:last-child {
+    li {
+      margin-bottom: 0.55rem;
+    }
+    li:last-child {
       margin-bottom: 0;
     }
-
-    footer {
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover, a:focus {
+      text-decoration: underline;
+    }
+    .footer {
       text-align: center;
+      font-size: 0.8rem;
       color: var(--muted);
-      font-size: 0.78em;
-      padding: 0.75rem 0 1.5rem 0;
+      padding: 0.5rem 0 1.2rem 0;
+    }
+    @media (min-width: 600px) {
+      .metrics {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
     }
   </style>
 </head>
 <body>
-  <main class="container">
+  <div class="container">
     <header>
-      <p class="eyebrow">Daily Market Briefing</p>
-      <h1>Friday December 25, 2026 by Gemini A.I.</h1>
-      <p class="subtitle">Christmas Day Holiday Edition &bull; Reflecting Thursday, Dec. 24, 2026 Close (1:00 p.m. ET)</p>
-      <div class="controls" role="group" aria-label="Adjust text size">
-        <span class="controls-label">Text size:</span>
-        <button type="button" id="decFont" aria-label="Decrease text size">A-</button>
-        <button type="button" id="resetFont" aria-label="Reset text size">Reset</button>
-        <button type="button" id="incFont" aria-label="Increase text size">A+</button>
+      <h1>Friday January 1, 2027 by Gemini A.I.</h1>
+      <p class="subtitle">New Year's Day Holiday Report &middot; Most Recent Official Close: Thu, Dec 31, 2026</p>
+      <div class="controls" aria-label="Text size controls">
+        <span>Text size:</span>
+        <button type="button" onclick="adjustFont(-0.1)">A&minus;</button>
+        <button type="button" onclick="resetFont()">Reset</button>
+        <button type="button" onclick="adjustFont(0.1)">A+</button>
       </div>
     </header>
 
-    <div class="content" id="readableContent">
-      <div class="banner">
-        <strong>Markets Closed for Christmas Day</strong>
-        United States stock and bond markets are closed today, Friday, December 25, 2026, in observance of Christmas Day. Regular trading on the New York Stock Exchange and Nasdaq resumes Monday, December 28. All closing figures below reflect the shortened 1:00 p.m. ET Christmas Eve session on Thursday, December 24, 2026.
-      </div>
-
-      <div class="card-grid">
-        <article class="index-card">
-          <p class="index-name">Dow Jones (.DJI)</p>
-          <p class="index-close">50,539.15</p>
-          <span class="badge up">+432.69 (+0.86%)</span>
-          <div class="stat-row"><span>Open</span><span>50,234.93</span></div>
-          <div class="stat-row"><span>Day Range</span><span>50,223–50,555</span></div>
-          <div class="stat-row"><span>Volume</span><span>233.65M</span></div>
-          <div class="stat-row"><span>Weekly (vs. Dec 18)</span><span class="pos">+1.95%</span></div>
-          <div class="stat-row"><span>30-Day (vs. Nov 25)</span><span class="pos">+0.71%</span></div>
-          <div class="stat-row"><span>6-Month (vs. Jun 24)</span><span class="neg">-2.53%</span></div>
-          <div class="stat-row"><span>vs. All-Time High</span><span class="neg">-7.01%</span></div>
-        </article>
-
-        <article class="index-card">
-          <p class="index-name">S&amp;P 500 (.INX)</p>
-          <p class="index-close">7,430.93</p>
-          <span class="badge up">+52.49 (+0.71%)</span>
-          <div class="stat-row"><span>Open</span><span>7,396.35</span></div>
-          <div class="stat-row"><span>Day Range</span><span>7,394–7,437</span></div>
-          <div class="stat-row"><span>Volume</span><span>1.11B</span></div>
-          <div class="stat-row"><span>Weekly (vs. Dec 18)</span><span class="pos">+1.78%</span></div>
-          <div class="stat-row"><span>30-Day (vs. Nov 25)</span><span class="pos">+3.45%</span></div>
-          <div class="stat-row"><span>6-Month (vs. Jun 24)</span><span class="pos">+0.99%</span></div>
-          <div class="stat-row"><span>vs. All-Time High</span><span class="neg">-4.96%</span></div>
-        </article>
-
-        <article class="index-card">
-          <p class="index-name">Nasdaq (.IXIC)</p>
-          <p class="index-close">25,187.15</p>
-          <span class="badge up">+158.19 (+0.63%)</span>
-          <div class="stat-row"><span>Open</span><span>25,111.05</span></div>
-          <div class="stat-row"><span>Day Range</span><span>25,109–25,258</span></div>
-          <div class="stat-row"><span>Volume</span><span>5.78B</span></div>
-          <div class="stat-row"><span>Weekly (vs. Dec 18)</span><span class="pos">+1.20%</span></div>
-          <div class="stat-row"><span>30-Day (vs. Nov 25)</span><span class="pos">+6.79%</span></div>
-          <div class="stat-row"><span>6-Month (vs. Jun 24)</span><span class="neg">-1.14%</span></div>
-          <div class="stat-row"><span>vs. All-Time High</span><span class="neg">-8.74%</span></div>
-        </article>
-      </div>
-
-      <section class="card">
-        <h2>Benchmark Summary &amp; Historical Context</h2>
-        <p>Stocks closed out the holiday-shortened week on a strong upward note as a Santa Claus rally lifted all three major benchmarks on easing trade tensions and renewed artificial intelligence optimism.</p>
-        <p><strong>Dow Jones Industrial Average:</strong> Rose 432.69 points (+0.86%) to 50,539.15 on light holiday volume of 233.65 million shares. It gained 964.52 points (+1.95%) for the week, sits 356.20 points (+0.71%) higher over the past 30 days since November 25, is down 1,309.75 points (-2.53%) over six months since June 24, and rests 3,809.97 points (-7.01%) below its August 5 all-time closing high of 54,349.12.</p>
-        <p><strong>S&amp;P 500:</strong> Advanced 52.49 points (+0.71%) to 7,430.93 on volume of 1.11 billion shares. It gained 129.60 points (+1.78%) for the week, is up 248.15 points (+3.45%) over 30 days, up 72.71 points (+0.99%) over six months, and stands 388.00 points (-4.96%) below its October 6 record close of 7,818.93.</p>
-        <p><strong>Nasdaq Composite:</strong> Climbed 158.19 points (+0.63%) to 25,187.15 on volume of 5.78 billion shares. It gained 298.97 points (+1.20%) for the week, surged 1,601.35 points (+6.79%) over 30 days, sits 289.49 points (-1.14%) lower over six months, and rests 2,412.74 points (-8.74%) below its October 6 all-time high of 27,599.89.</p>
-      </section>
-
-      <section class="card">
-        <h2>Macro Drivers: Rates, Oil, Gold &amp; the Dollar</h2>
-        <p>Investors continue to weigh inflation pressures, interest rates, and trade policy ahead of next week's final trading days of 2026. The Federal Reserve raised its target range to 4.00%–4.25% on December 9, and following November core PCE inflation at 3.4% and headline CPI at 3.7%, futures markets are pricing roughly an 85% chance of another quarter-point hike in January. The 10-year U.S. Treasury yield hovered near 5.03%–5.04% at Thursday's close.</p>
-        <p>In commodities, West Texas Intermediate crude oil traded near $81 per barrel amid ongoing Middle East tensions, up sharply from $57 at the start of the year. Gold traded below $4,000 per ounce, facing headwinds from elevated Treasury yields even as the U.S. dollar index eased slightly to 106.12 on Thursday.</p>
-      </section>
-
-      <section class="card">
-        <h2>Monday Reopen Outlook &amp; Corporate Watch</h2>
-        <p>Market sentiment remains supported by the six-month extension of the U.S.–China trade truce through July 10, 2027. However, traders will closely monitor semiconductor stocks after President Donald Trump indicated he plans to sign congressional legislation restricting Chinese access to advanced AI chips, prompting warnings of possible retaliation from Beijing.</p>
-        <p>In corporate standouts from Thursday's session, Anthropic closed at a record $157.05—putting its valuation back above $2 trillion—while Nvidia edged up 0.72% to $141.83 on reports that SpaceX could spend roughly $250 billion on AI chips in 2027.</p>
-      </section>
+    <div class="banner">
+      <strong>Markets Closed Today:</strong> The New York Stock Exchange and Nasdaq are closed on Friday, January 1, 2027 for New Year's Day. Regular trading resumes Monday, January 4 at 9:30 a.m. ET. The next scheduled closure is Martin Luther King Jr. Day on Monday, January 18 (<a href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener">NYSE</a>, <a href="https://www.agrolatam.com/usa/general-news/is-the-stock-market-open-today-january-1-2027-hours/" target="_blank" rel="noopener">AgroLatam</a>).
     </div>
 
-    <footer>
-      Prepared Friday, December 25, 2026 &bull; Data reflects official Dec. 24, 2026 close &bull; Not investment advice
-    </footer>
-  </main>
+    <section class="index-grid" aria-label="Major U.S. stock benchmarks">
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">Dow Jones Industrial Average (.DJI)</span>
+          <span class="index-close">49,520.78</span>
+        </div>
+        <span class="badge down">Last Session (Dec 31): &minus;441.73 (&minus;0.88%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;2.56% (&minus;1,302.95)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;5.35% (&minus;2,798.42)</span></div>
+          <div><span class="metric-label">From ATH (Aug 5)</span><span class="metric-val neg">&minus;8.88% (54,349.12)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+3.03% (+1,457.49)</span></div>
+        </div>
+      </article>
+
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">S&amp;P 500 (.INX)</span>
+          <span class="index-close">7,265.61</span>
+        </div>
+        <span class="badge down">Last Session (Dec 31): &minus;65.83 (&minus;0.90%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;1.08% (&minus;79.12)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;3.12% (&minus;233.75)</span></div>
+          <div><span class="metric-label">From ATH (Oct 6)</span><span class="metric-val neg">&minus;7.08% (7,818.93)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+6.14% (+420.11)</span></div>
+        </div>
+      </article>
+
+      <article class="index-card">
+        <div class="index-header">
+          <span class="index-name">Nasdaq Composite (.IXIC)</span>
+          <span class="index-close">24,493.17</span>
+        </div>
+        <span class="badge down">Last Session (Dec 31): &minus;236.65 (&minus;0.96%)</span>
+        <div class="metrics">
+          <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val pos">+0.06% (+13.96)</span></div>
+          <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;6.56% (&minus;1,720.55)</span></div>
+          <div><span class="metric-label">From ATH (Oct 6)</span><span class="metric-val neg">&minus;11.26% (27,599.89)</span></div>
+          <div><span class="metric-label">Full Year 2026</span><span class="metric-val pos">+5.38% (+1,251.18)</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Entering 2027: Key Context &amp; Outlooks</h2>
+      <ul>
+        <li><strong>Headwinds at Year-End:</strong> December marked the S&amp;P 500's fourth straight losing month—its longest streak since 2011—as Brent crude ended near $90.33/bbl and the 10-year Treasury yield finished at 5.21%, the highest year-end level since 1999 (<a href="https://www.bbntimes.com/global-economy/s-p-500-closed-for-new-year-s-day-at-7-265-61-after-a-fourth-straight-loss-as-oil-jumps-7-and-treasury-yields-hit-5-21" target="_blank" rel="noopener">BBN Times</a>).</li>
+        <li><strong>Wall Street 2027 Targets (S&amp;P 500):</strong> Major banks point higher, with JPMorgan and UBS Global Wealth Management at 7,700, Goldman Sachs and Morgan Stanley at 8,700, and Deutsche Bank at 9,000 (<a href="https://www.fool.com/investing/2027/01/01/prediction-the-dow-will-more-than-double-its-1-457-point-gain-in-2027-here-s-what-history-and-wall-street-say/" target="_blank" rel="noopener">The Motley Fool</a>).</li>
+        <li><strong>Bear Case &amp; Risks:</strong> Capital Economics warns the S&amp;P 500 could fall to 6,500 if tighter monetary policy, geopolitical disruptions, or an AI spending slowdown trigger a downturn (<a href="https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy" target="_blank" rel="noopener">The Guardian</a>).</li>
+      </ul>
+    </section>
+
+    <div class="footer">
+      Generated for mobile reading on Friday, January 1, 2027 &middot; Pinch-to-zoom enabled
+    </div>
+  </div>
 
   <script>
-    (function () {
-      var scale = 1.0;
-      var minScale = 0.8;
-      var maxScale = 1.6;
-      var step = 0.1;
-      var root = document.documentElement;
-
-      function applyScale() {
-        root.style.setProperty("--base-size", scale.toFixed(2) + "rem");
-      }
-
-      document.getElementById("decFont").addEventListener("click", function () {
-        if (scale > minScale) {
-          scale = Math.max(minScale, scale - step);
-          applyScale();
-        }
-      });
-
-      document.getElementById("resetFont").addEventListener("click", function () {
-        scale = 1.0;
-        applyScale();
-      });
-
-      document.getElementById("incFont").addEventListener("click", function () {
-        if (scale < maxScale) {
-          scale = Math.min(maxScale, scale + step);
-          applyScale();
-        }
-      });
-    })();
+    let currentScale = 1;
+    function adjustFont(delta) {
+      currentScale = Math.min(1.6, Math.max(0.8, Math.round((currentScale + delta) * 10) / 10));
+      document.documentElement.style.setProperty('--font-scale', currentScale);
+    }
+    function resetFont() {
+      currentScale = 1;
+      document.documentElement.style.setProperty('--font-scale', currentScale);
+    }
   </script>
 </body>
 </html>

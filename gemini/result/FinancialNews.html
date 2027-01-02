@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FinancialNews — Thursday, December 31, 2026</title>
+  <title>FinancialNews — Friday, January 1, 2027</title>
   <style>
     :root {
       --font-scale: 1;
@@ -17,6 +17,8 @@
       --down-bg: #fef2f2;
       --up: #15803d;
       --up-bg: #f0fdf4;
+      --holiday-bg: #eff6ff;
+      --holiday-border: #bfdbfe;
     }
     *, *::before, *::after {
       box-sizing: border-box;
@@ -81,6 +83,17 @@
     .controls button:active {
       background: #dbeafe;
     }
+    .banner {
+      background: var(--holiday-bg);
+      border: 1px solid var(--holiday-border);
+      border-radius: 12px;
+      padding: 0.9rem 1.05rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    .banner strong {
+      color: #1e3a8a;
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -91,13 +104,6 @@
     h2 {
       font-size: clamp(1.05rem, 3.8vw, 1.25rem);
       margin: 0 0 0.6rem 0;
-      color: var(--text);
-    }
-    p {
-      margin: 0 0 0.8rem 0;
-    }
-    p:last-child {
-      margin-bottom: 0;
     }
     .index-grid {
       display: grid;
@@ -137,10 +143,6 @@
     .badge.down {
       color: var(--down);
       background: var(--down-bg);
-    }
-    .badge.up {
-      color: var(--up);
-      background: var(--up-bg);
     }
     .metrics {
       display: grid;
@@ -198,8 +200,8 @@
 <body>
   <div class="container">
     <header>
-      <h1>Thursday December 31, 2026 by Gemini A.I.</h1>
-      <p class="subtitle">Official U.S. Market Close &amp; 2026 Year-End Summary &middot; 4:00 PM ET</p>
+      <h1>Friday January 1, 2027 by Gemini A.I.</h1>
+      <p class="subtitle">New Year's Day Holiday Report &middot; Most Recent Official Close: Thu, Dec 31, 2026</p>
       <div class="controls" aria-label="Text size controls">
         <span>Text size:</span>
         <button type="button" onclick="adjustFont(-0.1)">A&minus;</button>
@@ -208,9 +210,9 @@
       </div>
     </header>
 
-    <section class="card">
-      <p>U.S. stocks closed sharply lower on New Year's Eve, extending losses into a fourth straight session as surging oil prices, renewed geopolitical tensions involving Cuba and Iran, elevated Treasury yields, and new copper tariff announcements weighed on Wall Street. Roughly 95% of S&amp;P 500 stocks ended Thursday in the red, capping the major indexes' weakest annual performance since 2022.</p>
-    </section>
+    <div class="banner">
+      <strong>Markets Closed Today:</strong> The New York Stock Exchange and Nasdaq are closed on Friday, January 1, 2027 for New Year's Day. Regular trading resumes Monday, January 4 at 9:30 a.m. ET. The next scheduled closure is Martin Luther King Jr. Day on Monday, January 18 (<a href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener">NYSE</a>, <a href="https://www.agrolatam.com/usa/general-news/is-the-stock-market-open-today-january-1-2027-hours/" target="_blank" rel="noopener">AgroLatam</a>).
+    </div>
 
     <section class="index-grid" aria-label="Major U.S. stock benchmarks">
       <article class="index-card">
@@ -218,7 +220,7 @@
           <span class="index-name">Dow Jones Industrial Average (.DJI)</span>
           <span class="index-close">49,520.78</span>
         </div>
-        <span class="badge down">Day: &minus;441.73 (&minus;0.88%)</span>
+        <span class="badge down">Last Session (Dec 31): &minus;441.73 (&minus;0.88%)</span>
         <div class="metrics">
           <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;2.56% (&minus;1,302.95)</span></div>
           <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;5.35% (&minus;2,798.42)</span></div>
@@ -232,7 +234,7 @@
           <span class="index-name">S&amp;P 500 (.INX)</span>
           <span class="index-close">7,265.61</span>
         </div>
-        <span class="badge down">Day: &minus;65.83 (&minus;0.90%)</span>
+        <span class="badge down">Last Session (Dec 31): &minus;65.83 (&minus;0.90%)</span>
         <div class="metrics">
           <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val neg">&minus;1.08% (&minus;79.12)</span></div>
           <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;3.12% (&minus;233.75)</span></div>
@@ -246,7 +248,7 @@
           <span class="index-name">Nasdaq Composite (.IXIC)</span>
           <span class="index-close">24,493.17</span>
         </div>
-        <span class="badge down">Day: &minus;236.65 (&minus;0.96%)</span>
+        <span class="badge down">Last Session (Dec 31): &minus;236.65 (&minus;0.96%)</span>
         <div class="metrics">
           <div><span class="metric-label">30-Day (vs Nov 30)</span><span class="metric-val pos">+0.06% (+13.96)</span></div>
           <div><span class="metric-label">6-Month (vs Jun 30)</span><span class="metric-val neg">&minus;6.56% (&minus;1,720.55)</span></div>
@@ -257,16 +259,16 @@
     </section>
 
     <section class="card">
-      <h2>Key Market Drivers</h2>
+      <h2>Entering 2027: Key Context &amp; Outlooks</h2>
       <ul>
-        <li><strong>Oil Surge &amp; Geopolitics:</strong> Brent crude jumped 7.1% to settle at $90.33/bbl (up roughly 48% in 2026) amid concerns over possible renewed U.S. strikes on Iran and drifting mines reported in the Red Sea (<a href="https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/" target="_blank" rel="noopener">Global Oil Shock</a>, <a href="https://www.wptf.com/2026/12/31/20344/" target="_blank" rel="noopener">AP / WPTF</a>).</li>
-        <li><strong>Treasury Yields:</strong> Yields finished 2026 near their highest year-end level since 1999, with the 10-year note closing at 5.21% and the 2-year note at 4.98%, keeping 30-year mortgage rates above 7% (<a href="https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026?topic=energy" target="_blank" rel="noopener">Advisor Perspectives</a>, <a href="https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest/" target="_blank" rel="noopener">Fortune</a>).</li>
-        <li><strong>Sector &amp; Safe-Haven Moves:</strong> Technology led Thursday's decline (Apple &minus;1.0%, Meta &minus;1.2%, Microsoft &minus;1.5%), while gold climbed 1.49% to $3,586.20/oz and new copper tariffs shook industrial shares (<a href="https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake" target="_blank" rel="noopener">Nasdaq</a>, <a href="https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12" target="_blank" rel="noopener">Business Insider</a>).</li>
+        <li><strong>Headwinds at Year-End:</strong> December marked the S&amp;P 500's fourth straight losing month—its longest streak since 2011—as Brent crude ended near $90.33/bbl and the 10-year Treasury yield finished at 5.21%, the highest year-end level since 1999 (<a href="https://www.bbntimes.com/global-economy/s-p-500-closed-for-new-year-s-day-at-7-265-61-after-a-fourth-straight-loss-as-oil-jumps-7-and-treasury-yields-hit-5-21" target="_blank" rel="noopener">BBN Times</a>).</li>
+        <li><strong>Wall Street 2027 Targets (S&amp;P 500):</strong> Major banks point higher, with JPMorgan and UBS Global Wealth Management at 7,700, Goldman Sachs and Morgan Stanley at 8,700, and Deutsche Bank at 9,000 (<a href="https://www.fool.com/investing/2027/01/01/prediction-the-dow-will-more-than-double-its-1-457-point-gain-in-2027-here-s-what-history-and-wall-street-say/" target="_blank" rel="noopener">The Motley Fool</a>).</li>
+        <li><strong>Bear Case &amp; Risks:</strong> Capital Economics warns the S&amp;P 500 could fall to 6,500 if tighter monetary policy, geopolitical disruptions, or an AI spending slowdown trigger a downturn (<a href="https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy" target="_blank" rel="noopener">The Guardian</a>).</li>
       </ul>
     </section>
 
     <div class="footer">
-      Generated for mobile reading on Thursday, December 31, 2026 &middot; Pinch-to-zoom enabled
+      Generated for mobile reading on Friday, January 1, 2027 &middot; Pinch-to-zoom enabled
     </div>
   </div>
 
